@@ -37,6 +37,7 @@ from gfwapiclient.resources.vessels.search.models.response import (
         VesselDataset.VESSEL_IDENTITY_LATEST,
         VesselDataset.VESSEL_IDENTITY_V5_0,
         VesselDataset.VESSEL_IDENTITY_V4_0,
+        VesselDataset.VESSEL_IDENTITY_V3_0,
     ],
 )
 @pytest.mark.integration
@@ -73,6 +74,7 @@ async def test_vessels_search_vessels_basic_search(
         VesselDataset.VESSEL_IDENTITY_LATEST,
         VesselDataset.VESSEL_IDENTITY_V5_0,
         VesselDataset.VESSEL_IDENTITY_V4_0,
+        VesselDataset.VESSEL_IDENTITY_V3_0,
     ],
 )
 @pytest.mark.integration
