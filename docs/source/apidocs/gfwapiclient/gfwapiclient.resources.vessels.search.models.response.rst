@@ -57,7 +57,7 @@ API
 .. py:class:: VesselSearchResult(data: typing.List[gfwapiclient.resources.vessels.search.models.response.VesselSearchItem])
    :canonical: gfwapiclient.resources.vessels.search.models.response.VesselSearchResult
 
-   Bases: :py:obj:`gfwapiclient.http.models.Result`\ [\ :py:obj:`gfwapiclient.resources.vessels.search.models.response.VesselSearchItem`\ ]
+   Bases: :py:obj:`gfwapiclient.resources.vessels.base.models.response.VesselResult`\ [\ :py:obj:`gfwapiclient.resources.vessels.search.models.response.VesselSearchItem`\ ]
 
    .. autodoc2-docstring:: gfwapiclient.resources.vessels.search.models.response.VesselSearchResult
 

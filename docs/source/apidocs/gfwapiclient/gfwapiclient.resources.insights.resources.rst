@@ -51,13 +51,13 @@ API
 
    .. autodoc2-docstring:: gfwapiclient.resources.insights.resources.InsightResource.__init__
 
-   .. py:method:: get_vessel_insights(*, includes: typing.Union[typing.List[gfwapiclient.resources.insights.models.request.VesselInsightInclude], typing.List[str]], start_date: typing.Union[datetime.date, str], end_date: typing.Union[datetime.date, str], vessels: typing.Union[typing.List[gfwapiclient.resources.insights.models.request.VesselInsightDatasetVessel], typing.List[typing.Dict[str, typing.Any]]], **kwargs: typing.Dict[str, typing.Any]) -> gfwapiclient.resources.insights.models.response.VesselInsightResult
+   .. py:method:: get_vessel_insights(*, includes: typing.Union[typing.List[gfwapiclient.resources.insights.models.request.VesselInsightInclude], typing.List[str]], start_date: typing.Union[datetime.date, str], end_date: typing.Union[datetime.date, str], vessels: typing.Union[typing.List[gfwapiclient.resources.insights.models.request.VesselInsightDatasetVessel], typing.List[typing.Dict[str, typing.Any]], typing.List[str]], **kwargs: typing.Any) -> gfwapiclient.resources.insights.models.response.VesselInsightResult
       :canonical: gfwapiclient.resources.insights.resources.InsightResource.get_vessel_insights
       :async:
 
       .. autodoc2-docstring:: gfwapiclient.resources.insights.resources.InsightResource.get_vessel_insights
 
-   .. py:method:: _prepare_get_vessel_insights_request_body(*, includes: typing.Union[typing.List[gfwapiclient.resources.insights.models.request.VesselInsightInclude], typing.List[str]], start_date: typing.Union[datetime.date, str], end_date: typing.Union[datetime.date, str], vessels: typing.Union[typing.List[gfwapiclient.resources.insights.models.request.VesselInsightDatasetVessel], typing.List[typing.Dict[str, typing.Any]]], **kwargs: typing.Dict[str, typing.Any]) -> gfwapiclient.resources.insights.models.request.VesselInsightBody
+   .. py:method:: _prepare_get_vessel_insights_request_body(*, includes: typing.Union[typing.List[gfwapiclient.resources.insights.models.request.VesselInsightInclude], typing.List[str]], start_date: typing.Union[datetime.date, str], end_date: typing.Union[datetime.date, str], vessels: typing.Union[typing.List[gfwapiclient.resources.insights.models.request.VesselInsightDatasetVessel], typing.List[typing.Dict[str, typing.Any]], typing.List[str]], **kwargs: typing.Any) -> gfwapiclient.resources.insights.models.request.VesselInsightBody
       :canonical: gfwapiclient.resources.insights.resources.InsightResource._prepare_get_vessel_insights_request_body
 
       .. autodoc2-docstring:: gfwapiclient.resources.insights.resources.InsightResource._prepare_get_vessel_insights_request_body

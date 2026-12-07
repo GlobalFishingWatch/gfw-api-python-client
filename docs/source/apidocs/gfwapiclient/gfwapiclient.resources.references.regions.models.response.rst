@@ -58,20 +58,13 @@ API
 .. py:class:: EEZRegionItem(/, **data: typing.Any)
    :canonical: gfwapiclient.resources.references.regions.models.response.EEZRegionItem
 
-   Bases: :py:obj:`gfwapiclient.http.models.ResultItem`
+   Bases: :py:obj:`gfwapiclient.base.models.Region`, :py:obj:`gfwapiclient.http.models.ResultItem`
 
    .. autodoc2-docstring:: gfwapiclient.resources.references.regions.models.response.EEZRegionItem
 
    .. rubric:: Initialization
 
    .. autodoc2-docstring:: gfwapiclient.resources.references.regions.models.response.EEZRegionItem.__init__
-
-   .. py:attribute:: id
-      :canonical: gfwapiclient.resources.references.regions.models.response.EEZRegionItem.id
-      :type: typing.Optional[int]
-      :value: 'Field(...)'
-
-      .. autodoc2-docstring:: gfwapiclient.resources.references.regions.models.response.EEZRegionItem.id
 
    .. py:attribute:: label
       :canonical: gfwapiclient.resources.references.regions.models.response.EEZRegionItem.label
@@ -87,9 +80,37 @@ API
 
       .. autodoc2-docstring:: gfwapiclient.resources.references.regions.models.response.EEZRegionItem.iso3
 
+   .. py:attribute:: iso_sov_1
+      :canonical: gfwapiclient.resources.references.regions.models.response.EEZRegionItem.iso_sov_1
+      :type: typing.Optional[str]
+      :value: 'Field(...)'
+
+      .. autodoc2-docstring:: gfwapiclient.resources.references.regions.models.response.EEZRegionItem.iso_sov_1
+
+   .. py:attribute:: iso_sov_2
+      :canonical: gfwapiclient.resources.references.regions.models.response.EEZRegionItem.iso_sov_2
+      :type: typing.Optional[str]
+      :value: 'Field(...)'
+
+      .. autodoc2-docstring:: gfwapiclient.resources.references.regions.models.response.EEZRegionItem.iso_sov_2
+
+   .. py:attribute:: iso_sov_3
+      :canonical: gfwapiclient.resources.references.regions.models.response.EEZRegionItem.iso_sov_3
+      :type: typing.Optional[str]
+      :value: 'Field(...)'
+
+      .. autodoc2-docstring:: gfwapiclient.resources.references.regions.models.response.EEZRegionItem.iso_sov_3
+
+   .. py:attribute:: territory_1
+      :canonical: gfwapiclient.resources.references.regions.models.response.EEZRegionItem.territory_1
+      :type: typing.Optional[str]
+      :value: 'Field(...)'
+
+      .. autodoc2-docstring:: gfwapiclient.resources.references.regions.models.response.EEZRegionItem.territory_1
+
    .. py:attribute:: dataset
       :canonical: gfwapiclient.resources.references.regions.models.response.EEZRegionItem.dataset
-      :type: typing.Optional[str]
+      :type: typing.Optional[gfwapiclient.base.models.RegionDataset]
       :value: 'Field(...)'
 
       .. autodoc2-docstring:: gfwapiclient.resources.references.regions.models.response.EEZRegionItem.dataset
@@ -122,20 +143,13 @@ API
 .. py:class:: MPARegionItem(/, **data: typing.Any)
    :canonical: gfwapiclient.resources.references.regions.models.response.MPARegionItem
 
-   Bases: :py:obj:`gfwapiclient.http.models.ResultItem`
+   Bases: :py:obj:`gfwapiclient.base.models.Region`, :py:obj:`gfwapiclient.http.models.ResultItem`
 
    .. autodoc2-docstring:: gfwapiclient.resources.references.regions.models.response.MPARegionItem
 
    .. rubric:: Initialization
 
    .. autodoc2-docstring:: gfwapiclient.resources.references.regions.models.response.MPARegionItem.__init__
-
-   .. py:attribute:: id
-      :canonical: gfwapiclient.resources.references.regions.models.response.MPARegionItem.id
-      :type: typing.Optional[str]
-      :value: 'Field(...)'
-
-      .. autodoc2-docstring:: gfwapiclient.resources.references.regions.models.response.MPARegionItem.id
 
    .. py:attribute:: label
       :canonical: gfwapiclient.resources.references.regions.models.response.MPARegionItem.label
@@ -144,16 +158,9 @@ API
 
       .. autodoc2-docstring:: gfwapiclient.resources.references.regions.models.response.MPARegionItem.label
 
-   .. py:attribute:: name
-      :canonical: gfwapiclient.resources.references.regions.models.response.MPARegionItem.name
-      :type: typing.Optional[str]
-      :value: 'Field(...)'
-
-      .. autodoc2-docstring:: gfwapiclient.resources.references.regions.models.response.MPARegionItem.name
-
    .. py:attribute:: dataset
       :canonical: gfwapiclient.resources.references.regions.models.response.MPARegionItem.dataset
-      :type: typing.Optional[str]
+      :type: typing.Optional[gfwapiclient.base.models.RegionDataset]
       :value: 'Field(...)'
 
       .. autodoc2-docstring:: gfwapiclient.resources.references.regions.models.response.MPARegionItem.dataset
@@ -186,20 +193,13 @@ API
 .. py:class:: RFMORegionItem(/, **data: typing.Any)
    :canonical: gfwapiclient.resources.references.regions.models.response.RFMORegionItem
 
-   Bases: :py:obj:`gfwapiclient.http.models.ResultItem`
+   Bases: :py:obj:`gfwapiclient.base.models.Region`, :py:obj:`gfwapiclient.http.models.ResultItem`
 
    .. autodoc2-docstring:: gfwapiclient.resources.references.regions.models.response.RFMORegionItem
 
    .. rubric:: Initialization
 
    .. autodoc2-docstring:: gfwapiclient.resources.references.regions.models.response.RFMORegionItem.__init__
-
-   .. py:attribute:: id
-      :canonical: gfwapiclient.resources.references.regions.models.response.RFMORegionItem.id
-      :type: typing.Optional[str]
-      :value: 'Field(...)'
-
-      .. autodoc2-docstring:: gfwapiclient.resources.references.regions.models.response.RFMORegionItem.id
 
    .. py:attribute:: label
       :canonical: gfwapiclient.resources.references.regions.models.response.RFMORegionItem.label
@@ -208,16 +208,16 @@ API
 
       .. autodoc2-docstring:: gfwapiclient.resources.references.regions.models.response.RFMORegionItem.label
 
-   .. py:attribute:: rfb
-      :canonical: gfwapiclient.resources.references.regions.models.response.RFMORegionItem.rfb
+   .. py:attribute:: id_
+      :canonical: gfwapiclient.resources.references.regions.models.response.RFMORegionItem.id_
       :type: typing.Optional[str]
       :value: 'Field(...)'
 
-      .. autodoc2-docstring:: gfwapiclient.resources.references.regions.models.response.RFMORegionItem.rfb
+      .. autodoc2-docstring:: gfwapiclient.resources.references.regions.models.response.RFMORegionItem.id_
 
    .. py:attribute:: dataset
       :canonical: gfwapiclient.resources.references.regions.models.response.RFMORegionItem.dataset
-      :type: typing.Optional[str]
+      :type: typing.Optional[gfwapiclient.base.models.RegionDataset]
       :value: 'Field(...)'
 
       .. autodoc2-docstring:: gfwapiclient.resources.references.regions.models.response.RFMORegionItem.dataset

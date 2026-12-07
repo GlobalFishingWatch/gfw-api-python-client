@@ -303,11 +303,23 @@ API
 
       .. autodoc2-docstring:: gfwapiclient.resources.fourwings.report.models.request.FourWingsReportDataset.FISHING_EFFORT_LATEST
 
-   .. py:attribute:: SAR_PRESENCE_LATEST
-      :canonical: gfwapiclient.resources.fourwings.report.models.request.FourWingsReportDataset.SAR_PRESENCE_LATEST
-      :value: 'public-global-sar-presence:latest'
+   .. py:attribute:: FISHING_EFFORT_V5_0
+      :canonical: gfwapiclient.resources.fourwings.report.models.request.FourWingsReportDataset.FISHING_EFFORT_V5_0
+      :value: 'public-global-fishing-effort:v5.0'
 
-      .. autodoc2-docstring:: gfwapiclient.resources.fourwings.report.models.request.FourWingsReportDataset.SAR_PRESENCE_LATEST
+      .. autodoc2-docstring:: gfwapiclient.resources.fourwings.report.models.request.FourWingsReportDataset.FISHING_EFFORT_V5_0
+
+   .. py:attribute:: FISHING_EFFORT_V4_0
+      :canonical: gfwapiclient.resources.fourwings.report.models.request.FourWingsReportDataset.FISHING_EFFORT_V4_0
+      :value: 'public-global-fishing-effort:v4.0'
+
+      .. autodoc2-docstring:: gfwapiclient.resources.fourwings.report.models.request.FourWingsReportDataset.FISHING_EFFORT_V4_0
+
+   .. py:attribute:: FISHING_EFFORT_V3_0
+      :canonical: gfwapiclient.resources.fourwings.report.models.request.FourWingsReportDataset.FISHING_EFFORT_V3_0
+      :value: 'public-global-fishing-effort:v3.0'
+
+      .. autodoc2-docstring:: gfwapiclient.resources.fourwings.report.models.request.FourWingsReportDataset.FISHING_EFFORT_V3_0
 
    .. py:attribute:: PRESENCE_LATEST
       :canonical: gfwapiclient.resources.fourwings.report.models.request.FourWingsReportDataset.PRESENCE_LATEST
@@ -315,35 +327,59 @@ API
 
       .. autodoc2-docstring:: gfwapiclient.resources.fourwings.report.models.request.FourWingsReportDataset.PRESENCE_LATEST
 
-.. py:class:: FourWingsGeometry(/, **data: typing.Any)
+   .. py:attribute:: PRESENCE_V5_0
+      :canonical: gfwapiclient.resources.fourwings.report.models.request.FourWingsReportDataset.PRESENCE_V5_0
+      :value: 'public-global-presence:v5.0'
+
+      .. autodoc2-docstring:: gfwapiclient.resources.fourwings.report.models.request.FourWingsReportDataset.PRESENCE_V5_0
+
+   .. py:attribute:: PRESENCE_V4_0
+      :canonical: gfwapiclient.resources.fourwings.report.models.request.FourWingsReportDataset.PRESENCE_V4_0
+      :value: 'public-global-presence:v4.0'
+
+      .. autodoc2-docstring:: gfwapiclient.resources.fourwings.report.models.request.FourWingsReportDataset.PRESENCE_V4_0
+
+   .. py:attribute:: PRESENCE_V3_0
+      :canonical: gfwapiclient.resources.fourwings.report.models.request.FourWingsReportDataset.PRESENCE_V3_0
+      :value: 'public-global-presence:v3.0'
+
+      .. autodoc2-docstring:: gfwapiclient.resources.fourwings.report.models.request.FourWingsReportDataset.PRESENCE_V3_0
+
+   .. py:attribute:: SAR_PRESENCE_LATEST
+      :canonical: gfwapiclient.resources.fourwings.report.models.request.FourWingsReportDataset.SAR_PRESENCE_LATEST
+      :value: 'public-global-sar-presence:latest'
+
+      .. autodoc2-docstring:: gfwapiclient.resources.fourwings.report.models.request.FourWingsReportDataset.SAR_PRESENCE_LATEST
+
+   .. py:attribute:: SAR_PRESENCE_V5_0
+      :canonical: gfwapiclient.resources.fourwings.report.models.request.FourWingsReportDataset.SAR_PRESENCE_V5_0
+      :value: 'public-global-sar-presence:v5.0'
+
+      .. autodoc2-docstring:: gfwapiclient.resources.fourwings.report.models.request.FourWingsReportDataset.SAR_PRESENCE_V5_0
+
+   .. py:attribute:: SAR_PRESENCE_V4_0
+      :canonical: gfwapiclient.resources.fourwings.report.models.request.FourWingsReportDataset.SAR_PRESENCE_V4_0
+      :value: 'public-global-sar-presence:v4.0'
+
+      .. autodoc2-docstring:: gfwapiclient.resources.fourwings.report.models.request.FourWingsReportDataset.SAR_PRESENCE_V4_0
+
+   .. py:attribute:: SAR_PRESENCE_V3_0
+      :canonical: gfwapiclient.resources.fourwings.report.models.request.FourWingsReportDataset.SAR_PRESENCE_V3_0
+      :value: 'public-global-sar-presence:v3.0'
+
+      .. autodoc2-docstring:: gfwapiclient.resources.fourwings.report.models.request.FourWingsReportDataset.SAR_PRESENCE_V3_0
+
+.. py:class:: FourWingsGeometry
    :canonical: gfwapiclient.resources.fourwings.report.models.request.FourWingsGeometry
 
-   Bases: :py:obj:`gfwapiclient.base.models.BaseModel`
+   Bases: :py:obj:`gfwapiclient.base.models.GeoJson`
 
    .. autodoc2-docstring:: gfwapiclient.resources.fourwings.report.models.request.FourWingsGeometry
-
-   .. rubric:: Initialization
-
-   .. autodoc2-docstring:: gfwapiclient.resources.fourwings.report.models.request.FourWingsGeometry.__init__
-
-   .. py:attribute:: type
-      :canonical: gfwapiclient.resources.fourwings.report.models.request.FourWingsGeometry.type
-      :type: str
-      :value: 'Field(...)'
-
-      .. autodoc2-docstring:: gfwapiclient.resources.fourwings.report.models.request.FourWingsGeometry.type
-
-   .. py:attribute:: coordinates
-      :canonical: gfwapiclient.resources.fourwings.report.models.request.FourWingsGeometry.coordinates
-      :type: typing.Any
-      :value: 'Field(...)'
-
-      .. autodoc2-docstring:: gfwapiclient.resources.fourwings.report.models.request.FourWingsGeometry.coordinates
 
 .. py:class:: FourWingsReportRegion(/, **data: typing.Any)
    :canonical: gfwapiclient.resources.fourwings.report.models.request.FourWingsReportRegion
 
-   Bases: :py:obj:`gfwapiclient.base.models.BaseModel`
+   Bases: :py:obj:`gfwapiclient.base.models.Region`
 
    .. autodoc2-docstring:: gfwapiclient.resources.fourwings.report.models.request.FourWingsReportRegion
 
@@ -353,17 +389,10 @@ API
 
    .. py:attribute:: dataset
       :canonical: gfwapiclient.resources.fourwings.report.models.request.FourWingsReportRegion.dataset
-      :type: typing.Optional[str]
+      :type: typing.Optional[gfwapiclient.base.models.RegionDataset]
       :value: 'Field(...)'
 
       .. autodoc2-docstring:: gfwapiclient.resources.fourwings.report.models.request.FourWingsReportRegion.dataset
-
-   .. py:attribute:: id
-      :canonical: gfwapiclient.resources.fourwings.report.models.request.FourWingsReportRegion.id
-      :type: typing.Optional[str]
-      :value: 'Field(...)'
-
-      .. autodoc2-docstring:: gfwapiclient.resources.fourwings.report.models.request.FourWingsReportRegion.id
 
    .. py:attribute:: buffer_operation
       :canonical: gfwapiclient.resources.fourwings.report.models.request.FourWingsReportRegion.buffer_operation
@@ -480,7 +509,7 @@ API
 
    .. py:attribute:: geojson
       :canonical: gfwapiclient.resources.fourwings.report.models.request.FourWingsReportBody.geojson
-      :type: typing.Optional[gfwapiclient.resources.fourwings.report.models.request.FourWingsGeometry]
+      :type: typing.Optional[gfwapiclient.base.models.GeoJson]
       :value: 'Field(...)'
 
       .. autodoc2-docstring:: gfwapiclient.resources.fourwings.report.models.request.FourWingsReportBody.geojson

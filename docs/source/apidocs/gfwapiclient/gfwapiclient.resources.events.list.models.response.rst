@@ -57,7 +57,7 @@ API
 .. py:class:: EventListResult(data: typing.List[gfwapiclient.resources.events.list.models.response.EventListItem])
    :canonical: gfwapiclient.resources.events.list.models.response.EventListResult
 
-   Bases: :py:obj:`gfwapiclient.http.models.Result`\ [\ :py:obj:`gfwapiclient.resources.events.list.models.response.EventListItem`\ ]
+   Bases: :py:obj:`gfwapiclient.resources.events.base.models.response.EventResult`\ [\ :py:obj:`gfwapiclient.resources.events.list.models.response.EventListItem`\ ]
 
    .. autodoc2-docstring:: gfwapiclient.resources.events.list.models.response.EventListResult
 

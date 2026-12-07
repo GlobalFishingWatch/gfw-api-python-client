@@ -51,13 +51,13 @@ API
 
    .. autodoc2-docstring:: gfwapiclient.resources.datasets.resources.DatasetResource.__init__
 
-   .. py:method:: get_sar_fixed_infrastructure(*, z: typing.Optional[int] = None, x: typing.Optional[int] = None, y: typing.Optional[int] = None, geometry: typing.Optional[typing.Union[geojson_pydantic.geometries.Geometry, typing.Dict[str, typing.Any]]] = None, **kwargs: typing.Dict[str, typing.Any]) -> gfwapiclient.resources.datasets.models.response.SARFixedInfrastructureResult
+   .. py:method:: get_sar_fixed_infrastructure(*, z: typing.Optional[int] = None, x: typing.Optional[int] = None, y: typing.Optional[int] = None, geometry: typing.Optional[typing.Union[gfwapiclient.base.models.GeoJson, str, pathlib.Path, typing.Dict[str, typing.Any], gfwapiclient.base.models.SupportsGeoJsonInterface]] = None, **kwargs: typing.Any) -> gfwapiclient.resources.datasets.models.response.SARFixedInfrastructureResult
       :canonical: gfwapiclient.resources.datasets.resources.DatasetResource.get_sar_fixed_infrastructure
       :async:
 
       .. autodoc2-docstring:: gfwapiclient.resources.datasets.resources.DatasetResource.get_sar_fixed_infrastructure
 
-   .. py:method:: _prepare_get_sar_fixed_infrastructure_request_params(*, z: typing.Optional[int] = None, x: typing.Optional[int] = None, y: typing.Optional[int] = None, geometry: typing.Optional[typing.Union[geojson_pydantic.geometries.Geometry, typing.Dict[str, typing.Any]]] = None) -> gfwapiclient.resources.datasets.models.request.SARFixedInfrastructureParams
+   .. py:method:: _prepare_get_sar_fixed_infrastructure_request_params(*, z: typing.Optional[int] = None, x: typing.Optional[int] = None, y: typing.Optional[int] = None, geometry: typing.Optional[typing.Union[gfwapiclient.base.models.GeoJson, str, pathlib.Path, typing.Dict[str, typing.Any], gfwapiclient.base.models.SupportsGeoJsonInterface]] = None) -> gfwapiclient.resources.datasets.models.request.SARFixedInfrastructureParams
       :canonical: gfwapiclient.resources.datasets.resources.DatasetResource._prepare_get_sar_fixed_infrastructure_request_params
 
       .. autodoc2-docstring:: gfwapiclient.resources.datasets.resources.DatasetResource._prepare_get_sar_fixed_infrastructure_request_params
