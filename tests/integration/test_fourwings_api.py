@@ -33,6 +33,7 @@ from gfwapiclient.resources.fourwings.report.models.response import (
         FourWingsReportDataset.FISHING_EFFORT_LATEST,
         FourWingsReportDataset.FISHING_EFFORT_V5_0,
         FourWingsReportDataset.FISHING_EFFORT_V4_0,
+        FourWingsReportDataset.FISHING_EFFORT_V3_0,
     ],
 )
 @pytest.mark.integration
@@ -231,6 +232,7 @@ async def test_fourwings_create_report_generate_total_fishing_hours_per_grid_cel
         FourWingsReportDataset.SAR_PRESENCE_LATEST,
         FourWingsReportDataset.SAR_PRESENCE_V5_0,
         FourWingsReportDataset.SAR_PRESENCE_V4_0,
+        FourWingsReportDataset.SAR_PRESENCE_V3_0,
     ],
 )
 @pytest.mark.integration
@@ -316,6 +318,7 @@ async def test_fourwings_create_report_generate_sar_vessel_detection_matched_eez
         FourWingsReportDataset.PRESENCE_LATEST,
         FourWingsReportDataset.PRESENCE_V5_0,
         FourWingsReportDataset.PRESENCE_V4_0,
+        FourWingsReportDataset.PRESENCE_V3_0,
     ],
 )
 @pytest.mark.integration

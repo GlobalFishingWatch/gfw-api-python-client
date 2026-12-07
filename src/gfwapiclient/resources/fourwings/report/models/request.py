@@ -215,6 +215,10 @@ class FourWingsReportDataset(str, Enum):
             Version 4.0 of the public global fishing activity dataset.
             See data caveats: https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/data-caveats#apparent-fishing-activity
 
+        FISHING_EFFORT_V3_0 (str):
+            Version 3.0 of the public global fishing activity dataset.
+            See data caveats: https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/data-caveats#apparent-fishing-activity
+
         PRESENCE_LATEST (str):
             The latest version of the public global vessel presence dataset.
             See data caveats: https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/data-caveats#ais-vessel-presence-caveats
@@ -225,6 +229,10 @@ class FourWingsReportDataset(str, Enum):
 
         PRESENCE_V4_0 (str):
             Version 4.0 of the public global vessel presence dataset.
+            See data caveats: https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/data-caveats#ais-vessel-presence-caveats
+
+        PRESENCE_V3_0 (str):
+            Version 3.0 of the public global vessel presence dataset.
             See data caveats: https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/data-caveats#ais-vessel-presence-caveats
 
         SAR_PRESENCE_LATEST (str):
@@ -238,19 +246,26 @@ class FourWingsReportDataset(str, Enum):
         SAR_PRESENCE_V4_0 (str):
             Version 4.0 of the public global SAR presence dataset.
             See data caveats: https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/data-caveats#sar-vessel-detections-data-caveats
+
+        SAR_PRESENCE_V3_0 (str):
+            Version 3.0 of the public global SAR presence dataset.
+            See data caveats: https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/data-caveats#sar-vessel-detections-data-caveats
     """
 
     FISHING_EFFORT_LATEST = "public-global-fishing-effort:latest"
     FISHING_EFFORT_V5_0 = "public-global-fishing-effort:v5.0"
     FISHING_EFFORT_V4_0 = "public-global-fishing-effort:v4.0"
+    FISHING_EFFORT_V3_0 = "public-global-fishing-effort:v3.0"
 
     PRESENCE_LATEST = "public-global-presence:latest"
     PRESENCE_V5_0 = "public-global-presence:v5.0"
     PRESENCE_V4_0 = "public-global-presence:v4.0"
+    PRESENCE_V3_0 = "public-global-presence:v3.0"
 
     SAR_PRESENCE_LATEST = "public-global-sar-presence:latest"
     SAR_PRESENCE_V5_0 = "public-global-sar-presence:v5.0"
     SAR_PRESENCE_V4_0 = "public-global-sar-presence:v4.0"
+    SAR_PRESENCE_V3_0 = "public-global-sar-presence:v3.0"
 
 
 class FourWingsGeometry(GeoJson):
