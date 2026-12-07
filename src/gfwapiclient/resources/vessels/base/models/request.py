@@ -57,11 +57,16 @@ class VesselDataset(str, Enum):
         VESSEL_IDENTITY_V4_0 (str):
             Version 4.0 of the public global vessel identity dataset.
             See data caveats: https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/data-caveats#vessel-api---vessel-identity-information
+
+        VESSEL_IDENTITY_V3_0 (str):
+            Version 3.0 of the public global vessel identity dataset.
+            See data caveats: https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/data-caveats#vessel-api---vessel-identity-information
     """
 
     VESSEL_IDENTITY_LATEST = "public-global-vessel-identity:latest"
     VESSEL_IDENTITY_V5_0 = "public-global-vessel-identity:v5.0"
     VESSEL_IDENTITY_V4_0 = "public-global-vessel-identity:v4.0"
+    VESSEL_IDENTITY_V3_0 = "public-global-vessel-identity:v3.0"
 
 
 class VesselRegistryInfoData(str, Enum):
@@ -100,7 +105,7 @@ class VesselInclude(str, Enum):
 
             For more details on the Vessels API data caveats, please refer to the
             official Global Fishing Watch API documentation
-            here: https://globalfishingwatch.org/our-apis/documentation#vessel-api-vessel-identity-information
+            here: https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/data-caveats#vessel-api---vessel-identity-information
     """
 
     POTENTIAL_RELATED_SELF_REPORTED_INFO = "POTENTIAL_RELATED_SELF_REPORTED_INFO"

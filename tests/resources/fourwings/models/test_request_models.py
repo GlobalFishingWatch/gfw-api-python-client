@@ -29,6 +29,10 @@ from ....base.test_geojson_models import assert_valid_geojson
             "public-global-fishing-effort:v4.0",
         ),
         (
+            FourWingsReportDataset.FISHING_EFFORT_V3_0,
+            "public-global-fishing-effort:v3.0",
+        ),
+        (
             FourWingsReportDataset.PRESENCE_LATEST,
             "public-global-presence:latest",
         ),
@@ -41,6 +45,10 @@ from ....base.test_geojson_models import assert_valid_geojson
             "public-global-presence:v4.0",
         ),
         (
+            FourWingsReportDataset.PRESENCE_V3_0,
+            "public-global-presence:v3.0",
+        ),
+        (
             FourWingsReportDataset.SAR_PRESENCE_LATEST,
             "public-global-sar-presence:latest",
         ),
@@ -51,6 +59,10 @@ from ....base.test_geojson_models import assert_valid_geojson
         (
             FourWingsReportDataset.SAR_PRESENCE_V4_0,
             "public-global-sar-presence:v4.0",
+        ),
+        (
+            FourWingsReportDataset.SAR_PRESENCE_V3_0,
+            "public-global-sar-presence:v3.0",
         ),
     ],
 )

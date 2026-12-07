@@ -59,6 +59,7 @@ def test_vessel_insight_request_body_serializes_none_vessels_dataset_id_with_def
         VesselDataset.VESSEL_IDENTITY_LATEST,
         VesselDataset.VESSEL_IDENTITY_V5_0,
         VesselDataset.VESSEL_IDENTITY_V4_0,
+        VesselDataset.VESSEL_IDENTITY_V3_0,
     ],
 )
 def test_vessel_insight_request_body_serializes_all_vessels_dataset_id_values(

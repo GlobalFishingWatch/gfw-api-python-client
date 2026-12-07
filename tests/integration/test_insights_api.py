@@ -307,6 +307,7 @@ async def test_insights_get_vessel_insights_get_insights_for_multiple_insight_ty
         VesselDataset.VESSEL_IDENTITY_LATEST,
         VesselDataset.VESSEL_IDENTITY_V5_0,
         VesselDataset.VESSEL_IDENTITY_V4_0,
+        VesselDataset.VESSEL_IDENTITY_V3_0,
     ],
 )
 @pytest.mark.integration
@@ -351,7 +352,10 @@ async def test_insights_get_vessel_insights_get_insights_for_multiple_insight_ty
     assert data.apparent_fishing is not None
     assert data.gap is not None
     assert data.coverage is not None
-    if dataset_id is not VesselDataset.VESSEL_IDENTITY_V4_0:
+    if dataset_id not in (
+        VesselDataset.VESSEL_IDENTITY_V4_0,
+        VesselDataset.VESSEL_IDENTITY_V3_0,
+    ):
         assert data.apparent_longline_set_events is not None
     assert data.vessel_identity is not None
     assert data.vessel_identity.iuu_vessel_list is not None

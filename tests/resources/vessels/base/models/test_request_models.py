@@ -20,6 +20,10 @@ from gfwapiclient.resources.vessels.base.models.request import VesselDataset
             VesselDataset.VESSEL_IDENTITY_V4_0,
             "public-global-vessel-identity:v4.0",
         ),
+        (
+            VesselDataset.VESSEL_IDENTITY_V3_0,
+            "public-global-vessel-identity:v3.0",
+        ),
     ],
 )
 def test_vessel_dataset_enum_correct_values(dataset: VesselDataset, value: str) -> None:

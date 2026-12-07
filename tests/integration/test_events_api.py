@@ -5,10 +5,10 @@ correctly retrieve and process data related to maritime events like fishing,
 encounters, and port visits. They cover various filtering scenarios based on
 curl command examples, including geometry, region, and statistical queries.
 
-For more details on the Events API, please refer to the official
+For detailed information about the Events API, refer to the official
 Global Fishing Watch API documentation:
 
-- `Events API Documentation <https://globalfishingwatch.org/our-apis/documentation#introduction-events-api>`_
+See: https://globalfishingwatch.org/our-apis/documentation/docs/v3/events
 """
 
 from pathlib import Path
@@ -42,6 +42,7 @@ from gfwapiclient.resources.events.stats.models.response import (
         EventDataset.FISHING_EVENTS_LATEST,
         EventDataset.FISHING_EVENTS_V5_0,
         EventDataset.FISHING_EVENTS_V4_0,
+        EventDataset.FISHING_EVENTS_V3_0,
     ],
 )
 @pytest.mark.integration
@@ -94,6 +95,7 @@ async def test_events_get_all_events_get_fishing_events(
         EventDataset.ENCOUNTERS_EVENTS_LATEST,
         EventDataset.ENCOUNTERS_EVENTS_V5_0,
         EventDataset.ENCOUNTERS_EVENTS_V4_0,
+        EventDataset.ENCOUNTERS_EVENTS_V3_0,
     ],
 )
 @pytest.mark.integration
@@ -148,6 +150,7 @@ async def test_events_get_all_events_get_encounter_events(
         EventDataset.LOITERING_EVENTS_LATEST,
         EventDataset.LOITERING_EVENTS_V5_0,
         EventDataset.LOITERING_EVENTS_V4_0,
+        EventDataset.LOITERING_EVENTS_V3_0,
     ],
 )
 @pytest.mark.integration
@@ -202,6 +205,7 @@ async def test_events_get_all_events_get_loitering_events(
         EventDataset.PORT_VISITS_EVENTS_LATEST,
         EventDataset.PORT_VISITS_EVENTS_V5_0,
         EventDataset.PORT_VISITS_EVENTS_V4_0,
+        EventDataset.PORT_VISITS_EVENTS_V3_1,
     ],
 )
 @pytest.mark.integration
@@ -318,6 +322,7 @@ async def test_events_get_event_by_id_get_port_visit(gfw_client: gfw.Client) -> 
         EventDataset.ENCOUNTERS_EVENTS_LATEST,
         EventDataset.ENCOUNTERS_EVENTS_V5_0,
         EventDataset.ENCOUNTERS_EVENTS_V4_0,
+        EventDataset.ENCOUNTERS_EVENTS_V3_0,
     ],
 )
 @pytest.mark.integration
@@ -360,6 +365,7 @@ async def test_events_get_events_stats_get_encounters_stats(
         EventDataset.PORT_VISITS_EVENTS_LATEST,
         EventDataset.PORT_VISITS_EVENTS_V5_0,
         EventDataset.PORT_VISITS_EVENTS_V4_0,
+        EventDataset.PORT_VISITS_EVENTS_V3_1,
     ],
 )
 @pytest.mark.integration
