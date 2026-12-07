@@ -224,3 +224,21 @@ API
       :value: None
 
       .. autodoc2-docstring:: gfwapiclient.resources.fourwings.report.models.response.FourWingsReportResult._data
+
+   .. py:property:: vessel_ids
+      :canonical: gfwapiclient.resources.fourwings.report.models.response.FourWingsReportResult.vessel_ids
+      :type: typing.List[str]
+
+      .. autodoc2-docstring:: gfwapiclient.resources.fourwings.report.models.response.FourWingsReportResult.vessel_ids
+
+   .. py:property:: first_transmission_dates
+      :canonical: gfwapiclient.resources.fourwings.report.models.response.FourWingsReportResult.first_transmission_dates
+      :type: typing.List[datetime.date]
+
+      .. autodoc2-docstring:: gfwapiclient.resources.fourwings.report.models.response.FourWingsReportResult.first_transmission_dates
+
+   .. py:property:: last_transmission_dates
+      :canonical: gfwapiclient.resources.fourwings.report.models.response.FourWingsReportResult.last_transmission_dates
+      :type: typing.List[datetime.date]
+
+      .. autodoc2-docstring:: gfwapiclient.resources.fourwings.report.models.response.FourWingsReportResult.last_transmission_dates

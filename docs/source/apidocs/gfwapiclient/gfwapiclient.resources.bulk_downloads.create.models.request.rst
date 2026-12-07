@@ -77,7 +77,7 @@ API
 
    .. py:attribute:: geojson
       :canonical: gfwapiclient.resources.bulk_downloads.create.models.request.BulkReportCreateBody.geojson
-      :type: typing.Optional[gfwapiclient.resources.bulk_downloads.base.models.request.BulkReportGeometry]
+      :type: typing.Optional[gfwapiclient.base.models.Geometry]
       :value: 'Field(...)'
 
       .. autodoc2-docstring:: gfwapiclient.resources.bulk_downloads.create.models.request.BulkReportCreateBody.geojson

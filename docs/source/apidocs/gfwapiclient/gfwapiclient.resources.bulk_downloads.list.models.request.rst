@@ -88,3 +88,10 @@ API
       :value: 'Field(...)'
 
       .. autodoc2-docstring:: gfwapiclient.resources.bulk_downloads.list.models.request.BulkReportListParams.status
+
+   .. py:attribute:: dataset
+      :canonical: gfwapiclient.resources.bulk_downloads.list.models.request.BulkReportListParams.dataset
+      :type: typing.Optional[typing.Union[gfwapiclient.resources.bulk_downloads.base.models.request.BulkReportDataset, str]]
+      :value: 'Field(...)'
+
+      .. autodoc2-docstring:: gfwapiclient.resources.bulk_downloads.list.models.request.BulkReportListParams.dataset

@@ -36,6 +36,9 @@ Data
    * - :py:obj:`_ResultItemT <gfwapiclient.http.models.response._ResultItemT>`
      - .. autodoc2-docstring:: gfwapiclient.http.models.response._ResultItemT
           :summary:
+   * - :py:obj:`_ResultItemMappedT <gfwapiclient.http.models.response._ResultItemMappedT>`
+     - .. autodoc2-docstring:: gfwapiclient.http.models.response._ResultItemMappedT
+          :summary:
    * - :py:obj:`_ResultT <gfwapiclient.http.models.response._ResultT>`
      - .. autodoc2-docstring:: gfwapiclient.http.models.response._ResultT
           :summary:
@@ -65,6 +68,12 @@ API
    :value: 'TypeVar(...)'
 
    .. autodoc2-docstring:: gfwapiclient.http.models.response._ResultItemT
+
+.. py:data:: _ResultItemMappedT
+   :canonical: gfwapiclient.http.models.response._ResultItemMappedT
+   :value: 'TypeVar(...)'
+
+   .. autodoc2-docstring:: gfwapiclient.http.models.response._ResultItemMappedT
 
 .. py:class:: Result(*, data: typing.Union[typing.List[gfwapiclient.http.models.response._ResultItemT], gfwapiclient.http.models.response._ResultItemT])
    :canonical: gfwapiclient.http.models.response.Result
@@ -100,6 +109,46 @@ API
       :canonical: gfwapiclient.http.models.response.Result.df
 
       .. autodoc2-docstring:: gfwapiclient.http.models.response.Result.df
+
+   .. py:method:: filter(*, predicate: typing.Optional[typing.Callable[[gfwapiclient.http.models.response._ResultItemT], bool]] = None) -> Result[_ResultItemT]
+      :canonical: gfwapiclient.http.models.response.Result.filter
+
+      .. autodoc2-docstring:: gfwapiclient.http.models.response.Result.filter
+
+   .. py:method:: find(*, predicate: typing.Optional[typing.Callable[[gfwapiclient.http.models.response._ResultItemT], bool]] = None) -> typing.Optional[gfwapiclient.http.models.response._ResultItemT]
+      :canonical: gfwapiclient.http.models.response.Result.find
+
+      .. autodoc2-docstring:: gfwapiclient.http.models.response.Result.find
+
+   .. py:method:: map(*, mapper: typing.Callable[[gfwapiclient.http.models.response._ResultItemT], gfwapiclient.http.models.response._ResultItemMappedT]) -> typing.Iterator[gfwapiclient.http.models.response._ResultItemMappedT]
+      :canonical: gfwapiclient.http.models.response.Result.map
+
+      .. autodoc2-docstring:: gfwapiclient.http.models.response.Result.map
+
+   .. py:method:: flat_map(*, mapper: typing.Callable[[gfwapiclient.http.models.response._ResultItemT], typing.Union[gfwapiclient.http.models.response._ResultItemMappedT, typing.Iterable[gfwapiclient.http.models.response._ResultItemMappedT]]]) -> typing.Iterator[gfwapiclient.http.models.response._ResultItemMappedT]
+      :canonical: gfwapiclient.http.models.response.Result.flat_map
+
+      .. autodoc2-docstring:: gfwapiclient.http.models.response.Result.flat_map
+
+   .. py:method:: _iter_data() -> typing.Iterator[gfwapiclient.http.models.response._ResultItemT]
+      :canonical: gfwapiclient.http.models.response.Result._iter_data
+
+      .. autodoc2-docstring:: gfwapiclient.http.models.response.Result._iter_data
+
+   .. py:method:: __iter__() -> typing.Iterator[gfwapiclient.http.models.response._ResultItemT]
+      :canonical: gfwapiclient.http.models.response.Result.__iter__
+
+      .. autodoc2-docstring:: gfwapiclient.http.models.response.Result.__iter__
+
+   .. py:method:: __len__() -> int
+      :canonical: gfwapiclient.http.models.response.Result.__len__
+
+      .. autodoc2-docstring:: gfwapiclient.http.models.response.Result.__len__
+
+   .. py:method:: __add__(other: object) -> Result[_ResultItemT]
+      :canonical: gfwapiclient.http.models.response.Result.__add__
+
+      .. autodoc2-docstring:: gfwapiclient.http.models.response.Result.__add__
 
 .. py:data:: _ResultT
    :canonical: gfwapiclient.http.models.response._ResultT

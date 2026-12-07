@@ -4,7 +4,8 @@ This package provides base functionalities and models for interacting with the
 Global Fishing Watch Events API. It includes common data structures and utilities
 used across different Events API endpoints.
 
-For more details on the Events API, please refer to the official
-`Global Fishing Watch Events API Documentation
-<https://globalfishingwatch.org/our-apis/documentation#events-api>`_.
+For detailed information about the Events API, please refer to the official
+Global Fishing Watch API documentation:
+
+See: https://globalfishingwatch.org/our-apis/documentation/docs/v3/events
 """

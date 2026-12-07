@@ -48,6 +48,16 @@ class VesselResource(BaseResource):
     This resource provides methods to interact with the Vessels API,
     allowing retrieval of vessel information including search, list by IDs,
     and retrieval by ID.
+
+    For detailed information about the Vessels API, please refer to the official
+    Global Fishing Watch API documentation:
+
+    See: https://globalfishingwatch.org/our-apis/documentation/docs/v3/vessels
+
+    For more details on the Vessels API data caveats, please refer to the
+    official Global Fishing Watch API documentation:
+
+    See: https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/data-caveats#vessel-api---vessel-identity-information
     """
 
     async def search_vessels(
@@ -60,9 +70,19 @@ class VesselResource(BaseResource):
         where: Optional[str] = None,
         match_fields: Optional[Union[List[VesselMatchField], List[str]]] = None,
         includes: Optional[Union[List[VesselSearchInclude], List[str]]] = None,
-        **kwargs: Dict[str, Any],
+        **kwargs: Any,
     ) -> VesselSearchResult:
         """Search vessels based on provided parameters.
+
+        For detailed information about the Vessels Search API endpoint, please
+        refer to the official Global Fishing Watch API documentation:
+
+        See: https://globalfishingwatch.org/our-apis/documentation/docs/v3/vessels/search
+
+        For more details on the Vessels Search data caveats, please refer to the
+        official Global Fishing Watch API documentation:
+
+        See: https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/data-caveats#vessel-api---vessel-identity-information
 
         Args:
             since (Optional[str], default=None):
@@ -77,8 +97,13 @@ class VesselResource(BaseResource):
             datasets (Optional[Union[List[VesselDataset], List[str]]], default=["public-global-vessel-identity:latest"]):
                 Specify the datasets that will be used to search the vessel.
                 Defaults to `["public-global-vessel-identity:latest"]`.
-                Allowed values: `"public-global-vessel-identity:latest"`.
+                Allowed values: `"public-global-vessel-identity:latest"`,
+                `"public-global-vessel-identity:v5.0"`, `"public-global-vessel-identity:v4.0"`,
+                `"public-global-vessel-identity:v3.0"`.
                 Example: `["public-global-vessel-identity:latest"]`.
+
+                **Important:** We recommend using the `latest` dataset alias to ensure access
+                to the latest data improvements.
 
             query (Optional[str], default=None):
                 Free form query that allows you to search a vessel by sending some identifier,
@@ -143,9 +168,19 @@ class VesselResource(BaseResource):
         includes: Optional[List[VesselInclude]] = None,
         match_fields: Optional[List[VesselMatchField]] = None,
         vessel_groups: Optional[List[str]] = None,
-        **kwargs: Dict[str, Any],
+        **kwargs: Any,
     ) -> VesselListResult:
         """Get a list of vessels by their IDs.
+
+        For detailed information about the Get Vessels by IDs API endpoint, please
+        refer to the official Global Fishing Watch API documentation:
+
+        See: https://globalfishingwatch.org/our-apis/documentation/docs/v3/vessels/get-vessels
+
+        For more details on the Get Vessels by IDs data caveats, please refer to the
+        official Global Fishing Watch API documentation:
+
+        See: https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/data-caveats#vessel-api---vessel-identity-information
 
         Args:
             ids (List[str]):
@@ -155,8 +190,13 @@ class VesselResource(BaseResource):
             datasets (Optional[Union[List[VesselDataset], List[str]]], default=["public-global-vessel-identity:latest"]):
                 Specify the datasets that will be used to search the vessel.
                 Defaults to `["public-global-vessel-identity:latest"]`.
-                Allowed values: `"public-global-vessel-identity:latest"`.
+                Allowed values: `"public-global-vessel-identity:latest"`,
+                `"public-global-vessel-identity:v5.0"`, `"public-global-vessel-identity:v4.0"`,
+                `"public-global-vessel-identity:v3.0"`.
                 Example: `["public-global-vessel-identity:latest"]`.
+
+                **Important:** We recommend using the `latest` dataset alias to ensure access
+                to the latest data improvements.
 
             registries_info_data (Optional[Union[VesselRegistryInfoData, str]], default="ALL"):
                 The response doesn't include all registry info data by default.
@@ -170,6 +210,14 @@ class VesselResource(BaseResource):
                 This query param allows to add extra information to the response. Defaults to `["POTENTIAL_RELATED_SELF_REPORTED_INFO"]`.
                 Allowed values: `"POTENTIAL_RELATED_SELF_REPORTED_INFO"`.
                 Example: `["POTENTIAL_RELATED_SELF_REPORTED_INFO"]`.
+
+                This include provides related `vessel ids` identified through
+                matching with vessel registry records. It represents Global Fishing Watch's
+                best estimate for linking AIS (self-reported) vessel positions to Vessel
+                Identity information derived from public registries.
+
+                See how the Vessel API is used in the Vessel Viewer
+                here: https://globalfishingwatch.org/our-apis/assets/2024_Vessel_Viewer_and_APIs_behind_It.pdf
 
             match_fields (Optional[Union[List[VesselMatchField], List[str]]], default=None):
                 This query param allows to filter by matchFields levels. Defaults to `None`.
@@ -220,9 +268,19 @@ class VesselResource(BaseResource):
         registries_info_data: Optional[Union[VesselRegistryInfoData, str]] = None,
         includes: Optional[Union[List[VesselInclude], List[str]]] = None,
         match_fields: Optional[Union[List[VesselMatchField], List[str]]] = None,
-        **kwargs: Dict[str, Any],
+        **kwargs: Any,
     ) -> VesselDetailResult:
         """Get vessel details by ID.
+
+        For detailed information about the Get Vessel by ID API endpoint, please
+        refer to the official Global Fishing Watch API documentation:
+
+        See: https://globalfishingwatch.org/our-apis/documentation/docs/v3/vessels/get-one-vessel
+
+        For more details on the Get Vessel by ID data caveats, please refer to the
+        official Global Fishing Watch API documentation:
+
+        See: https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/data-caveats#vessel-api---vessel-identity-information
 
         Args:
             id (str):
@@ -231,8 +289,13 @@ class VesselResource(BaseResource):
 
             dataset (Optional[Union[VesselDataset, str]], default="public-global-vessel-identity:latest"):
                 Specify the dataset that will be used to search the vessel. Defaults to `"public-global-vessel-identity:latest"`.
-                Allowed values: `"public-global-vessel-identity:latest"`.
+                Allowed values: `"public-global-vessel-identity:latest"`,
+                `"public-global-vessel-identity:v5.0"`, `"public-global-vessel-identity:v4.0"`,
+                `"public-global-vessel-identity:v3.0"`.
                 Example: `"public-global-vessel-identity:latest"`.
+
+                **Important:** We recommend using the `latest` dataset alias to ensure access
+                to the latest data improvements.
 
             registries_info_data (Optional[Union[VesselRegistryInfoData, str]], default="ALL"):
                 The response doesn't include all registry info data by default.
@@ -246,6 +309,14 @@ class VesselResource(BaseResource):
                 This query param allows to add extra information to the response. Defaults to `["POTENTIAL_RELATED_SELF_REPORTED_INFO"]`.
                 Allowed values: `"POTENTIAL_RELATED_SELF_REPORTED_INFO"`.
                 Example: `["POTENTIAL_RELATED_SELF_REPORTED_INFO"]`.
+
+                This include provides related `vessel ids` identified through
+                matching with vessel registry records. It represents Global Fishing Watch's
+                best estimate for linking AIS (self-reported) vessel positions to Vessel
+                Identity information derived from public registries.
+
+                See how the Vessel API is used in the Vessel Viewer
+                here: https://globalfishingwatch.org/our-apis/assets/2024_Vessel_Viewer_and_APIs_behind_It.pdf
 
             match_fields (Optional[Union[List[VesselMatchField], List[str]]], default=None):
                 This query param allows to filter by matchFields levels. Defaults to `None`.

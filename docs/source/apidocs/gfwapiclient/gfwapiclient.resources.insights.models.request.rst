@@ -67,6 +67,12 @@ API
 
    .. autodoc2-docstring:: gfwapiclient.resources.insights.models.request.VesselInsightInclude.__init__
 
+   .. py:attribute:: COVERAGE
+      :canonical: gfwapiclient.resources.insights.models.request.VesselInsightInclude.COVERAGE
+      :value: 'COVERAGE'
+
+      .. autodoc2-docstring:: gfwapiclient.resources.insights.models.request.VesselInsightInclude.COVERAGE
+
    .. py:attribute:: FISHING
       :canonical: gfwapiclient.resources.insights.models.request.VesselInsightInclude.FISHING
       :value: 'FISHING'
@@ -79,17 +85,29 @@ API
 
       .. autodoc2-docstring:: gfwapiclient.resources.insights.models.request.VesselInsightInclude.GAP
 
-   .. py:attribute:: COVERAGE
-      :canonical: gfwapiclient.resources.insights.models.request.VesselInsightInclude.COVERAGE
-      :value: 'COVERAGE'
+   .. py:attribute:: LONGLINE_SETS
+      :canonical: gfwapiclient.resources.insights.models.request.VesselInsightInclude.LONGLINE_SETS
+      :value: 'LONGLINE-SETS'
 
-      .. autodoc2-docstring:: gfwapiclient.resources.insights.models.request.VesselInsightInclude.COVERAGE
+      .. autodoc2-docstring:: gfwapiclient.resources.insights.models.request.VesselInsightInclude.LONGLINE_SETS
+
+   .. py:attribute:: VESSEL_IDENTITY_FLAG_CHANGES
+      :canonical: gfwapiclient.resources.insights.models.request.VesselInsightInclude.VESSEL_IDENTITY_FLAG_CHANGES
+      :value: 'VESSEL-IDENTITY-FLAG-CHANGES'
+
+      .. autodoc2-docstring:: gfwapiclient.resources.insights.models.request.VesselInsightInclude.VESSEL_IDENTITY_FLAG_CHANGES
 
    .. py:attribute:: VESSEL_IDENTITY_IUU_VESSEL_LIST
       :canonical: gfwapiclient.resources.insights.models.request.VesselInsightInclude.VESSEL_IDENTITY_IUU_VESSEL_LIST
       :value: 'VESSEL-IDENTITY-IUU-VESSEL-LIST'
 
       .. autodoc2-docstring:: gfwapiclient.resources.insights.models.request.VesselInsightInclude.VESSEL_IDENTITY_IUU_VESSEL_LIST
+
+   .. py:attribute:: VESSEL_IDENTITY_MOU_LIST
+      :canonical: gfwapiclient.resources.insights.models.request.VesselInsightInclude.VESSEL_IDENTITY_MOU_LIST
+      :value: 'VESSEL-IDENTITY-MOU-LIST'
+
+      .. autodoc2-docstring:: gfwapiclient.resources.insights.models.request.VesselInsightInclude.VESSEL_IDENTITY_MOU_LIST
 
 .. py:class:: VesselInsightDatasetVessel(/, **data: typing.Any)
    :canonical: gfwapiclient.resources.insights.models.request.VesselInsightDatasetVessel
@@ -104,7 +122,7 @@ API
 
    .. py:attribute:: dataset_id
       :canonical: gfwapiclient.resources.insights.models.request.VesselInsightDatasetVessel.dataset_id
-      :type: str
+      :type: gfwapiclient.resources.vessels.base.models.request.VesselDataset
       :value: 'Field(...)'
 
       .. autodoc2-docstring:: gfwapiclient.resources.insights.models.request.VesselInsightDatasetVessel.dataset_id

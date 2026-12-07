@@ -57,7 +57,7 @@ API
 .. py:class:: EventDetailResult(data: gfwapiclient.resources.events.detail.models.response.EventDetailItem)
    :canonical: gfwapiclient.resources.events.detail.models.response.EventDetailResult
 
-   Bases: :py:obj:`gfwapiclient.http.models.Result`\ [\ :py:obj:`gfwapiclient.resources.events.detail.models.response.EventDetailItem`\ ]
+   Bases: :py:obj:`gfwapiclient.resources.events.base.models.response.EventResult`\ [\ :py:obj:`gfwapiclient.resources.events.detail.models.response.EventDetailItem`\ ]
 
    .. autodoc2-docstring:: gfwapiclient.resources.events.detail.models.response.EventDetailResult
 

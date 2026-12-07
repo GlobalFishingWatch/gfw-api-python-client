@@ -5,11 +5,8 @@ various Bulk Download API endpoints.
 """
 
 from enum import Enum
-from typing import Any, Optional, Union
 
-from pydantic import Field
-
-from gfwapiclient.base.models import BaseModel
+from gfwapiclient.base.models import GeoJson, Region
 
 
 __all__ = [
@@ -22,24 +19,42 @@ __all__ = [
 
 
 class BulkReportDataset(str, Enum):
-    """Bulk report dataset.
+    """Bulk download (report) API dataset.
 
-    For more details on the Bulk Download API supported datasets, please refer
-    to the official Global Fishing Watch API documentation:
+    For more details about the Bulk Download API supported datasets, dataset versioning,
+    and data caveats, refer to the official Global Fishing Watch API documentation:
 
-    See: https://globalfishingwatch.org/our-apis/documentation#bulk-report-body-only-for-post-request
+    See: https://globalfishingwatch.org/our-apis/documentation/docs/v3/bulk-download#supported-bulk-download-api-datasets
 
-    See: https://globalfishingwatch.org/our-apis/documentation#supported-bulk-download-api-datasets
+    See: https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/key-concepts#api-dataset
 
-    See: https://globalfishingwatch.org/our-apis/documentation#api-dataset
+    See: https://globalfishingwatch.org/our-apis/documentation/docs/v3/bulk-download
+
+    See: https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/data-caveats
+
+    **Important:**
+
+    We recommend using the `latest` dataset alias to ensure access
+    to the latest data improvements. When requesting a dataset using
+    the `latest` alias, the API returns the resolved, specific dataset
+    version in the `x-datasets` response header. This allows callers
+    to identify the exact dataset version used to generate the response.
+
+    For reproducibility, callers may alternatively request a specific
+    dataset version using its corresponding version tag.
 
     Attributes:
         FIXED_INFRASTRUCTURE_DATA_LATEST (str):
-            Latest public fixed infrastructure data dataset.
-            See data caveats: https://globalfishingwatch.org/our-apis/documentation#sar-fixed-infrastructure-data-caveats
+            The latest version of the public fixed infrastructure data dataset.
+            See data caveats: https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/data-caveats#sar-fixed-infrastructure-data-caveats
+
+        FIXED_INFRASTRUCTURE_DATA_V1_1 (str):
+            Version 1.1 of the public fixed infrastructure data dataset.
+            See data caveats: https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/data-caveats#sar-fixed-infrastructure-data-caveats
     """
 
     FIXED_INFRASTRUCTURE_DATA_LATEST = "public-fixed-infrastructure-data:latest"
+    FIXED_INFRASTRUCTURE_DATA_V1_1 = "public-fixed-infrastructure-data:v1.1"
 
 
 class BulkReportFormat(str, Enum):
@@ -48,7 +63,7 @@ class BulkReportFormat(str, Enum):
     For more details on the Bulk Download API supported result formats, please refer
     to the official Global Fishing Watch API documentation:
 
-    See: https://globalfishingwatch.org/our-apis/documentation#bulk-report-body-only-for-post-request
+    See: https://globalfishingwatch.org/our-apis/documentation/docs/v3/bulk-download/create-bulk-report#request-body
 
     Attributes:
         CSV (str):
@@ -62,7 +77,7 @@ class BulkReportFormat(str, Enum):
     JSON = "JSON"
 
 
-class BulkReportGeometry(BaseModel):
+class BulkReportGeometry(GeoJson):
     """Bulk report GeoJSON-like geometry input.
 
     Represents a GeoJSON-compatible custom area of interest used for filtering
@@ -71,21 +86,13 @@ class BulkReportGeometry(BaseModel):
     For more details on the Bulk Download API supported geojson/geometries, please
     refer to the official Global Fishing Watch API documentation:
 
-    See: https://globalfishingwatch.org/our-apis/documentation#bulk-report-body-only-for-post-request
-
-    Attributes:
-        type (str):
-            The type of geometry (e.g., "Polygon").
-
-        coordinates (Any):
-            Geometry coordinates as a list or nested lists.
+    See: https://globalfishingwatch.org/our-apis/documentation/docs/v3/bulk-download/create-bulk-report#request-body
     """
 
-    type: str = Field(...)
-    coordinates: Any = Field(...)
+    pass
 
 
-class BulkReportRegion(BaseModel):
+class BulkReportRegion(Region):
     """Bulk report region of interest.
 
     Represents a predefined area of interest used for filtering bulk report data.
@@ -93,20 +100,14 @@ class BulkReportRegion(BaseModel):
     For more details on the Bulk Download API supported regions, please refer to the
     official Global Fishing Watch API documentation:
 
-    See: https://globalfishingwatch.org/our-apis/documentation#bulk-report-body-only-for-post-request
+    See: https://globalfishingwatch.org/our-apis/documentation/docs/v3/bulk-download/create-bulk-report#request-body
 
-    See: https://globalfishingwatch.org/our-apis/documentation#regions
+    See: https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/reference-data#regions
 
-    Attributes:
-        dataset (Optional[str]):
-            Dataset containing the region of interest (e.g. `"public-eez-areas"`).
-
-        id (Optional[Union[str, int]]):
-            Region of interest identifier (ID) (e.g. `8466`).
+    See: https://globalfishingwatch.org/our-apis/documentation/docs/v3/datasets/regions
     """
 
-    dataset: Optional[str] = Field(None, alias="dataset")
-    id: Optional[Union[str, int]] = Field(None, alias="id")
+    pass
 
 
 class BulkReportFileType(str, Enum):
@@ -115,7 +116,7 @@ class BulkReportFileType(str, Enum):
     For more details on the Bulk Download API supported file types, please refer to the
     official Global Fishing Watch API documentation:
 
-    See: https://globalfishingwatch.org/our-apis/documentation#download-bulk-report-url-parameters-for-get-requests
+    See: https://globalfishingwatch.org/our-apis/documentation/docs/v3/bulk-download/download-file#parameters-query
 
     Attributes:
         DATA (str):

@@ -1,8 +1,8 @@
-"""Global Fishing Watch (GFW) API Python Client - Vessels Insights API Response Models."""
+"""Global Fishing Watch (GFW) API Python Client - Get Vessels Insights API Response Models."""
 
 import datetime
 
-from typing import List, Optional, Type
+from typing import Any, Dict, List, Optional, Type
 
 from pydantic import Field
 
@@ -57,7 +57,7 @@ class Gap(BaseModel):
     """AIS off insights.
 
     Attributes:
-        datasets ( Optional[List[str]], default=None):
+        datasets (Optional[List[str]], default=None):
             The datasets used for AIS off insights.
 
         historical_counters (Optional[PeriodicCounters], default=None):
@@ -134,8 +134,8 @@ class ApparentFishing(BaseModel):
     )
 
 
-class IuuListPeriod(BaseModel):
-    """IUU list period.
+class PeriodicValue(BaseModel):
+    """Periodic vessel value (i.e., `FLAG CHANGE`, `IUU`, `MOU` etc.).
 
     Attributes:
         from_ (Optional[datetime.datetime], default=None):
@@ -143,17 +143,21 @@ class IuuListPeriod(BaseModel):
 
         to (Optional[datetime.datetime], default=None):
             The end date of the period.
+
+        value (Optional[Any], default=None):
+            The value of the period.
     """
 
     from_: Optional[datetime.datetime] = Field(None, alias="from")
     to: Optional[datetime.datetime] = Field(None, alias="to")
+    value: Optional[Any] = Field(None, alias="value")
 
 
-class IuuVesselList(BaseModel):
-    """IUU vessel list.
+class PeriodicValueList(BaseModel):
+    """Periodic vessel value (i.e., `FLAG CHANGE`, `IUU`, `MOU` etc.) list.
 
     Attributes:
-        values_in_the_period (Optional[List[IuuListPeriod]], default=None):
+        values_in_the_period (Optional[List[PeriodicValue]], default=None):
             The values in the period.
 
         total_times_listed (Optional[int], default=None):
@@ -163,7 +167,7 @@ class IuuVesselList(BaseModel):
             The total times listed in the period.
     """
 
-    values_in_the_period: Optional[List[IuuListPeriod]] = Field(
+    values_in_the_period: Optional[List[PeriodicValue]] = Field(
         None, alias="valuesInThePeriod"
     )
     total_times_listed: Optional[int] = Field(None, alias="totalTimesListed")
@@ -172,23 +176,114 @@ class IuuVesselList(BaseModel):
     )
 
 
+class FlagsChanges(PeriodicValueList):
+    """Periodic FLAG CHANGES list."""
+
+    pass
+
+
+class IuuVesselList(PeriodicValueList):
+    """Periodic IUU vessel list."""
+
+    pass
+
+
+class MouList(PeriodicValueList):
+    """Periodic MOU vessel list."""
+
+    pass
+
+
 class VesselIdentity(BaseModel):
-    """IUU (Illegal, Unreported, or Unregulated) insights.
+    """FLAG CHANGES, IUU (Illegal, Unreported, or Unregulated), and MOU insights.
 
     Attributes:
         datasets (Optional[List[str]], default=None):
             The datasets used for IUU insights.
 
+        flag_changes (Optional[FlagsChanges], default=None):
+            The FLAG CHANGES list.
+
         iuu_vessel_list (Optional[IuuVesselList], default=None):
             The IUU vessel list.
+
+        mou_list (Optional[Optional[Dict[str, MouList]]], default=None):
+            The MOU vessel list.
     """
 
     datasets: Optional[List[str]] = Field(None, alias="datasets")
+    flag_changes: Optional[FlagsChanges] = Field(None, alias="flagsChanges")
     iuu_vessel_list: Optional[IuuVesselList] = Field(None, alias="iuuVesselList")
+    mou_list: Optional[Optional[Dict[str, MouList]]] = Field(None, alias="mouList")
+
+
+class LongLineSetIndicator(BaseModel):
+    """Longline set indicator.
+
+    Represents the count and event IDs for a particular longline set
+    indicator.
+
+    Attributes:
+        count (Optional[int], default=None):
+            The number of longline set events represented by the indicator.
+
+        entries (Optional[List[str]], default=None):
+            The list of longline set event IDs represented by the indicator.
+    """
+
+    count: Optional[int] = Field(None, alias="count")
+    entries: Optional[List[str]] = Field(None, alias="entries")
+
+
+class ApparentLongLineSetEvents(BaseModel):
+    """Apparent longline set events insights.
+
+    Represents apparent longline set events and their day/night indicators.
+
+    Attributes:
+        datasets (Optional[List[str]], default=None):
+            The datasets used for apparent longline set events insights.
+
+        count (Optional[int], default=None):
+            The total number of apparent longline set events.
+
+        entirely_day (Optional[LongLineSetIndicator], default=None):
+            Longline set events classified as entirely during the day.
+
+        mostly_day (Optional[LongLineSetIndicator], default=None):
+            Longline set events classified as mostly during the day.
+
+        day_and_night (Optional[LongLineSetIndicator], default=None):
+            Longline set events classified as occurring during both day and night.
+
+        mostly_night (Optional[LongLineSetIndicator], default=None):
+            Longline set events classified as mostly during the night.
+
+        entirely_night (Optional[LongLineSetIndicator], default=None):
+            Longline set events classified as entirely during the night.
+
+        unclassified (Optional[LongLineSetIndicator], default=None):
+            Longline set events without a day/night classification.
+    """
+
+    datasets: Optional[List[str]] = Field(None, alias="datasets")
+    count: Optional[int] = Field(None, alias="count")
+    entirely_day: Optional[LongLineSetIndicator] = Field(None, alias="entirelyDay")
+    mostly_day: Optional[LongLineSetIndicator] = Field(None, alias="mostlyDay")
+    day_and_night: Optional[LongLineSetIndicator] = Field(None, alias="dayAndNight")
+    mostly_night: Optional[LongLineSetIndicator] = Field(None, alias="mostlyNight")
+    entirely_night: Optional[LongLineSetIndicator] = Field(None, alias="entirelyNight")
+    unclassified: Optional[LongLineSetIndicator] = Field(None, alias="unclassified")
 
 
 class VesselInsightItem(ResultItem):
     """Vessel insight item.
+
+    For more details on the Get Vessels Insights API endpoint supported
+    response bodies, please refer to the official Global Fishing Watch API
+    documentation:
+
+    See: https://globalfishingwatch.org/our-apis/documentation/docs/v3/insights/insights-vessels
 
     Attributes:
         period (Optional[Period], default=None):
@@ -197,7 +292,8 @@ class VesselInsightItem(ResultItem):
         vessel_ids_without_identity (Optional[List[str]], default=None):
             The list of vessel IDs without identity.
 
-        gap (Optional[Gap], default=None): The AIS off insights.
+        gap (Optional[Gap], default=None):
+            The AIS off insights.
 
         coverage (Optional[Coverage], default=None):
             The coverage insights.
@@ -206,7 +302,10 @@ class VesselInsightItem(ResultItem):
             The apparent fishing insights.
 
         vessel_identity (Optional[VesselIdentity], default=None):
-            The IUU insights.
+            The FLAG CHANGES, IUU, and MOU insights.
+
+        apparent_longline_set_events (Optional[ApparentLongLineSetEvents], default=None):
+            The apparent longline set events insights.
     """
 
     period: Optional[Period] = Field(None, alias="period")
@@ -217,10 +316,27 @@ class VesselInsightItem(ResultItem):
     coverage: Optional[Coverage] = Field(None, alias="coverage")
     apparent_fishing: Optional[ApparentFishing] = Field(None, alias="apparentFishing")
     vessel_identity: Optional[VesselIdentity] = Field(None, alias="vesselIdentity")
+    apparent_longline_set_events: Optional[ApparentLongLineSetEvents] = Field(
+        None, alias="apparentLongLineSetEvents"
+    )
 
 
 class VesselInsightResult(Result[VesselInsightItem]):
-    """Result for Vessel Insights API endpoint."""
+    """Result for Vessel Insights API endpoint.
+
+    For more details on the Get Vessels Insights API endpoint supported
+    response bodies, please refer to the official Global Fishing Watch API
+    documentation:
+
+    See: https://globalfishingwatch.org/our-apis/documentation/docs/v3/insights/insights-vessels
+
+    Attributes:
+        _result_item_class (Type[VesselInsightItem]):
+            The model used for individual result items.
+
+        _data (VesselInsightItem):
+            The vessel insight item returned in the response.
+    """
 
     _result_item_class: Type[VesselInsightItem]
     _data: VesselInsightItem
@@ -230,6 +346,6 @@ class VesselInsightResult(Result[VesselInsightItem]):
 
         Args:
             data (VesselInsightItem):
-                The vessel insight item data.
+                The vessel insight data.
         """
         super().__init__(data=data)

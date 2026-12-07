@@ -2,10 +2,12 @@
 
 import datetime
 
+from pathlib import Path
 from typing import Any, Dict, List, Optional, Union
 
 import pydantic
 
+from gfwapiclient.base.models import GeoJson, Geometry, Region, SupportsGeoJsonInterface
 from gfwapiclient.exceptions.validation import (
     RequestBodyValidationError,
     RequestParamsValidationError,
@@ -15,7 +17,6 @@ from gfwapiclient.resources.events.base.models.request import (
     EventConfidence,
     EventDataset,
     EventEncounterType,
-    EventGeometry,
     EventRegion,
     EventType,
     EventVesselType,
@@ -52,6 +53,26 @@ class EventResource(BaseResource):
 
     This resource provides methods for retrieving event data, including lists of
     events, individual events by ID, and event statistics.
+
+    For detailed information about the Events API, please refer to the official
+    Global Fishing Watch API documentation:
+
+    See: https://globalfishingwatch.org/our-apis/documentation/docs/v3/events
+
+    For more details on the Events data caveats, please refer to the official
+    Global Fishing Watch API documentation:
+
+    See: https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/data-caveats#how-are-the-events-estimated
+
+    See: https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/data-caveats#encounter-event
+
+    See: https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/data-caveats#loitering-event
+
+    See: https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/data-caveats#port-visit-events
+
+    See: https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/data-caveats#apparent-fishing-events
+
+    See: https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/data-caveats#ais-off-event-aka-gap
     """
 
     async def get_all_events(
@@ -68,24 +89,46 @@ class EventResource(BaseResource):
         vessel_types: Optional[Union[List[EventVesselType], List[str]]] = None,
         vessel_groups: Optional[List[str]] = None,
         flags: Optional[List[str]] = None,
-        geometry: Optional[Union[EventGeometry, Dict[str, Any]]] = None,
-        region: Optional[Union[EventRegion, Dict[str, Any]]] = None,
+        geometry: Optional[
+            Union[GeoJson, str, Path, Dict[str, Any], SupportsGeoJsonInterface]
+        ] = None,
+        region: Optional[Union[EventRegion, Region, Dict[str, Any]]] = None,
         limit: Optional[int] = None,
         offset: Optional[int] = None,
         sort: Optional[str] = None,
-        **kwargs: Dict[str, Any],
+        **kwargs: Any,
     ) -> EventListResult:
         """Get All Events.
 
         Retrieves a list of events based on specified criteria.
 
+        For detailed information about the Get All Events API endpoint, please
+        refer to the official Global Fishing Watch API documentation:
+
+        See: https://globalfishingwatch.org/our-apis/documentation/docs/v3/events/get-all-events
+
         Args:
             datasets (Union[List[EventDataset], List[str]]):
                 Datasets to search for events.
-                Allowed values: `["public-global-encounters-events:latest", "public-global-fishing-events:latest",
-                "public-global-gaps-events:latest", "public-global-loitering-events:latest",
-                "public-global-port-visits-events:latest"]`.
+                Allowed latest values: `"public-global-encounters-events:latest"`, `"public-global-fishing-events:latest"`,
+                `"public-global-gaps-events:latest"`, `"public-global-loitering-events:latest"`,
+                `"public-global-port-visits-events:latest"`.
                 Example: `["public-global-fishing-events:latest", "public-global-encounters-events:latest"]`.
+
+                **Important:** We recommend using the `latest` dataset alias to ensure access
+                to the latest data improvements.
+
+                Allowed specific version (alias) values:
+                - Encounters events: `"public-global-encounters-events:v5.0"`, `"public-global-encounters-events:v4.0"`,
+                `"public-global-encounters-events:v3.0"`.
+                - Fishing events: `"public-global-fishing-events:v5.0"`, `"public-global-fishing-events:v4.0"`,
+                `"public-global-fishing-events:v3.0"`.
+                - Gaps events: `"public-global-gaps-events:v5.0"`, `"public-global-gaps-events:v4.0"`,
+                `"public-global-gaps-events:v3.0"`.
+                - Loitering events: `"public-global-loitering-events:v5.0"`, `"public-global-loitering-events:v4.0"`,
+                `"public-global-loitering-events:v3.0"`.
+                - Port visits events: `"public-global-port-visits-events:v5.0"`, `"public-global-port-visits-events:v4.0"`,
+                `"public-global-port-visits-events:v3.1"`.
 
             vessels (Optional[List[str]], default=None):
                 List of vessel IDs to filter events. Defaults to `None`.
@@ -137,11 +180,19 @@ class EventResource(BaseResource):
                 List of vessel flags to filter events. Defaults to `None`.
                 Example: `["USA", "CAN"]`.
 
-            geometry (Optional[Union[EventGeometry, Dict[str, Any]]], default=None):
-                Geometry to filter events. Defaults to `None`.
-                Example: `{"type": "Polygon", "coordinates": [...]}`.
+            geometry (Optional[Union[GeoJson, str, Path, Dict[str, Any], SupportsGeoJsonInterface]], default=None):
+                Custom valid GeoJSON geometry to filter the events. Either a path to a
+                spatial file (e.g., GeoJSON, Shapefile, etc.), GeoJSON-like object
+                (e.g., JSON string, dictionary, `geopandas.GeoDataFrame`, `shapely`,
+                an object implementing `__geo_interface__` etc.) or `GeoJson` model instance.
+                Spatial files are loaded using
+                [geopandas.read_file](https://geopandas.org/en/stable/docs/reference/api/geopandas.read_file.html)
+                and supported formats depend on a properly configured
+                [geopandas/GDAL installation](https://geopandas.org/en/stable/getting_started/install.html#installing-with-pip).
+                Defaults to `None`.
+                Example: `{"type": "Polygon", "coordinates": [...]}`, or `/path/to/your/custom/region.shp`.
 
-            region (Optional[Union[EventRegion, Dict[str, Any]]], default=None):
+            region (Optional[Union[EventRegion, Region, Dict[str, Any]]], default=None):
                 Region to filter events. Defaults to `None`.
                 Example: `{"dataset": "public-eez-areas", "id": "5690"}`.
 
@@ -210,11 +261,16 @@ class EventResource(BaseResource):
         *,
         id: str,
         dataset: Union[EventDataset, str],
-        **kwargs: Dict[str, Any],
+        **kwargs: Any,
     ) -> EventDetailResult:
         """Get one by Event ID.
 
         Retrieves a single event by its ID.
+
+        For detailed information about the Get One Event By ID API endpoint, please
+        refer to the official Global Fishing Watch API documentation:
+
+        See: https://globalfishingwatch.org/our-apis/documentation/docs/v3/events/get-one-event
 
         Args:
             id (str):
@@ -223,10 +279,25 @@ class EventResource(BaseResource):
 
             dataset (Union[EventDataset, str]):
                 The dataset to search for the event in.
-                Allowed values: `["public-global-encounters-events:latest", "public-global-fishing-events:latest",
-                "public-global-gaps-events:latest", "public-global-loitering-events:latest",
-                "public-global-port-visits-events:latest"]`.
+                Allowed latest values: `"public-global-encounters-events:latest"`, `"public-global-fishing-events:latest"`,
+                `"public-global-gaps-events:latest"`, `"public-global-loitering-events:latest"`,
+                `"public-global-port-visits-events:latest"`.
                 Example: `"public-global-fishing-events:latest"`.
+
+                **Important:** We recommend using the `latest` dataset alias to ensure access
+                to the latest data improvements.
+
+                Allowed specific version (alias) values:
+                - Encounters events: `"public-global-encounters-events:v5.0"`, `"public-global-encounters-events:v4.0"`,
+                `"public-global-encounters-events:v3.0"`.
+                - Fishing events: `"public-global-fishing-events:v5.0"`, `"public-global-fishing-events:v4.0"`,
+                `"public-global-fishing-events:v3.0"`.
+                - Gaps events: `"public-global-gaps-events:v5.0"`, `"public-global-gaps-events:v4.0"`,
+                `"public-global-gaps-events:v3.0"`.
+                - Loitering events: `"public-global-loitering-events:v5.0"`, `"public-global-loitering-events:v4.0"`,
+                `"public-global-loitering-events:v3.0"`.
+                - Port visits events: `"public-global-port-visits-events:v5.0"`, `"public-global-port-visits-events:v4.0"`,
+                `"public-global-port-visits-events:v3.1"`.
 
             **kwargs (Dict[str, Any]):
                 Additional keyword arguments.
@@ -270,20 +341,42 @@ class EventResource(BaseResource):
         vessel_types: Optional[Union[List[EventVesselType], List[str]]] = None,
         vessel_groups: Optional[List[str]] = None,
         flags: Optional[List[str]] = None,
-        geometry: Optional[Union[EventGeometry, Dict[str, Any]]] = None,
-        region: Optional[Union[EventRegion, Dict[str, Any]]] = None,
+        geometry: Optional[
+            Union[GeoJson, str, Path, Dict[str, Any], SupportsGeoJsonInterface]
+        ] = None,
+        region: Optional[Union[EventRegion, Region, Dict[str, Any]]] = None,
         includes: Optional[Union[List[EventStatsInclude], List[str]]] = None,
-        **kwargs: Dict[str, Any],
+        **kwargs: Any,
     ) -> EventStatsResult:
         """Get events statistics worldwide or for a specific region.
+
+        For detailed information about the Get Events Statistics API endpoint, please
+        refer to the official Global Fishing Watch API documentation:
+
+        See: https://globalfishingwatch.org/our-apis/documentation/docs/v3/events/stats
 
         Args:
             datasets (Union[List[EventDataset], List[str]]):
                 Datasets to search for statistics.
-                Allowed values: `["public-global-encounters-events:latest", "public-global-fishing-events:latest",
-                "public-global-gaps-events:latest", "public-global-loitering-events:latest",
-                "public-global-port-visits-events:latest"]`.
+                Allowed latest values: `"public-global-encounters-events:latest"`, `"public-global-fishing-events:latest"`,
+                `"public-global-gaps-events:latest"`, `"public-global-loitering-events:latest"`,
+                `"public-global-port-visits-events:latest"`.
                 Example: `["public-global-fishing-events:latest", "public-global-encounters-events:latest"]`.
+
+                **Important:** We recommend using the `latest` dataset alias to ensure access
+                to the latest data improvements.
+
+                Allowed specific version (alias) values:
+                - Encounters events: `"public-global-encounters-events:v5.0"`, `"public-global-encounters-events:v4.0"`,
+                `"public-global-encounters-events:v3.0"`.
+                - Fishing events: `"public-global-fishing-events:v5.0"`, `"public-global-fishing-events:v4.0"`,
+                `"public-global-fishing-events:v3.0"`.
+                - Gaps events: `"public-global-gaps-events:v5.0"`, `"public-global-gaps-events:v4.0"`,
+                `"public-global-gaps-events:v3.0"`.
+                - Loitering events: `"public-global-loitering-events:v5.0"`, `"public-global-loitering-events:v4.0"`,
+                `"public-global-loitering-events:v3.0"`.
+                - Port visits events: `"public-global-port-visits-events:v5.0"`, `"public-global-port-visits-events:v4.0"`,
+                `"public-global-port-visits-events:v3.1"`.
 
             timeseries_interval (Union[EventStatsTimeSeriesInterval, str]):
                 Time series granularity for statistics.
@@ -340,11 +433,19 @@ class EventResource(BaseResource):
                 List of vessel flags to filter statistics. Defaults to `None`.
                 Example: `["USA", "CAN"]`.
 
-            geometry (Optional[Union[EventGeometry, Dict[str, Any]]], default=None):
-                Geometry to filter statistics. Defaults to `None`.
-                Example: `{"type": "Polygon", "coordinates": [...]}`.
+            geometry (Optional[Union[GeoJson, str, Path, Dict[str, Any], SupportsGeoJsonInterface]], default=None):
+                Custom valid GeoJSON geometry to filter the events. Either a path to a
+                spatial file (e.g., GeoJSON, Shapefile, etc.), GeoJSON-like object
+                (e.g., JSON string, dictionary, `geopandas.GeoDataFrame`, `shapely`,
+                an object implementing `__geo_interface__` etc.) or `GeoJson` model instance.
+                Spatial files are loaded using
+                [geopandas.read_file](https://geopandas.org/en/stable/docs/reference/api/geopandas.read_file.html)
+                and supported formats depend on a properly configured
+                [geopandas/GDAL installation](https://geopandas.org/en/stable/getting_started/install.html#installing-with-pip).
+                Defaults to `None`.
+                Example: `{"type": "Polygon", "coordinates": [...]}`, or `/path/to/your/custom/region.shp`.
 
-            region (Optional[Union[EventRegion, Dict[str, Any]]], default=None):
+            region (Optional[Union[EventRegion, Region, Dict[str, Any]]], default=None):
                 Region to filter statistics. Defaults to `None`.
                 Example: `{"dataset": "public-eez-areas", "id": "5690"}`.
 
@@ -430,11 +531,16 @@ class EventResource(BaseResource):
         vessel_types: Optional[Union[List[EventVesselType], List[str]]] = None,
         vessel_groups: Optional[List[str]] = None,
         flags: Optional[List[str]] = None,
-        geometry: Optional[Union[EventGeometry, Dict[str, Any]]] = None,
-        region: Optional[Union[EventRegion, Dict[str, Any]]] = None,
+        geometry: Optional[
+            Union[GeoJson, str, Path, Dict[str, Any], SupportsGeoJsonInterface]
+        ] = None,
+        region: Optional[Union[EventRegion, Region, Dict[str, Any]]] = None,
     ) -> EventListBody:
         """Prepares and returns the request body for the get all events endpoint."""
         try:
+            _geometry: Optional[Geometry] = self._prepare_events_request_body_geometry(
+                geometry=geometry
+            )
             _request_body: Dict[str, Any] = {
                 "datasets": datasets,
                 "vessels": vessels,
@@ -447,8 +553,8 @@ class EventResource(BaseResource):
                 "vessel_types": vessel_types,
                 "vessel_groups": vessel_groups,
                 "flags": flags,
-                "geometry": geometry,
-                "region": region,
+                "geometry": _geometry,
+                "region": region.model_dump() if isinstance(region, Region) else region,
             }
             request_body: EventListBody = EventListBody(**_request_body)
         except pydantic.ValidationError as exc:
@@ -491,12 +597,17 @@ class EventResource(BaseResource):
         vessel_types: Optional[Union[List[EventVesselType], List[str]]] = None,
         vessel_groups: Optional[List[str]] = None,
         flags: Optional[List[str]] = None,
-        geometry: Optional[Union[EventGeometry, Dict[str, Any]]] = None,
-        region: Optional[Union[EventRegion, Dict[str, Any]]] = None,
+        geometry: Optional[
+            Union[GeoJson, str, Path, Dict[str, Any], SupportsGeoJsonInterface]
+        ] = None,
+        region: Optional[Union[EventRegion, Region, Dict[str, Any]]] = None,
         includes: Optional[Union[List[EventStatsInclude], List[str]]] = None,
     ) -> EventStatsBody:
         """Prepares and returns the request body for the get events statistics endpoint."""
         try:
+            _geometry: Optional[Geometry] = self._prepare_events_request_body_geometry(
+                geometry=geometry
+            )
             _request_body: Dict[str, Any] = {
                 "datasets": datasets,
                 "timeseries_interval": timeseries_interval,
@@ -510,8 +621,8 @@ class EventResource(BaseResource):
                 "vessel_types": vessel_types,
                 "vessel_groups": vessel_groups,
                 "flags": flags,
-                "geometry": geometry,
-                "region": region,
+                "geometry": _geometry,
+                "region": region.model_dump() if isinstance(region, Region) else region,
                 "includes": includes,
             }
             request_body: EventStatsBody = EventStatsBody(**_request_body)
@@ -522,3 +633,17 @@ class EventResource(BaseResource):
             ) from exc
 
         return request_body
+
+    def _prepare_events_request_body_geometry(
+        self,
+        *,
+        geometry: Optional[
+            Union[GeoJson, str, Path, Dict[str, Any], SupportsGeoJsonInterface]
+        ] = None,
+    ) -> Optional[Geometry]:
+        """Prepare and return events request body geometry."""
+        if geometry is not None:
+            _geojson: GeoJson = GeoJson.from_file_or_geojson(source=geometry)
+            return _geojson.to_geometry()
+
+        return None
