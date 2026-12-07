@@ -26,7 +26,7 @@ Python package for accessing data from Global Fishing Watch (GFW) APIs.
 
 ## Introduction
 
-The `gfw-api-python-client` simplifies access to Global Fishing Watch (GFW) data through [our APIs](https://globalfishingwatch.org/our-apis/documentation/]). It offers straightforward functions for retrieving GFW data. For R users, we also provide the gfwr package; learn more [here](https://globalfishingwatch.github.io/gfwr/)
+The `gfw-api-python-client` simplifies access to Global Fishing Watch (GFW) data through [our APIs](https://globalfishingwatch.org/our-apis/documentation/). It offers straightforward functions for retrieving GFW data. For R users, we also provide the gfwr package; learn more [here](https://github.com/GlobalFishingWatch/gfwr)
 
 The Global Fishing Watch Python package currently works with the following APIs:
 

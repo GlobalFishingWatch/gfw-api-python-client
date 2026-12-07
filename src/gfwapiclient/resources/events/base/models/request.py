@@ -192,7 +192,9 @@ class EventGeometry(GeoJson):
     For more details on the Events API supported geojson/geometries, please
     refer to the official Global Fishing Watch API documentation:
 
-    See: https://globalfishingwatch.org/our-apis/documentation#events-post-body-parameters
+    See: https://globalfishingwatch.org/our-apis/documentation/docs/v3/events/get-all-events#request-body
+
+    See: https://globalfishingwatch.org/our-apis/documentation/docs/v3/events/stats#request-body
     """
 
     pass
@@ -206,9 +208,13 @@ class EventRegion(Region):
     For more details on the Events API supported regions, please refer to the
     official Global Fishing Watch API documentation:
 
-    See: https://globalfishingwatch.org/our-apis/documentation#events-post-body-parameters
+    See: https://globalfishingwatch.org/our-apis/documentation/docs/v3/events/get-all-events#request-body
 
-    See: https://globalfishingwatch.org/our-apis/documentation#regions
+    See: https://globalfishingwatch.org/our-apis/documentation/docs/v3/events/stats#request-body
+
+    See: https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/reference-data#regions
+
+    See: https://globalfishingwatch.org/our-apis/documentation/docs/v3/datasets/regions
     """
 
     pass

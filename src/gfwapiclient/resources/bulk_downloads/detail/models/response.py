@@ -35,7 +35,7 @@ class BulkReportDetailResult(Result[BulkReportDetailItem]):
     response bodies, please refer to the official Global Fishing Watch API
     documentation:
 
-    See: https://globalfishingwatch.org/our-apis/documentation/docs/v3/bulk-download/get-bulk-report-id-http-response
+    See: https://globalfishingwatch.org/our-apis/documentation/docs/v3/bulk-download/create-bulk-report#bulk-report---response-fields
 
     Attributes:
         _result_item_class (Type[BulkReportDetailItem]):

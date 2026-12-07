@@ -95,11 +95,11 @@ class ReferenceResource(BaseResource):
         For more details on the EEZ regions data caveats, please refer to the official
         Global Fishing Watch API documentation:
 
-        See: https://globalfishingwatch.org/our-apis/documentation#exclusive-economic-zone-boundaries-definition
+        See: https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/data-caveats#exclusive-economic-zone-boundaries-definition
 
-        See: https://globalfishingwatch.org/our-apis/documentation#what-does-it-mean-if-an-event-is-within-a-specific-geographic-area-such-as-an-eez-mpa-or-rfmo
+        See: https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/data-caveats#what-does-it-mean-if-an-event-is-within-a-specific-geographic-area-such-as-an-eezmpa-or-rfmo
 
-        See: https://globalfishingwatch.org/our-apis/documentation#exclusive-economic-zone-boundaries-definitions
+        See: https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/data-caveats#exclusive-economic-zone-boundaries-definitions
 
         Args:
             id (Optional[Union[str, Pattern[str], List[str], List[Pattern[str]]]], default=None):
@@ -198,11 +198,11 @@ class ReferenceResource(BaseResource):
         For more details on the MPA regions data caveats, please refer to the official
         Global Fishing Watch API documentation:
 
-        See: https://globalfishingwatch.org/our-apis/documentation#marine-protected-area-boundaries-definition
+        See: https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/data-caveats#marine-protected-area-boundaries-definition
 
-        See: https://globalfishingwatch.org/our-apis/documentation#what-does-it-mean-if-an-event-is-within-a-specific-geographic-area-such-as-an-eez-mpa-or-rfmo
+        See: https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/data-caveats#what-does-it-mean-if-an-event-is-within-a-specific-geographic-area-such-as-an-eezmpa-or-rfmo
 
-        See: https://globalfishingwatch.org/our-apis/documentation#marine-protected-area-boundaries-definition-2
+        See: https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/data-caveats#marine-protected-area-boundaries-definition-1
 
         Args:
             id (Optional[Union[str, Pattern[str], List[str], List[Pattern[str]]]], default=None):
@@ -268,11 +268,11 @@ class ReferenceResource(BaseResource):
         For more details on the RFMO regions data caveats, please refer to the official
         Global Fishing Watch API documentation:
 
-        See: https://globalfishingwatch.org/our-apis/documentation#what-does-it-mean-if-an-event-is-within-a-specific-geographic-area-such-as-an-eez-mpa-or-rfmo
+        See: https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/data-caveats#what-does-it-mean-if-an-event-is-within-a-specific-geographic-area-such-as-an-eezmpa-or-rfmo
 
-        See: https://globalfishingwatch.org/our-apis/documentation#how-does-gfw-calculate-that-an-event-has-a-publicly-listed-authorization
+        See: https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/data-caveats#how-does-gfw-calculate-that-an-event-has-a-publicly-listed-authorization
 
-        See: https://globalfishingwatch.org/our-apis/documentation#insights-api-rfmo-iuu-vessel-list
+        See: https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/data-caveats#insights-api---rfmo-iuu-vessel-list
 
         Args:
             id (Optional[Union[str, Pattern[str], List[str], List[Pattern[str]]]], default=None):
