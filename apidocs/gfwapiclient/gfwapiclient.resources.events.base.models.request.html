@@ -6,11 +6,11 @@
 <link rel="index" title="Index" href="../../genindex.html"><link rel="search" title="Search" href="../../search.html"><link rel="next" title="gfwapiclient.resources.events.base.models.response" href="gfwapiclient.resources.events.base.models.response.html"><link rel="prev" title="gfwapiclient.resources.events.base.models" href="gfwapiclient.resources.events.base.models.html">
         <link rel="prefetch" href="../../_static/logo-primary.png" as="image">
 
-    <link rel="shortcut icon" href="../../_static/favicon.ico"><!-- Generated with Sphinx 8.2.3 and Furo 2025.09.25 -->
-        <title>gfwapiclient.resources.events.base.models.request - Global Fishing Watch API Client documentation v1.4.0</title>
+    <link rel="shortcut icon" href="../../_static/favicon.ico"><!-- Generated with Sphinx 9.0.4 and Furo 2025.12.19 -->
+        <title>gfwapiclient.resources.events.base.models.request - Global Fishing Watch API Client documentation v1.5.0</title>
       <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=d111a655" />
-    <link rel="stylesheet" type="text/css" href="../../_static/styles/furo.css?v=580074bf" />
-    <link rel="stylesheet" type="text/css" href="../../_static/mystnb.8ecb98da25f57f5357bf6f572d296f466b2cfe2517ffebfabe82451661e28f02.css" />
+    <link rel="stylesheet" type="text/css" href="../../_static/styles/furo.css?v=7bdb33bb" />
+    <link rel="stylesheet" type="text/css" href="../../_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
     <link rel="stylesheet" type="text/css" href="../../_static/copybutton.css?v=76b2166b" />
     <link rel="stylesheet" type="text/css" href="../../_static/tabs.css?v=4c969af8" />
     <link rel="stylesheet" type="text/css" href="../../_static/styles/furo-extensions.css?v=8dab3a3b" />
@@ -165,7 +165,7 @@
       </label>
     </div>
     <div class="header-center">
-      <a href="../../index.html"><div class="brand">Global Fishing Watch API Client documentation v1.4.0</div></a>
+      <a href="../../index.html"><div class="brand">Global Fishing Watch API Client documentation v1.5.0</div></a>
     </div>
     <div class="header-right">
       <div class="theme-toggle-container theme-toggle-header">
@@ -456,17 +456,20 @@
 </li>
 </ul>
 </li>
+<li class="toctree-l1"><a class="reference external" href="https://github.com/GlobalFishingWatch/gfw-api-python-client/releases">Releases</a></li>
+<li class="toctree-l1"><a class="reference external" href="https://pypi.org/project/gfw-api-python-client/">PyPI</a></li>
+<li class="toctree-l1"><a class="reference external" href="https://anaconda.org/conda-forge/gfw-api-python-client">Conda</a></li>
 <li class="toctree-l1"><a class="reference external" href="https://github.com/GlobalFishingWatch/gfw-api-python-client">GitHub</a></li>
 </ul>
 <p class="caption" role="heading"><span class="caption-text">Useful Links</span></p>
 <ul>
 <li class="toctree-l1"><a class="reference external" href="https://globalfishingwatch.org/">Website</a></li>
 <li class="toctree-l1"><a class="reference external" href="https://globalfishingwatch.org/our-apis/">Our APIs</a></li>
-<li class="toctree-l1"><a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation#api-dataset">Datasets</a></li>
-<li class="toctree-l1"><a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation#data-caveat">Data Caveats</a></li>
-<li class="toctree-l1"><a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation#terms-of-use">Terms of Use</a></li>
+<li class="toctree-l1"><a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/key-concepts#api-dataset">Datasets</a></li>
+<li class="toctree-l1"><a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/data-caveats">Data Caveats</a></li>
+<li class="toctree-l1"><a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/docs/license-rate-limits#terms-of-use">Terms of Use</a></li>
 <li class="toctree-l1"><a class="reference external" href="https://globalfishingwatch.org/help-faqs/">FAQs</a></li>
-<li class="toctree-l1"><a class="reference external" href="https://globalfishingwatch.github.io/gfwr/">R package</a></li>
+<li class="toctree-l1"><a class="reference external" href="https://github.com/GlobalFishingWatch/gfwr">R package</a></li>
 </ul>
 
 </div>
@@ -528,7 +531,7 @@
 <td><p>Type of vessel involved in the event.</p></td>
 </tr>
 <tr class="row-odd"><td><p><a class="reference internal" href="#gfwapiclient.resources.events.base.models.request.EventDataset" title="gfwapiclient.resources.events.base.models.request.EventDataset"><code class="xref py py-obj docutils literal notranslate"><span class="pre">EventDataset</span></code></a></p></td>
-<td><p>Dataset containing the events.</p></td>
+<td><p>Events API dataset.</p></td>
 </tr>
 <tr class="row-even"><td><p><a class="reference internal" href="#gfwapiclient.resources.events.base.models.request.EventGeometry" title="gfwapiclient.resources.events.base.models.request.EventGeometry"><code class="xref py py-obj docutils literal notranslate"><span class="pre">EventGeometry</span></code></a></p></td>
 <td><p>GeoJSON-like region where the events occur.</p></td>
@@ -559,309 +562,432 @@
 <h3>API<a class="headerlink" href="#api" title="Link to this heading">¶</a></h3>
 <dl class="py data">
 <dt class="sig sig-object py" id="gfwapiclient.resources.events.base.models.request.__all__">
-<span class="sig-prename descclassname"><span class="pre">gfwapiclient.resources.events.base.models.request.</span></span><span class="sig-name descname"><span class="pre">__all__</span></span><em class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">['EventBaseBody',</span> <span class="pre">'EventConfidence',</span> <span class="pre">'EventDataset',</span> <span class="pre">'EventEncounterType',</span> <span class="pre">'EventGeometry',</span> <span class="pre">'EventRe...</span></em><a class="headerlink" href="#gfwapiclient.resources.events.base.models.request.__all__" title="Link to this definition">¶</a></dt>
+<span class="sig-prename descclassname"><span class="pre">gfwapiclient.resources.events.base.models.request.</span></span><span class="sig-name descname"><span class="pre">__all__</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">['EventBaseBody',</span> <span class="pre">'EventConfidence',</span> <span class="pre">'EventDataset',</span> <span class="pre">'EventEncounterType',</span> <span class="pre">'EventGeometry',</span> <span class="pre">'EventRe...</span></span><a class="headerlink" href="#gfwapiclient.resources.events.base.models.request.__all__" title="Link to this definition">¶</a></dt>
 <dd></dd></dl>
 
 <dl class="py class">
 <dt class="sig sig-object py" id="gfwapiclient.resources.events.base.models.request.EventType">
-<em class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></em><span class="sig-prename descclassname"><span class="pre">gfwapiclient.resources.events.base.models.request.</span></span><span class="sig-name descname"><span class="pre">EventType</span></span><a class="headerlink" href="#gfwapiclient.resources.events.base.models.request.EventType" title="Link to this definition">¶</a></dt>
-<dd><p>Bases: <a class="reference external" href="https://docs.python.org/3/library/stdtypes.html#str" title="(in Python v3.14)"><code class="xref py py-obj docutils literal notranslate"><span class="pre">str</span></code></a>, <a class="reference external" href="https://docs.python.org/3/library/enum.html#enum.Enum" title="(in Python v3.14)"><code class="xref py py-obj docutils literal notranslate"><span class="pre">enum.Enum</span></code></a></p>
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">gfwapiclient.resources.events.base.models.request.</span></span><span class="sig-name descname"><span class="pre">EventType</span></span><a class="headerlink" href="#gfwapiclient.resources.events.base.models.request.EventType" title="Link to this definition">¶</a></dt>
+<dd><p>Bases: <a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><code class="xref py py-obj docutils literal notranslate"><span class="pre">str</span></code></a>, <a class="reference external" href="https://docs.python.org/3/library/enum.html#enum.Enum" title="(in Python v3.15)"><code class="xref py py-obj docutils literal notranslate"><span class="pre">enum.Enum</span></code></a></p>
 <p>Type of event.</p>
 <p class="rubric">Initialization</p>
 <p>Initialize self.  See help(type(self)) for accurate signature.</p>
 <dl class="py attribute">
 <dt class="sig sig-object py" id="gfwapiclient.resources.events.base.models.request.EventType.ENCOUNTER">
-<span class="sig-name descname"><span class="pre">ENCOUNTER</span></span><em class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'ENCOUNTER'</span></em><a class="headerlink" href="#gfwapiclient.resources.events.base.models.request.EventType.ENCOUNTER" title="Link to this definition">¶</a></dt>
+<span class="sig-name descname"><span class="pre">ENCOUNTER</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'ENCOUNTER'</span></span><a class="headerlink" href="#gfwapiclient.resources.events.base.models.request.EventType.ENCOUNTER" title="Link to this definition">¶</a></dt>
 <dd></dd></dl>
 
 <dl class="py attribute">
 <dt class="sig sig-object py" id="gfwapiclient.resources.events.base.models.request.EventType.FISHING">
-<span class="sig-name descname"><span class="pre">FISHING</span></span><em class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'FISHING'</span></em><a class="headerlink" href="#gfwapiclient.resources.events.base.models.request.EventType.FISHING" title="Link to this definition">¶</a></dt>
+<span class="sig-name descname"><span class="pre">FISHING</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'FISHING'</span></span><a class="headerlink" href="#gfwapiclient.resources.events.base.models.request.EventType.FISHING" title="Link to this definition">¶</a></dt>
 <dd></dd></dl>
 
 <dl class="py attribute">
 <dt class="sig sig-object py" id="gfwapiclient.resources.events.base.models.request.EventType.GAP">
-<span class="sig-name descname"><span class="pre">GAP</span></span><em class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'GAP'</span></em><a class="headerlink" href="#gfwapiclient.resources.events.base.models.request.EventType.GAP" title="Link to this definition">¶</a></dt>
+<span class="sig-name descname"><span class="pre">GAP</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'GAP'</span></span><a class="headerlink" href="#gfwapiclient.resources.events.base.models.request.EventType.GAP" title="Link to this definition">¶</a></dt>
 <dd></dd></dl>
 
 <dl class="py attribute">
 <dt class="sig sig-object py" id="gfwapiclient.resources.events.base.models.request.EventType.GAP_START">
-<span class="sig-name descname"><span class="pre">GAP_START</span></span><em class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'GAP_START'</span></em><a class="headerlink" href="#gfwapiclient.resources.events.base.models.request.EventType.GAP_START" title="Link to this definition">¶</a></dt>
+<span class="sig-name descname"><span class="pre">GAP_START</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'GAP_START'</span></span><a class="headerlink" href="#gfwapiclient.resources.events.base.models.request.EventType.GAP_START" title="Link to this definition">¶</a></dt>
 <dd></dd></dl>
 
 <dl class="py attribute">
 <dt class="sig sig-object py" id="gfwapiclient.resources.events.base.models.request.EventType.LOITERING">
-<span class="sig-name descname"><span class="pre">LOITERING</span></span><em class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'LOITERING'</span></em><a class="headerlink" href="#gfwapiclient.resources.events.base.models.request.EventType.LOITERING" title="Link to this definition">¶</a></dt>
+<span class="sig-name descname"><span class="pre">LOITERING</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'LOITERING'</span></span><a class="headerlink" href="#gfwapiclient.resources.events.base.models.request.EventType.LOITERING" title="Link to this definition">¶</a></dt>
 <dd></dd></dl>
 
 <dl class="py attribute">
 <dt class="sig sig-object py" id="gfwapiclient.resources.events.base.models.request.EventType.PORT">
-<span class="sig-name descname"><span class="pre">PORT</span></span><em class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'PORT'</span></em><a class="headerlink" href="#gfwapiclient.resources.events.base.models.request.EventType.PORT" title="Link to this definition">¶</a></dt>
+<span class="sig-name descname"><span class="pre">PORT</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'PORT'</span></span><a class="headerlink" href="#gfwapiclient.resources.events.base.models.request.EventType.PORT" title="Link to this definition">¶</a></dt>
 <dd></dd></dl>
 
 <dl class="py attribute">
 <dt class="sig sig-object py" id="gfwapiclient.resources.events.base.models.request.EventType.PORT_VISIT">
-<span class="sig-name descname"><span class="pre">PORT_VISIT</span></span><em class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'PORT_VISIT'</span></em><a class="headerlink" href="#gfwapiclient.resources.events.base.models.request.EventType.PORT_VISIT" title="Link to this definition">¶</a></dt>
+<span class="sig-name descname"><span class="pre">PORT_VISIT</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'PORT_VISIT'</span></span><a class="headerlink" href="#gfwapiclient.resources.events.base.models.request.EventType.PORT_VISIT" title="Link to this definition">¶</a></dt>
 <dd></dd></dl>
 
 </dd></dl>
 
 <dl class="py class">
 <dt class="sig sig-object py" id="gfwapiclient.resources.events.base.models.request.EventConfidence">
-<em class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></em><span class="sig-prename descclassname"><span class="pre">gfwapiclient.resources.events.base.models.request.</span></span><span class="sig-name descname"><span class="pre">EventConfidence</span></span><a class="headerlink" href="#gfwapiclient.resources.events.base.models.request.EventConfidence" title="Link to this definition">¶</a></dt>
-<dd><p>Bases: <a class="reference external" href="https://docs.python.org/3/library/stdtypes.html#str" title="(in Python v3.14)"><code class="xref py py-obj docutils literal notranslate"><span class="pre">str</span></code></a>, <a class="reference external" href="https://docs.python.org/3/library/enum.html#enum.Enum" title="(in Python v3.14)"><code class="xref py py-obj docutils literal notranslate"><span class="pre">enum.Enum</span></code></a></p>
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">gfwapiclient.resources.events.base.models.request.</span></span><span class="sig-name descname"><span class="pre">EventConfidence</span></span><a class="headerlink" href="#gfwapiclient.resources.events.base.models.request.EventConfidence" title="Link to this definition">¶</a></dt>
+<dd><p>Bases: <a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><code class="xref py py-obj docutils literal notranslate"><span class="pre">str</span></code></a>, <a class="reference external" href="https://docs.python.org/3/library/enum.html#enum.Enum" title="(in Python v3.15)"><code class="xref py py-obj docutils literal notranslate"><span class="pre">enum.Enum</span></code></a></p>
 <p>Confidence level of the event.</p>
 <p class="rubric">Initialization</p>
 <p>Initialize self.  See help(type(self)) for accurate signature.</p>
 <dl class="py attribute">
 <dt class="sig sig-object py" id="gfwapiclient.resources.events.base.models.request.EventConfidence.LOW">
-<span class="sig-name descname"><span class="pre">LOW</span></span><em class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'2'</span></em><a class="headerlink" href="#gfwapiclient.resources.events.base.models.request.EventConfidence.LOW" title="Link to this definition">¶</a></dt>
+<span class="sig-name descname"><span class="pre">LOW</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'2'</span></span><a class="headerlink" href="#gfwapiclient.resources.events.base.models.request.EventConfidence.LOW" title="Link to this definition">¶</a></dt>
 <dd></dd></dl>
 
 <dl class="py attribute">
 <dt class="sig sig-object py" id="gfwapiclient.resources.events.base.models.request.EventConfidence.MEDIUM">
-<span class="sig-name descname"><span class="pre">MEDIUM</span></span><em class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'3'</span></em><a class="headerlink" href="#gfwapiclient.resources.events.base.models.request.EventConfidence.MEDIUM" title="Link to this definition">¶</a></dt>
+<span class="sig-name descname"><span class="pre">MEDIUM</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'3'</span></span><a class="headerlink" href="#gfwapiclient.resources.events.base.models.request.EventConfidence.MEDIUM" title="Link to this definition">¶</a></dt>
 <dd></dd></dl>
 
 <dl class="py attribute">
 <dt class="sig sig-object py" id="gfwapiclient.resources.events.base.models.request.EventConfidence.HIGH">
-<span class="sig-name descname"><span class="pre">HIGH</span></span><em class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'4'</span></em><a class="headerlink" href="#gfwapiclient.resources.events.base.models.request.EventConfidence.HIGH" title="Link to this definition">¶</a></dt>
+<span class="sig-name descname"><span class="pre">HIGH</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'4'</span></span><a class="headerlink" href="#gfwapiclient.resources.events.base.models.request.EventConfidence.HIGH" title="Link to this definition">¶</a></dt>
 <dd></dd></dl>
 
 </dd></dl>
 
 <dl class="py class">
 <dt class="sig sig-object py" id="gfwapiclient.resources.events.base.models.request.EventEncounterType">
-<em class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></em><span class="sig-prename descclassname"><span class="pre">gfwapiclient.resources.events.base.models.request.</span></span><span class="sig-name descname"><span class="pre">EventEncounterType</span></span><a class="headerlink" href="#gfwapiclient.resources.events.base.models.request.EventEncounterType" title="Link to this definition">¶</a></dt>
-<dd><p>Bases: <a class="reference external" href="https://docs.python.org/3/library/stdtypes.html#str" title="(in Python v3.14)"><code class="xref py py-obj docutils literal notranslate"><span class="pre">str</span></code></a>, <a class="reference external" href="https://docs.python.org/3/library/enum.html#enum.Enum" title="(in Python v3.14)"><code class="xref py py-obj docutils literal notranslate"><span class="pre">enum.Enum</span></code></a></p>
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">gfwapiclient.resources.events.base.models.request.</span></span><span class="sig-name descname"><span class="pre">EventEncounterType</span></span><a class="headerlink" href="#gfwapiclient.resources.events.base.models.request.EventEncounterType" title="Link to this definition">¶</a></dt>
+<dd><p>Bases: <a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><code class="xref py py-obj docutils literal notranslate"><span class="pre">str</span></code></a>, <a class="reference external" href="https://docs.python.org/3/library/enum.html#enum.Enum" title="(in Python v3.15)"><code class="xref py py-obj docutils literal notranslate"><span class="pre">enum.Enum</span></code></a></p>
 <p>Type of encounter event.</p>
 <p class="rubric">Initialization</p>
 <p>Initialize self.  See help(type(self)) for accurate signature.</p>
 <dl class="py attribute">
 <dt class="sig sig-object py" id="gfwapiclient.resources.events.base.models.request.EventEncounterType.CARRIER_FISHING">
-<span class="sig-name descname"><span class="pre">CARRIER_FISHING</span></span><em class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'CARRIER-FISHING'</span></em><a class="headerlink" href="#gfwapiclient.resources.events.base.models.request.EventEncounterType.CARRIER_FISHING" title="Link to this definition">¶</a></dt>
+<span class="sig-name descname"><span class="pre">CARRIER_FISHING</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'CARRIER-FISHING'</span></span><a class="headerlink" href="#gfwapiclient.resources.events.base.models.request.EventEncounterType.CARRIER_FISHING" title="Link to this definition">¶</a></dt>
 <dd></dd></dl>
 
 <dl class="py attribute">
 <dt class="sig sig-object py" id="gfwapiclient.resources.events.base.models.request.EventEncounterType.FISHING_CARRIER">
-<span class="sig-name descname"><span class="pre">FISHING_CARRIER</span></span><em class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'FISHING-CARRIER'</span></em><a class="headerlink" href="#gfwapiclient.resources.events.base.models.request.EventEncounterType.FISHING_CARRIER" title="Link to this definition">¶</a></dt>
+<span class="sig-name descname"><span class="pre">FISHING_CARRIER</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'FISHING-CARRIER'</span></span><a class="headerlink" href="#gfwapiclient.resources.events.base.models.request.EventEncounterType.FISHING_CARRIER" title="Link to this definition">¶</a></dt>
 <dd></dd></dl>
 
 <dl class="py attribute">
 <dt class="sig sig-object py" id="gfwapiclient.resources.events.base.models.request.EventEncounterType.FISHING_SUPPORT">
-<span class="sig-name descname"><span class="pre">FISHING_SUPPORT</span></span><em class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'FISHING-SUPPORT'</span></em><a class="headerlink" href="#gfwapiclient.resources.events.base.models.request.EventEncounterType.FISHING_SUPPORT" title="Link to this definition">¶</a></dt>
+<span class="sig-name descname"><span class="pre">FISHING_SUPPORT</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'FISHING-SUPPORT'</span></span><a class="headerlink" href="#gfwapiclient.resources.events.base.models.request.EventEncounterType.FISHING_SUPPORT" title="Link to this definition">¶</a></dt>
 <dd></dd></dl>
 
 <dl class="py attribute">
 <dt class="sig sig-object py" id="gfwapiclient.resources.events.base.models.request.EventEncounterType.SUPPORT_FISHING">
-<span class="sig-name descname"><span class="pre">SUPPORT_FISHING</span></span><em class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'SUPPORT-FISHING'</span></em><a class="headerlink" href="#gfwapiclient.resources.events.base.models.request.EventEncounterType.SUPPORT_FISHING" title="Link to this definition">¶</a></dt>
+<span class="sig-name descname"><span class="pre">SUPPORT_FISHING</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'SUPPORT-FISHING'</span></span><a class="headerlink" href="#gfwapiclient.resources.events.base.models.request.EventEncounterType.SUPPORT_FISHING" title="Link to this definition">¶</a></dt>
 <dd></dd></dl>
 
 <dl class="py attribute">
 <dt class="sig sig-object py" id="gfwapiclient.resources.events.base.models.request.EventEncounterType.FISHING_BUNKER">
-<span class="sig-name descname"><span class="pre">FISHING_BUNKER</span></span><em class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'FISHING-BUNKER'</span></em><a class="headerlink" href="#gfwapiclient.resources.events.base.models.request.EventEncounterType.FISHING_BUNKER" title="Link to this definition">¶</a></dt>
+<span class="sig-name descname"><span class="pre">FISHING_BUNKER</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'FISHING-BUNKER'</span></span><a class="headerlink" href="#gfwapiclient.resources.events.base.models.request.EventEncounterType.FISHING_BUNKER" title="Link to this definition">¶</a></dt>
 <dd></dd></dl>
 
 <dl class="py attribute">
 <dt class="sig sig-object py" id="gfwapiclient.resources.events.base.models.request.EventEncounterType.BUNKER_FISHING">
-<span class="sig-name descname"><span class="pre">BUNKER_FISHING</span></span><em class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'BUNKER-FISHING'</span></em><a class="headerlink" href="#gfwapiclient.resources.events.base.models.request.EventEncounterType.BUNKER_FISHING" title="Link to this definition">¶</a></dt>
+<span class="sig-name descname"><span class="pre">BUNKER_FISHING</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'BUNKER-FISHING'</span></span><a class="headerlink" href="#gfwapiclient.resources.events.base.models.request.EventEncounterType.BUNKER_FISHING" title="Link to this definition">¶</a></dt>
 <dd></dd></dl>
 
 <dl class="py attribute">
 <dt class="sig sig-object py" id="gfwapiclient.resources.events.base.models.request.EventEncounterType.FISHING_FISHING">
-<span class="sig-name descname"><span class="pre">FISHING_FISHING</span></span><em class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'FISHING-FISHING'</span></em><a class="headerlink" href="#gfwapiclient.resources.events.base.models.request.EventEncounterType.FISHING_FISHING" title="Link to this definition">¶</a></dt>
+<span class="sig-name descname"><span class="pre">FISHING_FISHING</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'FISHING-FISHING'</span></span><a class="headerlink" href="#gfwapiclient.resources.events.base.models.request.EventEncounterType.FISHING_FISHING" title="Link to this definition">¶</a></dt>
 <dd></dd></dl>
 
 <dl class="py attribute">
 <dt class="sig sig-object py" id="gfwapiclient.resources.events.base.models.request.EventEncounterType.FISHING_TANKER">
-<span class="sig-name descname"><span class="pre">FISHING_TANKER</span></span><em class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'FISHING-TANKER'</span></em><a class="headerlink" href="#gfwapiclient.resources.events.base.models.request.EventEncounterType.FISHING_TANKER" title="Link to this definition">¶</a></dt>
+<span class="sig-name descname"><span class="pre">FISHING_TANKER</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'FISHING-TANKER'</span></span><a class="headerlink" href="#gfwapiclient.resources.events.base.models.request.EventEncounterType.FISHING_TANKER" title="Link to this definition">¶</a></dt>
 <dd></dd></dl>
 
 <dl class="py attribute">
 <dt class="sig sig-object py" id="gfwapiclient.resources.events.base.models.request.EventEncounterType.TANKER_FISHING">
-<span class="sig-name descname"><span class="pre">TANKER_FISHING</span></span><em class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'TANKER-FISHING'</span></em><a class="headerlink" href="#gfwapiclient.resources.events.base.models.request.EventEncounterType.TANKER_FISHING" title="Link to this definition">¶</a></dt>
+<span class="sig-name descname"><span class="pre">TANKER_FISHING</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'TANKER-FISHING'</span></span><a class="headerlink" href="#gfwapiclient.resources.events.base.models.request.EventEncounterType.TANKER_FISHING" title="Link to this definition">¶</a></dt>
 <dd></dd></dl>
 
 <dl class="py attribute">
 <dt class="sig sig-object py" id="gfwapiclient.resources.events.base.models.request.EventEncounterType.CARRIER_BUNKER">
-<span class="sig-name descname"><span class="pre">CARRIER_BUNKER</span></span><em class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'CARRIER-BUNKER'</span></em><a class="headerlink" href="#gfwapiclient.resources.events.base.models.request.EventEncounterType.CARRIER_BUNKER" title="Link to this definition">¶</a></dt>
+<span class="sig-name descname"><span class="pre">CARRIER_BUNKER</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'CARRIER-BUNKER'</span></span><a class="headerlink" href="#gfwapiclient.resources.events.base.models.request.EventEncounterType.CARRIER_BUNKER" title="Link to this definition">¶</a></dt>
 <dd></dd></dl>
 
 <dl class="py attribute">
 <dt class="sig sig-object py" id="gfwapiclient.resources.events.base.models.request.EventEncounterType.BUNKER_CARRIER">
-<span class="sig-name descname"><span class="pre">BUNKER_CARRIER</span></span><em class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'BUNKER-CARRIER'</span></em><a class="headerlink" href="#gfwapiclient.resources.events.base.models.request.EventEncounterType.BUNKER_CARRIER" title="Link to this definition">¶</a></dt>
+<span class="sig-name descname"><span class="pre">BUNKER_CARRIER</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'BUNKER-CARRIER'</span></span><a class="headerlink" href="#gfwapiclient.resources.events.base.models.request.EventEncounterType.BUNKER_CARRIER" title="Link to this definition">¶</a></dt>
 <dd></dd></dl>
 
 <dl class="py attribute">
 <dt class="sig sig-object py" id="gfwapiclient.resources.events.base.models.request.EventEncounterType.SUPPORT_BUNKER">
-<span class="sig-name descname"><span class="pre">SUPPORT_BUNKER</span></span><em class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'SUPPORT-BUNKER'</span></em><a class="headerlink" href="#gfwapiclient.resources.events.base.models.request.EventEncounterType.SUPPORT_BUNKER" title="Link to this definition">¶</a></dt>
+<span class="sig-name descname"><span class="pre">SUPPORT_BUNKER</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'SUPPORT-BUNKER'</span></span><a class="headerlink" href="#gfwapiclient.resources.events.base.models.request.EventEncounterType.SUPPORT_BUNKER" title="Link to this definition">¶</a></dt>
 <dd></dd></dl>
 
 <dl class="py attribute">
 <dt class="sig sig-object py" id="gfwapiclient.resources.events.base.models.request.EventEncounterType.BUNKER_SUPPORT">
-<span class="sig-name descname"><span class="pre">BUNKER_SUPPORT</span></span><em class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'BUNKER-SUPPORT'</span></em><a class="headerlink" href="#gfwapiclient.resources.events.base.models.request.EventEncounterType.BUNKER_SUPPORT" title="Link to this definition">¶</a></dt>
+<span class="sig-name descname"><span class="pre">BUNKER_SUPPORT</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'BUNKER-SUPPORT'</span></span><a class="headerlink" href="#gfwapiclient.resources.events.base.models.request.EventEncounterType.BUNKER_SUPPORT" title="Link to this definition">¶</a></dt>
 <dd></dd></dl>
 
 </dd></dl>
 
 <dl class="py class">
 <dt class="sig sig-object py" id="gfwapiclient.resources.events.base.models.request.EventVesselType">
-<em class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></em><span class="sig-prename descclassname"><span class="pre">gfwapiclient.resources.events.base.models.request.</span></span><span class="sig-name descname"><span class="pre">EventVesselType</span></span><a class="headerlink" href="#gfwapiclient.resources.events.base.models.request.EventVesselType" title="Link to this definition">¶</a></dt>
-<dd><p>Bases: <a class="reference external" href="https://docs.python.org/3/library/stdtypes.html#str" title="(in Python v3.14)"><code class="xref py py-obj docutils literal notranslate"><span class="pre">str</span></code></a>, <a class="reference external" href="https://docs.python.org/3/library/enum.html#enum.Enum" title="(in Python v3.14)"><code class="xref py py-obj docutils literal notranslate"><span class="pre">enum.Enum</span></code></a></p>
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">gfwapiclient.resources.events.base.models.request.</span></span><span class="sig-name descname"><span class="pre">EventVesselType</span></span><a class="headerlink" href="#gfwapiclient.resources.events.base.models.request.EventVesselType" title="Link to this definition">¶</a></dt>
+<dd><p>Bases: <a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><code class="xref py py-obj docutils literal notranslate"><span class="pre">str</span></code></a>, <a class="reference external" href="https://docs.python.org/3/library/enum.html#enum.Enum" title="(in Python v3.15)"><code class="xref py py-obj docutils literal notranslate"><span class="pre">enum.Enum</span></code></a></p>
 <p>Type of vessel involved in the event.</p>
 <p class="rubric">Initialization</p>
 <p>Initialize self.  See help(type(self)) for accurate signature.</p>
 <dl class="py attribute">
 <dt class="sig sig-object py" id="gfwapiclient.resources.events.base.models.request.EventVesselType.BUNKER">
-<span class="sig-name descname"><span class="pre">BUNKER</span></span><em class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'BUNKER'</span></em><a class="headerlink" href="#gfwapiclient.resources.events.base.models.request.EventVesselType.BUNKER" title="Link to this definition">¶</a></dt>
+<span class="sig-name descname"><span class="pre">BUNKER</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'BUNKER'</span></span><a class="headerlink" href="#gfwapiclient.resources.events.base.models.request.EventVesselType.BUNKER" title="Link to this definition">¶</a></dt>
 <dd></dd></dl>
 
 <dl class="py attribute">
 <dt class="sig sig-object py" id="gfwapiclient.resources.events.base.models.request.EventVesselType.CARGO">
-<span class="sig-name descname"><span class="pre">CARGO</span></span><em class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'CARGO'</span></em><a class="headerlink" href="#gfwapiclient.resources.events.base.models.request.EventVesselType.CARGO" title="Link to this definition">¶</a></dt>
+<span class="sig-name descname"><span class="pre">CARGO</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'CARGO'</span></span><a class="headerlink" href="#gfwapiclient.resources.events.base.models.request.EventVesselType.CARGO" title="Link to this definition">¶</a></dt>
 <dd></dd></dl>
 
 <dl class="py attribute">
 <dt class="sig sig-object py" id="gfwapiclient.resources.events.base.models.request.EventVesselType.DISCREPANCY">
-<span class="sig-name descname"><span class="pre">DISCREPANCY</span></span><em class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'DISCREPANCY'</span></em><a class="headerlink" href="#gfwapiclient.resources.events.base.models.request.EventVesselType.DISCREPANCY" title="Link to this definition">¶</a></dt>
+<span class="sig-name descname"><span class="pre">DISCREPANCY</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'DISCREPANCY'</span></span><a class="headerlink" href="#gfwapiclient.resources.events.base.models.request.EventVesselType.DISCREPANCY" title="Link to this definition">¶</a></dt>
 <dd></dd></dl>
 
 <dl class="py attribute">
 <dt class="sig sig-object py" id="gfwapiclient.resources.events.base.models.request.EventVesselType.CARRIER">
-<span class="sig-name descname"><span class="pre">CARRIER</span></span><em class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'CARRIER'</span></em><a class="headerlink" href="#gfwapiclient.resources.events.base.models.request.EventVesselType.CARRIER" title="Link to this definition">¶</a></dt>
+<span class="sig-name descname"><span class="pre">CARRIER</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'CARRIER'</span></span><a class="headerlink" href="#gfwapiclient.resources.events.base.models.request.EventVesselType.CARRIER" title="Link to this definition">¶</a></dt>
 <dd></dd></dl>
 
 <dl class="py attribute">
 <dt class="sig sig-object py" id="gfwapiclient.resources.events.base.models.request.EventVesselType.FISHING">
-<span class="sig-name descname"><span class="pre">FISHING</span></span><em class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'FISHING'</span></em><a class="headerlink" href="#gfwapiclient.resources.events.base.models.request.EventVesselType.FISHING" title="Link to this definition">¶</a></dt>
+<span class="sig-name descname"><span class="pre">FISHING</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'FISHING'</span></span><a class="headerlink" href="#gfwapiclient.resources.events.base.models.request.EventVesselType.FISHING" title="Link to this definition">¶</a></dt>
 <dd></dd></dl>
 
 <dl class="py attribute">
 <dt class="sig sig-object py" id="gfwapiclient.resources.events.base.models.request.EventVesselType.GEAR">
-<span class="sig-name descname"><span class="pre">GEAR</span></span><em class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'GEAR'</span></em><a class="headerlink" href="#gfwapiclient.resources.events.base.models.request.EventVesselType.GEAR" title="Link to this definition">¶</a></dt>
+<span class="sig-name descname"><span class="pre">GEAR</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'GEAR'</span></span><a class="headerlink" href="#gfwapiclient.resources.events.base.models.request.EventVesselType.GEAR" title="Link to this definition">¶</a></dt>
 <dd></dd></dl>
 
 <dl class="py attribute">
 <dt class="sig sig-object py" id="gfwapiclient.resources.events.base.models.request.EventVesselType.OTHER">
-<span class="sig-name descname"><span class="pre">OTHER</span></span><em class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'OTHER'</span></em><a class="headerlink" href="#gfwapiclient.resources.events.base.models.request.EventVesselType.OTHER" title="Link to this definition">¶</a></dt>
+<span class="sig-name descname"><span class="pre">OTHER</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'OTHER'</span></span><a class="headerlink" href="#gfwapiclient.resources.events.base.models.request.EventVesselType.OTHER" title="Link to this definition">¶</a></dt>
 <dd></dd></dl>
 
 <dl class="py attribute">
 <dt class="sig sig-object py" id="gfwapiclient.resources.events.base.models.request.EventVesselType.PASSENGER">
-<span class="sig-name descname"><span class="pre">PASSENGER</span></span><em class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'PASSENGER'</span></em><a class="headerlink" href="#gfwapiclient.resources.events.base.models.request.EventVesselType.PASSENGER" title="Link to this definition">¶</a></dt>
+<span class="sig-name descname"><span class="pre">PASSENGER</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'PASSENGER'</span></span><a class="headerlink" href="#gfwapiclient.resources.events.base.models.request.EventVesselType.PASSENGER" title="Link to this definition">¶</a></dt>
 <dd></dd></dl>
 
 <dl class="py attribute">
 <dt class="sig sig-object py" id="gfwapiclient.resources.events.base.models.request.EventVesselType.SEISMIC_VESSEL">
-<span class="sig-name descname"><span class="pre">SEISMIC_VESSEL</span></span><em class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'SEISMIC_VESSEL'</span></em><a class="headerlink" href="#gfwapiclient.resources.events.base.models.request.EventVesselType.SEISMIC_VESSEL" title="Link to this definition">¶</a></dt>
+<span class="sig-name descname"><span class="pre">SEISMIC_VESSEL</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'SEISMIC_VESSEL'</span></span><a class="headerlink" href="#gfwapiclient.resources.events.base.models.request.EventVesselType.SEISMIC_VESSEL" title="Link to this definition">¶</a></dt>
 <dd></dd></dl>
 
 <dl class="py attribute">
 <dt class="sig sig-object py" id="gfwapiclient.resources.events.base.models.request.EventVesselType.SUPPORT">
-<span class="sig-name descname"><span class="pre">SUPPORT</span></span><em class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'SUPPORT'</span></em><a class="headerlink" href="#gfwapiclient.resources.events.base.models.request.EventVesselType.SUPPORT" title="Link to this definition">¶</a></dt>
+<span class="sig-name descname"><span class="pre">SUPPORT</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'SUPPORT'</span></span><a class="headerlink" href="#gfwapiclient.resources.events.base.models.request.EventVesselType.SUPPORT" title="Link to this definition">¶</a></dt>
 <dd></dd></dl>
 
 </dd></dl>
 
 <dl class="py class">
 <dt class="sig sig-object py" id="gfwapiclient.resources.events.base.models.request.EventDataset">
-<em class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></em><span class="sig-prename descclassname"><span class="pre">gfwapiclient.resources.events.base.models.request.</span></span><span class="sig-name descname"><span class="pre">EventDataset</span></span><a class="headerlink" href="#gfwapiclient.resources.events.base.models.request.EventDataset" title="Link to this definition">¶</a></dt>
-<dd><p>Bases: <a class="reference external" href="https://docs.python.org/3/library/stdtypes.html#str" title="(in Python v3.14)"><code class="xref py py-obj docutils literal notranslate"><span class="pre">str</span></code></a>, <a class="reference external" href="https://docs.python.org/3/library/enum.html#enum.Enum" title="(in Python v3.14)"><code class="xref py py-obj docutils literal notranslate"><span class="pre">enum.Enum</span></code></a></p>
-<p>Dataset containing the events.</p>
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">gfwapiclient.resources.events.base.models.request.</span></span><span class="sig-name descname"><span class="pre">EventDataset</span></span><a class="headerlink" href="#gfwapiclient.resources.events.base.models.request.EventDataset" title="Link to this definition">¶</a></dt>
+<dd><p>Bases: <a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><code class="xref py py-obj docutils literal notranslate"><span class="pre">str</span></code></a>, <a class="reference external" href="https://docs.python.org/3/library/enum.html#enum.Enum" title="(in Python v3.15)"><code class="xref py py-obj docutils literal notranslate"><span class="pre">enum.Enum</span></code></a></p>
+<p>Events API dataset.</p>
+<p>For more details about the Events API supported datasets, dataset versioning,
+and data caveats, refer to the official Global Fishing Watch API documentation:</p>
+<p>See: <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/key-concepts#api-dataset">https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/key-concepts#api-dataset</a></p>
+<p>See: <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/data-caveats#how-are-the-events-estimated">https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/data-caveats#how-are-the-events-estimated</a></p>
+<p>See: <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/docs/v3/events">https://globalfishingwatch.org/our-apis/documentation/docs/v3/events</a></p>
+<p>See: <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/data-caveats">https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/data-caveats</a></p>
+<p><strong>Important:</strong></p>
+<p>We recommend using the <cite>latest</cite> dataset alias to ensure access
+to the latest data improvements. When requesting a dataset using
+the <cite>latest</cite> alias, the API returns the resolved, specific dataset
+version in the <cite>x-datasets</cite> response header. This allows callers
+to identify the exact dataset version used to generate the response.</p>
+<p>For reproducibility, callers may alternatively request a specific
+dataset version using its corresponding version tag.</p>
+<dl class="simple">
+<dt>Attributes:</dt><dd><dl class="simple">
+<dt>ENCOUNTERS_EVENTS_LATEST (str):</dt><dd><p>The latest version of the public global encounters events dataset.
+See data caveats: <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/data-caveats#encounter-event">https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/data-caveats#encounter-event</a></p>
+</dd>
+<dt>ENCOUNTERS_EVENTS_V5_0 (str):</dt><dd><p>Version 5.0 of the public global encounters events dataset.
+See data caveats: <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/data-caveats#encounter-event">https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/data-caveats#encounter-event</a></p>
+</dd>
+<dt>ENCOUNTERS_EVENTS_V4_0 (str):</dt><dd><p>Version 4.0 of the public global encounters events dataset.
+See data caveats: <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/data-caveats#encounter-event">https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/data-caveats#encounter-event</a></p>
+</dd>
+<dt>ENCOUNTERS_EVENTS_V3_0 (str):</dt><dd><p>Version 3.0 of the public global encounters events dataset.
+See data caveats: <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/data-caveats#encounter-event">https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/data-caveats#encounter-event</a></p>
+</dd>
+<dt>GAPS_EVENTS_LATEST (str):</dt><dd><p>The latest version of the public global gaps events dataset.
+See data caveats: <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/data-caveats#ais-off-event-aka-gap">https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/data-caveats#ais-off-event-aka-gap</a></p>
+</dd>
+<dt>GAPS_EVENTS_V5_0 (str):</dt><dd><p>Version 5.0 of the public global gaps events dataset.
+See data caveats: <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/data-caveats#ais-off-event-aka-gap">https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/data-caveats#ais-off-event-aka-gap</a></p>
+</dd>
+<dt>GAPS_EVENTS_V4_0 (str):</dt><dd><p>Version 4.0 of the public global gaps events dataset.
+See data caveats: <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/data-caveats#ais-off-event-aka-gap">https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/data-caveats#ais-off-event-aka-gap</a></p>
+</dd>
+<dt>GAPS_EVENTS_V3_0 (str):</dt><dd><p>Version 3.0 of the public global gaps events dataset.
+See data caveats: <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/data-caveats#ais-off-event-aka-gap">https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/data-caveats#ais-off-event-aka-gap</a></p>
+</dd>
+<dt>FISHING_EVENTS_LATEST (str):</dt><dd><p>The latest version of the public global fishing events dataset.
+See data caveats: <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/data-caveats#apparent-fishing-events">https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/data-caveats#apparent-fishing-events</a></p>
+</dd>
+<dt>FISHING_EVENTS_V5_0 (str):</dt><dd><p>Version 5.0 of the public global fishing events dataset.
+See data caveats: <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/data-caveats#apparent-fishing-events">https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/data-caveats#apparent-fishing-events</a></p>
+</dd>
+<dt>FISHING_EVENTS_V4_0 (str):</dt><dd><p>Version 4.0 of the public global fishing events dataset.
+See data caveats: <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/data-caveats#apparent-fishing-events">https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/data-caveats#apparent-fishing-events</a></p>
+</dd>
+<dt>FISHING_EVENTS_V3_0 (str):</dt><dd><p>Version 3.0 of the public global fishing events dataset.
+See data caveats: <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/data-caveats#apparent-fishing-events">https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/data-caveats#apparent-fishing-events</a></p>
+</dd>
+<dt>LOITERING_EVENTS_LATEST (str):</dt><dd><p>The latest version of the public global loitering events dataset.
+See data caveats: <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/data-caveats#loitering-event">https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/data-caveats#loitering-event</a></p>
+</dd>
+<dt>LOITERING_EVENTS_V5_0 (str):</dt><dd><p>Version 5.0 of the public global loitering events dataset.
+See data caveats: <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/data-caveats#loitering-event">https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/data-caveats#loitering-event</a></p>
+</dd>
+<dt>LOITERING_EVENTS_V4_0 (str):</dt><dd><p>Version 4.0 of the public global loitering events dataset.
+See data caveats: <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/data-caveats#loitering-event">https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/data-caveats#loitering-event</a></p>
+</dd>
+<dt>LOITERING_EVENTS_V3_0 (str):</dt><dd><p>Version 4.0 of the public global loitering events dataset.
+See data caveats: <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/data-caveats#loitering-event">https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/data-caveats#loitering-event</a></p>
+</dd>
+<dt>PORT_VISITS_EVENTS_LATEST (str):</dt><dd><p>The latest version of the public global port visits events dataset.
+See data caveats: <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/data-caveats#port-visit-events">https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/data-caveats#port-visit-events</a></p>
+</dd>
+<dt>PORT_VISITS_EVENTS_V5_0 (str):</dt><dd><p>Version 5.0 of the public global port visits events dataset.
+See data caveats: <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/data-caveats#port-visit-events">https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/data-caveats#port-visit-events</a></p>
+</dd>
+<dt>PORT_VISITS_EVENTS_V4_0 (str):</dt><dd><p>Version 4.0 of the public global port visits events dataset.
+See data caveats: <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/data-caveats#port-visit-events">https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/data-caveats#port-visit-events</a></p>
+</dd>
+<dt>PORT_VISITS_EVENTS_V3_1 (str):</dt><dd><p>Version 3.1 of the public global port visits events dataset.
+See data caveats: <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/data-caveats#port-visit-events">https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/data-caveats#port-visit-events</a></p>
+</dd>
+</dl>
+</dd>
+</dl>
 <p class="rubric">Initialization</p>
 <p>Initialize self.  See help(type(self)) for accurate signature.</p>
 <dl class="py attribute">
 <dt class="sig sig-object py" id="gfwapiclient.resources.events.base.models.request.EventDataset.ENCOUNTERS_EVENTS_LATEST">
-<span class="sig-name descname"><span class="pre">ENCOUNTERS_EVENTS_LATEST</span></span><em class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'public-global-encounters-events:latest'</span></em><a class="headerlink" href="#gfwapiclient.resources.events.base.models.request.EventDataset.ENCOUNTERS_EVENTS_LATEST" title="Link to this definition">¶</a></dt>
+<span class="sig-name descname"><span class="pre">ENCOUNTERS_EVENTS_LATEST</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'public-global-encounters-events:latest'</span></span><a class="headerlink" href="#gfwapiclient.resources.events.base.models.request.EventDataset.ENCOUNTERS_EVENTS_LATEST" title="Link to this definition">¶</a></dt>
 <dd></dd></dl>
 
 <dl class="py attribute">
-<dt class="sig sig-object py" id="gfwapiclient.resources.events.base.models.request.EventDataset.FISHING_EVENTS_LATEST">
-<span class="sig-name descname"><span class="pre">FISHING_EVENTS_LATEST</span></span><em class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'public-global-fishing-events:latest'</span></em><a class="headerlink" href="#gfwapiclient.resources.events.base.models.request.EventDataset.FISHING_EVENTS_LATEST" title="Link to this definition">¶</a></dt>
+<dt class="sig sig-object py" id="gfwapiclient.resources.events.base.models.request.EventDataset.ENCOUNTERS_EVENTS_V5_0">
+<span class="sig-name descname"><span class="pre">ENCOUNTERS_EVENTS_V5_0</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'public-global-encounters-events:v5.0'</span></span><a class="headerlink" href="#gfwapiclient.resources.events.base.models.request.EventDataset.ENCOUNTERS_EVENTS_V5_0" title="Link to this definition">¶</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="gfwapiclient.resources.events.base.models.request.EventDataset.ENCOUNTERS_EVENTS_V4_0">
+<span class="sig-name descname"><span class="pre">ENCOUNTERS_EVENTS_V4_0</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'public-global-encounters-events:v4.0'</span></span><a class="headerlink" href="#gfwapiclient.resources.events.base.models.request.EventDataset.ENCOUNTERS_EVENTS_V4_0" title="Link to this definition">¶</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="gfwapiclient.resources.events.base.models.request.EventDataset.ENCOUNTERS_EVENTS_V3_0">
+<span class="sig-name descname"><span class="pre">ENCOUNTERS_EVENTS_V3_0</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'public-global-encounters-events:v3.0'</span></span><a class="headerlink" href="#gfwapiclient.resources.events.base.models.request.EventDataset.ENCOUNTERS_EVENTS_V3_0" title="Link to this definition">¶</a></dt>
 <dd></dd></dl>
 
 <dl class="py attribute">
 <dt class="sig sig-object py" id="gfwapiclient.resources.events.base.models.request.EventDataset.GAPS_EVENTS_LATEST">
-<span class="sig-name descname"><span class="pre">GAPS_EVENTS_LATEST</span></span><em class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'public-global-gaps-events:latest'</span></em><a class="headerlink" href="#gfwapiclient.resources.events.base.models.request.EventDataset.GAPS_EVENTS_LATEST" title="Link to this definition">¶</a></dt>
+<span class="sig-name descname"><span class="pre">GAPS_EVENTS_LATEST</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'public-global-gaps-events:latest'</span></span><a class="headerlink" href="#gfwapiclient.resources.events.base.models.request.EventDataset.GAPS_EVENTS_LATEST" title="Link to this definition">¶</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="gfwapiclient.resources.events.base.models.request.EventDataset.GAPS_EVENTS_V5_0">
+<span class="sig-name descname"><span class="pre">GAPS_EVENTS_V5_0</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'public-global-gaps-events:v5.0'</span></span><a class="headerlink" href="#gfwapiclient.resources.events.base.models.request.EventDataset.GAPS_EVENTS_V5_0" title="Link to this definition">¶</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="gfwapiclient.resources.events.base.models.request.EventDataset.GAPS_EVENTS_V4_0">
+<span class="sig-name descname"><span class="pre">GAPS_EVENTS_V4_0</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'public-global-gaps-events:v4.0'</span></span><a class="headerlink" href="#gfwapiclient.resources.events.base.models.request.EventDataset.GAPS_EVENTS_V4_0" title="Link to this definition">¶</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="gfwapiclient.resources.events.base.models.request.EventDataset.GAPS_EVENTS_V3_0">
+<span class="sig-name descname"><span class="pre">GAPS_EVENTS_V3_0</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'public-global-gaps-events:v3.0'</span></span><a class="headerlink" href="#gfwapiclient.resources.events.base.models.request.EventDataset.GAPS_EVENTS_V3_0" title="Link to this definition">¶</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="gfwapiclient.resources.events.base.models.request.EventDataset.FISHING_EVENTS_LATEST">
+<span class="sig-name descname"><span class="pre">FISHING_EVENTS_LATEST</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'public-global-fishing-events:latest'</span></span><a class="headerlink" href="#gfwapiclient.resources.events.base.models.request.EventDataset.FISHING_EVENTS_LATEST" title="Link to this definition">¶</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="gfwapiclient.resources.events.base.models.request.EventDataset.FISHING_EVENTS_V5_0">
+<span class="sig-name descname"><span class="pre">FISHING_EVENTS_V5_0</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'public-global-fishing-events:v5.0'</span></span><a class="headerlink" href="#gfwapiclient.resources.events.base.models.request.EventDataset.FISHING_EVENTS_V5_0" title="Link to this definition">¶</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="gfwapiclient.resources.events.base.models.request.EventDataset.FISHING_EVENTS_V4_0">
+<span class="sig-name descname"><span class="pre">FISHING_EVENTS_V4_0</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'public-global-fishing-events:v4.0'</span></span><a class="headerlink" href="#gfwapiclient.resources.events.base.models.request.EventDataset.FISHING_EVENTS_V4_0" title="Link to this definition">¶</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="gfwapiclient.resources.events.base.models.request.EventDataset.FISHING_EVENTS_V3_0">
+<span class="sig-name descname"><span class="pre">FISHING_EVENTS_V3_0</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'public-global-fishing-events:v3.0'</span></span><a class="headerlink" href="#gfwapiclient.resources.events.base.models.request.EventDataset.FISHING_EVENTS_V3_0" title="Link to this definition">¶</a></dt>
 <dd></dd></dl>
 
 <dl class="py attribute">
 <dt class="sig sig-object py" id="gfwapiclient.resources.events.base.models.request.EventDataset.LOITERING_EVENTS_LATEST">
-<span class="sig-name descname"><span class="pre">LOITERING_EVENTS_LATEST</span></span><em class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'public-global-loitering-events:latest'</span></em><a class="headerlink" href="#gfwapiclient.resources.events.base.models.request.EventDataset.LOITERING_EVENTS_LATEST" title="Link to this definition">¶</a></dt>
+<span class="sig-name descname"><span class="pre">LOITERING_EVENTS_LATEST</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'public-global-loitering-events:latest'</span></span><a class="headerlink" href="#gfwapiclient.resources.events.base.models.request.EventDataset.LOITERING_EVENTS_LATEST" title="Link to this definition">¶</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="gfwapiclient.resources.events.base.models.request.EventDataset.LOITERING_EVENTS_V5_0">
+<span class="sig-name descname"><span class="pre">LOITERING_EVENTS_V5_0</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'public-global-loitering-events:v5.0'</span></span><a class="headerlink" href="#gfwapiclient.resources.events.base.models.request.EventDataset.LOITERING_EVENTS_V5_0" title="Link to this definition">¶</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="gfwapiclient.resources.events.base.models.request.EventDataset.LOITERING_EVENTS_V4_0">
+<span class="sig-name descname"><span class="pre">LOITERING_EVENTS_V4_0</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'public-global-loitering-events:v4.0'</span></span><a class="headerlink" href="#gfwapiclient.resources.events.base.models.request.EventDataset.LOITERING_EVENTS_V4_0" title="Link to this definition">¶</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="gfwapiclient.resources.events.base.models.request.EventDataset.LOITERING_EVENTS_V3_0">
+<span class="sig-name descname"><span class="pre">LOITERING_EVENTS_V3_0</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'public-global-loitering-events:v3.0'</span></span><a class="headerlink" href="#gfwapiclient.resources.events.base.models.request.EventDataset.LOITERING_EVENTS_V3_0" title="Link to this definition">¶</a></dt>
 <dd></dd></dl>
 
 <dl class="py attribute">
 <dt class="sig sig-object py" id="gfwapiclient.resources.events.base.models.request.EventDataset.PORT_VISITS_EVENTS_LATEST">
-<span class="sig-name descname"><span class="pre">PORT_VISITS_EVENTS_LATEST</span></span><em class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'public-global-port-visits-events:latest'</span></em><a class="headerlink" href="#gfwapiclient.resources.events.base.models.request.EventDataset.PORT_VISITS_EVENTS_LATEST" title="Link to this definition">¶</a></dt>
+<span class="sig-name descname"><span class="pre">PORT_VISITS_EVENTS_LATEST</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'public-global-port-visits-events:latest'</span></span><a class="headerlink" href="#gfwapiclient.resources.events.base.models.request.EventDataset.PORT_VISITS_EVENTS_LATEST" title="Link to this definition">¶</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="gfwapiclient.resources.events.base.models.request.EventDataset.PORT_VISITS_EVENTS_V5_0">
+<span class="sig-name descname"><span class="pre">PORT_VISITS_EVENTS_V5_0</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'public-global-port-visits-events:v5.0'</span></span><a class="headerlink" href="#gfwapiclient.resources.events.base.models.request.EventDataset.PORT_VISITS_EVENTS_V5_0" title="Link to this definition">¶</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="gfwapiclient.resources.events.base.models.request.EventDataset.PORT_VISITS_EVENTS_V4_0">
+<span class="sig-name descname"><span class="pre">PORT_VISITS_EVENTS_V4_0</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'public-global-port-visits-events:v4.0'</span></span><a class="headerlink" href="#gfwapiclient.resources.events.base.models.request.EventDataset.PORT_VISITS_EVENTS_V4_0" title="Link to this definition">¶</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="gfwapiclient.resources.events.base.models.request.EventDataset.PORT_VISITS_EVENTS_V3_1">
+<span class="sig-name descname"><span class="pre">PORT_VISITS_EVENTS_V3_1</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'public-global-port-visits-events:v3.1'</span></span><a class="headerlink" href="#gfwapiclient.resources.events.base.models.request.EventDataset.PORT_VISITS_EVENTS_V3_1" title="Link to this definition">¶</a></dt>
 <dd></dd></dl>
 
 </dd></dl>
 
 <dl class="py class">
 <dt class="sig sig-object py" id="gfwapiclient.resources.events.base.models.request.EventGeometry">
-<em class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></em><span class="sig-prename descclassname"><span class="pre">gfwapiclient.resources.events.base.models.request.</span></span><span class="sig-name descname"><span class="pre">EventGeometry</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">/</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">**data:</span> <span class="pre">typing.Any</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#gfwapiclient.resources.events.base.models.request.EventGeometry" title="Link to this definition">¶</a></dt>
-<dd><p>Bases: <a class="reference internal" href="gfwapiclient.base.models.html#gfwapiclient.base.models.BaseModel" title="gfwapiclient.base.models.BaseModel"><code class="xref py py-obj docutils literal notranslate"><span class="pre">gfwapiclient.base.models.BaseModel</span></code></a></p>
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">gfwapiclient.resources.events.base.models.request.</span></span><span class="sig-name descname"><span class="pre">EventGeometry</span></span><a class="headerlink" href="#gfwapiclient.resources.events.base.models.request.EventGeometry" title="Link to this definition">¶</a></dt>
+<dd><p>Bases: <a class="reference internal" href="gfwapiclient.base.models.html#gfwapiclient.base.models.GeoJson" title="gfwapiclient.base.models.GeoJson"><code class="xref py py-obj docutils literal notranslate"><span class="pre">gfwapiclient.base.models.GeoJson</span></code></a></p>
 <p>GeoJSON-like region where the events occur.</p>
-<dl class="simple">
-<dt>Attributes:</dt><dd><dl class="simple">
-<dt>type (str):</dt><dd><p>The GeoJSON geometry type (e.g., “Polygon”).</p>
-</dd>
-<dt>coordinates (Any):</dt><dd><p>The GeoJSON coordinates.</p>
-</dd>
-</dl>
-</dd>
-</dl>
-<p class="rubric">Initialization</p>
-<p>Create a new model by parsing and validating input data from keyword arguments.</p>
-<p>Raises [<cite>ValidationError</cite>][pydantic_core.ValidationError] if the input data cannot be
-validated to form a valid model.</p>
-<p><cite>self</cite> is explicitly positional-only to allow <cite>self</cite> as a field name.</p>
-<dl class="py attribute">
-<dt class="sig sig-object py" id="gfwapiclient.resources.events.base.models.request.EventGeometry.type">
-<span class="sig-name descname"><span class="pre">type</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><a class="reference external" href="https://docs.python.org/3/library/stdtypes.html#str" title="(in Python v3.14)"><span class="pre">str</span></a></em><em class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'Field(...)'</span></em><a class="headerlink" href="#gfwapiclient.resources.events.base.models.request.EventGeometry.type" title="Link to this definition">¶</a></dt>
-<dd></dd></dl>
-
-<dl class="py attribute">
-<dt class="sig sig-object py" id="gfwapiclient.resources.events.base.models.request.EventGeometry.coordinates">
-<span class="sig-name descname"><span class="pre">coordinates</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><a class="reference external" href="https://docs.python.org/3/library/typing.html#typing.Any" title="(in Python v3.14)"><span class="pre">Any</span></a></em><em class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'Field(...)'</span></em><a class="headerlink" href="#gfwapiclient.resources.events.base.models.request.EventGeometry.coordinates" title="Link to this definition">¶</a></dt>
-<dd></dd></dl>
-
+<p>Represents a GeoJSON-compatible area of interest used for filtering event data.</p>
+<p>For more details on the Events API supported geojson/geometries, please
+refer to the official Global Fishing Watch API documentation:</p>
+<p>See: <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/docs/v3/events/get-all-events#request-body">https://globalfishingwatch.org/our-apis/documentation/docs/v3/events/get-all-events#request-body</a></p>
+<p>See: <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/docs/v3/events/stats#request-body">https://globalfishingwatch.org/our-apis/documentation/docs/v3/events/stats#request-body</a></p>
 </dd></dl>
 
 <dl class="py class">
 <dt class="sig sig-object py" id="gfwapiclient.resources.events.base.models.request.EventRegion">
-<em class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></em><span class="sig-prename descclassname"><span class="pre">gfwapiclient.resources.events.base.models.request.</span></span><span class="sig-name descname"><span class="pre">EventRegion</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">/</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">**data:</span> <span class="pre">typing.Any</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#gfwapiclient.resources.events.base.models.request.EventRegion" title="Link to this definition">¶</a></dt>
-<dd><p>Bases: <a class="reference internal" href="gfwapiclient.base.models.html#gfwapiclient.base.models.BaseModel" title="gfwapiclient.base.models.BaseModel"><code class="xref py py-obj docutils literal notranslate"><span class="pre">gfwapiclient.base.models.BaseModel</span></code></a></p>
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">gfwapiclient.resources.events.base.models.request.</span></span><span class="sig-name descname"><span class="pre">EventRegion</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">/</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">**data</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference external" href="https://docs.python.org/3/library/typing.html#typing.Any" title="(in Python v3.15)"><span class="pre">Any</span></a></span></em><span class="sig-paren">)</span><a class="headerlink" href="#gfwapiclient.resources.events.base.models.request.EventRegion" title="Link to this definition">¶</a></dt>
+<dd><p>Bases: <a class="reference internal" href="gfwapiclient.base.models.html#gfwapiclient.base.models.Region" title="gfwapiclient.base.models.Region"><code class="xref py py-obj docutils literal notranslate"><span class="pre">gfwapiclient.base.models.Region</span></code></a></p>
 <p>Region where the events occur.</p>
-<dl class="simple">
-<dt>Attributes:</dt><dd><dl class="simple">
-<dt>dataset (str):</dt><dd><p>The dataset containing the region.</p>
-</dd>
-<dt>id (str):</dt><dd><p>The region ID.</p>
-</dd>
-</dl>
-</dd>
-</dl>
+<p>Represents a predefined area of interest used for filtering events data.</p>
+<p>For more details on the Events API supported regions, please refer to the
+official Global Fishing Watch API documentation:</p>
+<p>See: <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/docs/v3/events/get-all-events#request-body">https://globalfishingwatch.org/our-apis/documentation/docs/v3/events/get-all-events#request-body</a></p>
+<p>See: <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/docs/v3/events/stats#request-body">https://globalfishingwatch.org/our-apis/documentation/docs/v3/events/stats#request-body</a></p>
+<p>See: <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/reference-data#regions">https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/reference-data#regions</a></p>
+<p>See: <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/docs/v3/datasets/regions">https://globalfishingwatch.org/our-apis/documentation/docs/v3/datasets/regions</a></p>
 <p class="rubric">Initialization</p>
 <p>Create a new model by parsing and validating input data from keyword arguments.</p>
 <p>Raises [<cite>ValidationError</cite>][pydantic_core.ValidationError] if the input data cannot be
 validated to form a valid model.</p>
 <p><cite>self</cite> is explicitly positional-only to allow <cite>self</cite> as a field name.</p>
-<dl class="py attribute">
-<dt class="sig sig-object py" id="gfwapiclient.resources.events.base.models.request.EventRegion.dataset">
-<span class="sig-name descname"><span class="pre">dataset</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><a class="reference external" href="https://docs.python.org/3/library/stdtypes.html#str" title="(in Python v3.14)"><span class="pre">str</span></a></em><em class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'Field(...)'</span></em><a class="headerlink" href="#gfwapiclient.resources.events.base.models.request.EventRegion.dataset" title="Link to this definition">¶</a></dt>
-<dd></dd></dl>
-
-<dl class="py attribute">
-<dt class="sig sig-object py" id="gfwapiclient.resources.events.base.models.request.EventRegion.id">
-<span class="sig-name descname"><span class="pre">id</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><a class="reference external" href="https://docs.python.org/3/library/stdtypes.html#str" title="(in Python v3.14)"><span class="pre">str</span></a></em><em class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'Field(...)'</span></em><a class="headerlink" href="#gfwapiclient.resources.events.base.models.request.EventRegion.id" title="Link to this definition">¶</a></dt>
-<dd></dd></dl>
-
 </dd></dl>
 
 <dl class="py class">
 <dt class="sig sig-object py" id="gfwapiclient.resources.events.base.models.request.EventBaseBody">
-<em class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></em><span class="sig-prename descclassname"><span class="pre">gfwapiclient.resources.events.base.models.request.</span></span><span class="sig-name descname"><span class="pre">EventBaseBody</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">/</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">**data:</span> <span class="pre">typing.Any</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#gfwapiclient.resources.events.base.models.request.EventBaseBody" title="Link to this definition">¶</a></dt>
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">gfwapiclient.resources.events.base.models.request.</span></span><span class="sig-name descname"><span class="pre">EventBaseBody</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">/</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">**data</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference external" href="https://docs.python.org/3/library/typing.html#typing.Any" title="(in Python v3.15)"><span class="pre">Any</span></a></span></em><span class="sig-paren">)</span><a class="headerlink" href="#gfwapiclient.resources.events.base.models.request.EventBaseBody" title="Link to this definition">¶</a></dt>
 <dd><p>Bases: <a class="reference internal" href="gfwapiclient.http.models.request.html#gfwapiclient.http.models.request.RequestBody" title="gfwapiclient.http.models.request.RequestBody"><code class="xref py py-obj docutils literal notranslate"><span class="pre">gfwapiclient.http.models.request.RequestBody</span></code></a></p>
 <p>Base request body for retrieving all events and event statistics.</p>
 <dl class="simple">
@@ -886,7 +1012,7 @@ validated to form a valid model.</p>
 </dd>
 <dt>flags (Optional[List[str]]):</dt><dd><p>Flags (in ISO3 format) of the vessels involved in the events.</p>
 </dd>
-<dt>geometry (Optional[EventGeometry]):</dt><dd><p>Region where the events occur (GeoJSON).</p>
+<dt>geometry (Optional[Geometry]):</dt><dd><p>Region where the events occur (GeoJSON).</p>
 </dd>
 <dt>region (Optional[EventRegion]):</dt><dd><p>Region where the events occur (by dataset and ID).</p>
 </dd>
@@ -902,67 +1028,67 @@ validated to form a valid model.</p>
 <p><cite>self</cite> is explicitly positional-only to allow <cite>self</cite> as a field name.</p>
 <dl class="py attribute">
 <dt class="sig sig-object py" id="gfwapiclient.resources.events.base.models.request.EventBaseBody.datasets">
-<span class="sig-name descname"><span class="pre">datasets</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><a class="reference external" href="https://docs.python.org/3/library/typing.html#typing.List" title="(in Python v3.14)"><span class="pre">List</span></a><span class="p"><span class="pre">[</span></span><a class="reference internal" href="#gfwapiclient.resources.events.base.models.request.EventDataset" title="gfwapiclient.resources.events.base.models.request.EventDataset"><span class="pre">gfwapiclient.resources.events.base.models.request.EventDataset</span></a><span class="p"><span class="pre">]</span></span></em><em class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'Field(...)'</span></em><a class="headerlink" href="#gfwapiclient.resources.events.base.models.request.EventBaseBody.datasets" title="Link to this definition">¶</a></dt>
+<span class="sig-name descname"><span class="pre">datasets</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><a class="reference external" href="https://docs.python.org/3/library/typing.html#typing.List" title="(in Python v3.15)"><span class="pre">List</span></a><span class="p"><span class="pre">[</span></span><a class="reference internal" href="#gfwapiclient.resources.events.base.models.request.EventDataset" title="gfwapiclient.resources.events.base.models.request.EventDataset"><span class="pre">gfwapiclient.resources.events.base.models.request.EventDataset</span></a><span class="p"><span class="pre">]</span></span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'Field(...)'</span></span><a class="headerlink" href="#gfwapiclient.resources.events.base.models.request.EventBaseBody.datasets" title="Link to this definition">¶</a></dt>
 <dd></dd></dl>
 
 <dl class="py attribute">
 <dt class="sig sig-object py" id="gfwapiclient.resources.events.base.models.request.EventBaseBody.vessels">
-<span class="sig-name descname"><span class="pre">vessels</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><a class="reference external" href="https://docs.python.org/3/library/typing.html#typing.Optional" title="(in Python v3.14)"><span class="pre">Optional</span></a><span class="p"><span class="pre">[</span></span><a class="reference external" href="https://docs.python.org/3/library/typing.html#typing.List" title="(in Python v3.14)"><span class="pre">List</span></a><span class="p"><span class="pre">[</span></span><a class="reference external" href="https://docs.python.org/3/library/stdtypes.html#str" title="(in Python v3.14)"><span class="pre">str</span></a><span class="p"><span class="pre">]</span></span><span class="p"><span class="pre">]</span></span></em><em class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'Field(...)'</span></em><a class="headerlink" href="#gfwapiclient.resources.events.base.models.request.EventBaseBody.vessels" title="Link to this definition">¶</a></dt>
+<span class="sig-name descname"><span class="pre">vessels</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><a class="reference external" href="https://docs.python.org/3/library/typing.html#typing.Optional" title="(in Python v3.15)"><span class="pre">Optional</span></a><span class="p"><span class="pre">[</span></span><a class="reference external" href="https://docs.python.org/3/library/typing.html#typing.List" title="(in Python v3.15)"><span class="pre">List</span></a><span class="p"><span class="pre">[</span></span><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><span class="pre">str</span></a><span class="p"><span class="pre">]</span></span><span class="p"><span class="pre">]</span></span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'Field(...)'</span></span><a class="headerlink" href="#gfwapiclient.resources.events.base.models.request.EventBaseBody.vessels" title="Link to this definition">¶</a></dt>
 <dd></dd></dl>
 
 <dl class="py attribute">
 <dt class="sig sig-object py" id="gfwapiclient.resources.events.base.models.request.EventBaseBody.types">
-<span class="sig-name descname"><span class="pre">types</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><a class="reference external" href="https://docs.python.org/3/library/typing.html#typing.Optional" title="(in Python v3.14)"><span class="pre">Optional</span></a><span class="p"><span class="pre">[</span></span><a class="reference external" href="https://docs.python.org/3/library/typing.html#typing.List" title="(in Python v3.14)"><span class="pre">List</span></a><span class="p"><span class="pre">[</span></span><a class="reference internal" href="#gfwapiclient.resources.events.base.models.request.EventType" title="gfwapiclient.resources.events.base.models.request.EventType"><span class="pre">gfwapiclient.resources.events.base.models.request.EventType</span></a><span class="p"><span class="pre">]</span></span><span class="p"><span class="pre">]</span></span></em><em class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'Field(...)'</span></em><a class="headerlink" href="#gfwapiclient.resources.events.base.models.request.EventBaseBody.types" title="Link to this definition">¶</a></dt>
+<span class="sig-name descname"><span class="pre">types</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><a class="reference external" href="https://docs.python.org/3/library/typing.html#typing.Optional" title="(in Python v3.15)"><span class="pre">Optional</span></a><span class="p"><span class="pre">[</span></span><a class="reference external" href="https://docs.python.org/3/library/typing.html#typing.List" title="(in Python v3.15)"><span class="pre">List</span></a><span class="p"><span class="pre">[</span></span><a class="reference internal" href="#gfwapiclient.resources.events.base.models.request.EventType" title="gfwapiclient.resources.events.base.models.request.EventType"><span class="pre">gfwapiclient.resources.events.base.models.request.EventType</span></a><span class="p"><span class="pre">]</span></span><span class="p"><span class="pre">]</span></span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'Field(...)'</span></span><a class="headerlink" href="#gfwapiclient.resources.events.base.models.request.EventBaseBody.types" title="Link to this definition">¶</a></dt>
 <dd></dd></dl>
 
 <dl class="py attribute">
 <dt class="sig sig-object py" id="gfwapiclient.resources.events.base.models.request.EventBaseBody.start_date">
-<span class="sig-name descname"><span class="pre">start_date</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><a class="reference external" href="https://docs.python.org/3/library/typing.html#typing.Optional" title="(in Python v3.14)"><span class="pre">Optional</span></a><span class="p"><span class="pre">[</span></span><a class="reference external" href="https://docs.python.org/3/library/datetime.html#datetime.date" title="(in Python v3.14)"><span class="pre">datetime.date</span></a><span class="p"><span class="pre">]</span></span></em><em class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'Field(...)'</span></em><a class="headerlink" href="#gfwapiclient.resources.events.base.models.request.EventBaseBody.start_date" title="Link to this definition">¶</a></dt>
+<span class="sig-name descname"><span class="pre">start_date</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><a class="reference external" href="https://docs.python.org/3/library/typing.html#typing.Optional" title="(in Python v3.15)"><span class="pre">Optional</span></a><span class="p"><span class="pre">[</span></span><a class="reference external" href="https://docs.python.org/3/library/datetime.html#datetime.date" title="(in Python v3.15)"><span class="pre">datetime.date</span></a><span class="p"><span class="pre">]</span></span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'Field(...)'</span></span><a class="headerlink" href="#gfwapiclient.resources.events.base.models.request.EventBaseBody.start_date" title="Link to this definition">¶</a></dt>
 <dd></dd></dl>
 
 <dl class="py attribute">
 <dt class="sig sig-object py" id="gfwapiclient.resources.events.base.models.request.EventBaseBody.end_date">
-<span class="sig-name descname"><span class="pre">end_date</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><a class="reference external" href="https://docs.python.org/3/library/typing.html#typing.Optional" title="(in Python v3.14)"><span class="pre">Optional</span></a><span class="p"><span class="pre">[</span></span><a class="reference external" href="https://docs.python.org/3/library/datetime.html#datetime.date" title="(in Python v3.14)"><span class="pre">datetime.date</span></a><span class="p"><span class="pre">]</span></span></em><em class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'Field(...)'</span></em><a class="headerlink" href="#gfwapiclient.resources.events.base.models.request.EventBaseBody.end_date" title="Link to this definition">¶</a></dt>
+<span class="sig-name descname"><span class="pre">end_date</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><a class="reference external" href="https://docs.python.org/3/library/typing.html#typing.Optional" title="(in Python v3.15)"><span class="pre">Optional</span></a><span class="p"><span class="pre">[</span></span><a class="reference external" href="https://docs.python.org/3/library/datetime.html#datetime.date" title="(in Python v3.15)"><span class="pre">datetime.date</span></a><span class="p"><span class="pre">]</span></span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'Field(...)'</span></span><a class="headerlink" href="#gfwapiclient.resources.events.base.models.request.EventBaseBody.end_date" title="Link to this definition">¶</a></dt>
 <dd></dd></dl>
 
 <dl class="py attribute">
 <dt class="sig sig-object py" id="gfwapiclient.resources.events.base.models.request.EventBaseBody.confidences">
-<span class="sig-name descname"><span class="pre">confidences</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><a class="reference external" href="https://docs.python.org/3/library/typing.html#typing.Optional" title="(in Python v3.14)"><span class="pre">Optional</span></a><span class="p"><span class="pre">[</span></span><a class="reference external" href="https://docs.python.org/3/library/typing.html#typing.List" title="(in Python v3.14)"><span class="pre">List</span></a><span class="p"><span class="pre">[</span></span><a class="reference internal" href="#gfwapiclient.resources.events.base.models.request.EventConfidence" title="gfwapiclient.resources.events.base.models.request.EventConfidence"><span class="pre">gfwapiclient.resources.events.base.models.request.EventConfidence</span></a><span class="p"><span class="pre">]</span></span><span class="p"><span class="pre">]</span></span></em><em class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'Field(...)'</span></em><a class="headerlink" href="#gfwapiclient.resources.events.base.models.request.EventBaseBody.confidences" title="Link to this definition">¶</a></dt>
+<span class="sig-name descname"><span class="pre">confidences</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><a class="reference external" href="https://docs.python.org/3/library/typing.html#typing.Optional" title="(in Python v3.15)"><span class="pre">Optional</span></a><span class="p"><span class="pre">[</span></span><a class="reference external" href="https://docs.python.org/3/library/typing.html#typing.List" title="(in Python v3.15)"><span class="pre">List</span></a><span class="p"><span class="pre">[</span></span><a class="reference internal" href="#gfwapiclient.resources.events.base.models.request.EventConfidence" title="gfwapiclient.resources.events.base.models.request.EventConfidence"><span class="pre">gfwapiclient.resources.events.base.models.request.EventConfidence</span></a><span class="p"><span class="pre">]</span></span><span class="p"><span class="pre">]</span></span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'Field(...)'</span></span><a class="headerlink" href="#gfwapiclient.resources.events.base.models.request.EventBaseBody.confidences" title="Link to this definition">¶</a></dt>
 <dd></dd></dl>
 
 <dl class="py attribute">
 <dt class="sig sig-object py" id="gfwapiclient.resources.events.base.models.request.EventBaseBody.encounter_types">
-<span class="sig-name descname"><span class="pre">encounter_types</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><a class="reference external" href="https://docs.python.org/3/library/typing.html#typing.Optional" title="(in Python v3.14)"><span class="pre">Optional</span></a><span class="p"><span class="pre">[</span></span><a class="reference external" href="https://docs.python.org/3/library/typing.html#typing.List" title="(in Python v3.14)"><span class="pre">List</span></a><span class="p"><span class="pre">[</span></span><a class="reference internal" href="#gfwapiclient.resources.events.base.models.request.EventEncounterType" title="gfwapiclient.resources.events.base.models.request.EventEncounterType"><span class="pre">gfwapiclient.resources.events.base.models.request.EventEncounterType</span></a><span class="p"><span class="pre">]</span></span><span class="p"><span class="pre">]</span></span></em><em class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'Field(...)'</span></em><a class="headerlink" href="#gfwapiclient.resources.events.base.models.request.EventBaseBody.encounter_types" title="Link to this definition">¶</a></dt>
+<span class="sig-name descname"><span class="pre">encounter_types</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><a class="reference external" href="https://docs.python.org/3/library/typing.html#typing.Optional" title="(in Python v3.15)"><span class="pre">Optional</span></a><span class="p"><span class="pre">[</span></span><a class="reference external" href="https://docs.python.org/3/library/typing.html#typing.List" title="(in Python v3.15)"><span class="pre">List</span></a><span class="p"><span class="pre">[</span></span><a class="reference internal" href="#gfwapiclient.resources.events.base.models.request.EventEncounterType" title="gfwapiclient.resources.events.base.models.request.EventEncounterType"><span class="pre">gfwapiclient.resources.events.base.models.request.EventEncounterType</span></a><span class="p"><span class="pre">]</span></span><span class="p"><span class="pre">]</span></span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'Field(...)'</span></span><a class="headerlink" href="#gfwapiclient.resources.events.base.models.request.EventBaseBody.encounter_types" title="Link to this definition">¶</a></dt>
 <dd></dd></dl>
 
 <dl class="py attribute">
 <dt class="sig sig-object py" id="gfwapiclient.resources.events.base.models.request.EventBaseBody.duration">
-<span class="sig-name descname"><span class="pre">duration</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><a class="reference external" href="https://docs.python.org/3/library/typing.html#typing.Optional" title="(in Python v3.14)"><span class="pre">Optional</span></a><span class="p"><span class="pre">[</span></span><a class="reference external" href="https://docs.python.org/3/library/functions.html#int" title="(in Python v3.14)"><span class="pre">int</span></a><span class="p"><span class="pre">]</span></span></em><em class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'Field(...)'</span></em><a class="headerlink" href="#gfwapiclient.resources.events.base.models.request.EventBaseBody.duration" title="Link to this definition">¶</a></dt>
+<span class="sig-name descname"><span class="pre">duration</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><a class="reference external" href="https://docs.python.org/3/library/typing.html#typing.Optional" title="(in Python v3.15)"><span class="pre">Optional</span></a><span class="p"><span class="pre">[</span></span><a class="reference external" href="https://docs.python.org/3/builtins/functions.html#int" title="(in Python v3.15)"><span class="pre">int</span></a><span class="p"><span class="pre">]</span></span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'Field(...)'</span></span><a class="headerlink" href="#gfwapiclient.resources.events.base.models.request.EventBaseBody.duration" title="Link to this definition">¶</a></dt>
 <dd></dd></dl>
 
 <dl class="py attribute">
 <dt class="sig sig-object py" id="gfwapiclient.resources.events.base.models.request.EventBaseBody.vessel_groups">
-<span class="sig-name descname"><span class="pre">vessel_groups</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><a class="reference external" href="https://docs.python.org/3/library/typing.html#typing.Optional" title="(in Python v3.14)"><span class="pre">Optional</span></a><span class="p"><span class="pre">[</span></span><a class="reference external" href="https://docs.python.org/3/library/typing.html#typing.List" title="(in Python v3.14)"><span class="pre">List</span></a><span class="p"><span class="pre">[</span></span><a class="reference external" href="https://docs.python.org/3/library/stdtypes.html#str" title="(in Python v3.14)"><span class="pre">str</span></a><span class="p"><span class="pre">]</span></span><span class="p"><span class="pre">]</span></span></em><em class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'Field(...)'</span></em><a class="headerlink" href="#gfwapiclient.resources.events.base.models.request.EventBaseBody.vessel_groups" title="Link to this definition">¶</a></dt>
+<span class="sig-name descname"><span class="pre">vessel_groups</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><a class="reference external" href="https://docs.python.org/3/library/typing.html#typing.Optional" title="(in Python v3.15)"><span class="pre">Optional</span></a><span class="p"><span class="pre">[</span></span><a class="reference external" href="https://docs.python.org/3/library/typing.html#typing.List" title="(in Python v3.15)"><span class="pre">List</span></a><span class="p"><span class="pre">[</span></span><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><span class="pre">str</span></a><span class="p"><span class="pre">]</span></span><span class="p"><span class="pre">]</span></span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'Field(...)'</span></span><a class="headerlink" href="#gfwapiclient.resources.events.base.models.request.EventBaseBody.vessel_groups" title="Link to this definition">¶</a></dt>
 <dd></dd></dl>
 
 <dl class="py attribute">
 <dt class="sig sig-object py" id="gfwapiclient.resources.events.base.models.request.EventBaseBody.flags">
-<span class="sig-name descname"><span class="pre">flags</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><a class="reference external" href="https://docs.python.org/3/library/typing.html#typing.Optional" title="(in Python v3.14)"><span class="pre">Optional</span></a><span class="p"><span class="pre">[</span></span><a class="reference external" href="https://docs.python.org/3/library/typing.html#typing.List" title="(in Python v3.14)"><span class="pre">List</span></a><span class="p"><span class="pre">[</span></span><a class="reference external" href="https://docs.python.org/3/library/stdtypes.html#str" title="(in Python v3.14)"><span class="pre">str</span></a><span class="p"><span class="pre">]</span></span><span class="p"><span class="pre">]</span></span></em><em class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'Field(...)'</span></em><a class="headerlink" href="#gfwapiclient.resources.events.base.models.request.EventBaseBody.flags" title="Link to this definition">¶</a></dt>
+<span class="sig-name descname"><span class="pre">flags</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><a class="reference external" href="https://docs.python.org/3/library/typing.html#typing.Optional" title="(in Python v3.15)"><span class="pre">Optional</span></a><span class="p"><span class="pre">[</span></span><a class="reference external" href="https://docs.python.org/3/library/typing.html#typing.List" title="(in Python v3.15)"><span class="pre">List</span></a><span class="p"><span class="pre">[</span></span><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><span class="pre">str</span></a><span class="p"><span class="pre">]</span></span><span class="p"><span class="pre">]</span></span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'Field(...)'</span></span><a class="headerlink" href="#gfwapiclient.resources.events.base.models.request.EventBaseBody.flags" title="Link to this definition">¶</a></dt>
 <dd></dd></dl>
 
 <dl class="py attribute">
 <dt class="sig sig-object py" id="gfwapiclient.resources.events.base.models.request.EventBaseBody.geometry">
-<span class="sig-name descname"><span class="pre">geometry</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><a class="reference external" href="https://docs.python.org/3/library/typing.html#typing.Optional" title="(in Python v3.14)"><span class="pre">Optional</span></a><span class="p"><span class="pre">[</span></span><a class="reference internal" href="#gfwapiclient.resources.events.base.models.request.EventGeometry" title="gfwapiclient.resources.events.base.models.request.EventGeometry"><span class="pre">gfwapiclient.resources.events.base.models.request.EventGeometry</span></a><span class="p"><span class="pre">]</span></span></em><em class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'Field(...)'</span></em><a class="headerlink" href="#gfwapiclient.resources.events.base.models.request.EventBaseBody.geometry" title="Link to this definition">¶</a></dt>
+<span class="sig-name descname"><span class="pre">geometry</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><a class="reference external" href="https://docs.python.org/3/library/typing.html#typing.Optional" title="(in Python v3.15)"><span class="pre">Optional</span></a><span class="p"><span class="pre">[</span></span><span class="pre">gfwapiclient.base.models.Geometry</span><span class="p"><span class="pre">]</span></span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'Field(...)'</span></span><a class="headerlink" href="#gfwapiclient.resources.events.base.models.request.EventBaseBody.geometry" title="Link to this definition">¶</a></dt>
 <dd></dd></dl>
 
 <dl class="py attribute">
 <dt class="sig sig-object py" id="gfwapiclient.resources.events.base.models.request.EventBaseBody.region">
-<span class="sig-name descname"><span class="pre">region</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><a class="reference external" href="https://docs.python.org/3/library/typing.html#typing.Optional" title="(in Python v3.14)"><span class="pre">Optional</span></a><span class="p"><span class="pre">[</span></span><a class="reference internal" href="#gfwapiclient.resources.events.base.models.request.EventRegion" title="gfwapiclient.resources.events.base.models.request.EventRegion"><span class="pre">gfwapiclient.resources.events.base.models.request.EventRegion</span></a><span class="p"><span class="pre">]</span></span></em><em class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'Field(...)'</span></em><a class="headerlink" href="#gfwapiclient.resources.events.base.models.request.EventBaseBody.region" title="Link to this definition">¶</a></dt>
+<span class="sig-name descname"><span class="pre">region</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><a class="reference external" href="https://docs.python.org/3/library/typing.html#typing.Optional" title="(in Python v3.15)"><span class="pre">Optional</span></a><span class="p"><span class="pre">[</span></span><a class="reference internal" href="#gfwapiclient.resources.events.base.models.request.EventRegion" title="gfwapiclient.resources.events.base.models.request.EventRegion"><span class="pre">gfwapiclient.resources.events.base.models.request.EventRegion</span></a><span class="p"><span class="pre">]</span></span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'Field(...)'</span></span><a class="headerlink" href="#gfwapiclient.resources.events.base.models.request.EventBaseBody.region" title="Link to this definition">¶</a></dt>
 <dd></dd></dl>
 
 <dl class="py attribute">
 <dt class="sig sig-object py" id="gfwapiclient.resources.events.base.models.request.EventBaseBody.vessel_types">
-<span class="sig-name descname"><span class="pre">vessel_types</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><a class="reference external" href="https://docs.python.org/3/library/typing.html#typing.Optional" title="(in Python v3.14)"><span class="pre">Optional</span></a><span class="p"><span class="pre">[</span></span><a class="reference external" href="https://docs.python.org/3/library/typing.html#typing.List" title="(in Python v3.14)"><span class="pre">List</span></a><span class="p"><span class="pre">[</span></span><a class="reference internal" href="#gfwapiclient.resources.events.base.models.request.EventVesselType" title="gfwapiclient.resources.events.base.models.request.EventVesselType"><span class="pre">gfwapiclient.resources.events.base.models.request.EventVesselType</span></a><span class="p"><span class="pre">]</span></span><span class="p"><span class="pre">]</span></span></em><em class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'Field(...)'</span></em><a class="headerlink" href="#gfwapiclient.resources.events.base.models.request.EventBaseBody.vessel_types" title="Link to this definition">¶</a></dt>
+<span class="sig-name descname"><span class="pre">vessel_types</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><a class="reference external" href="https://docs.python.org/3/library/typing.html#typing.Optional" title="(in Python v3.15)"><span class="pre">Optional</span></a><span class="p"><span class="pre">[</span></span><a class="reference external" href="https://docs.python.org/3/library/typing.html#typing.List" title="(in Python v3.15)"><span class="pre">List</span></a><span class="p"><span class="pre">[</span></span><a class="reference internal" href="#gfwapiclient.resources.events.base.models.request.EventVesselType" title="gfwapiclient.resources.events.base.models.request.EventVesselType"><span class="pre">gfwapiclient.resources.events.base.models.request.EventVesselType</span></a><span class="p"><span class="pre">]</span></span><span class="p"><span class="pre">]</span></span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'Field(...)'</span></span><a class="headerlink" href="#gfwapiclient.resources.events.base.models.request.EventBaseBody.vessel_types" title="Link to this definition">¶</a></dt>
 <dd></dd></dl>
 
 </dd></dl>
@@ -1079,22 +1205,29 @@ validated to form a valid model.</p>
 </li>
 <li><a class="reference internal" href="#gfwapiclient.resources.events.base.models.request.EventDataset"><code class="docutils literal notranslate"><span class="pre">EventDataset</span></code></a><ul>
 <li><a class="reference internal" href="#gfwapiclient.resources.events.base.models.request.EventDataset.ENCOUNTERS_EVENTS_LATEST"><code class="docutils literal notranslate"><span class="pre">EventDataset.ENCOUNTERS_EVENTS_LATEST</span></code></a></li>
-<li><a class="reference internal" href="#gfwapiclient.resources.events.base.models.request.EventDataset.FISHING_EVENTS_LATEST"><code class="docutils literal notranslate"><span class="pre">EventDataset.FISHING_EVENTS_LATEST</span></code></a></li>
+<li><a class="reference internal" href="#gfwapiclient.resources.events.base.models.request.EventDataset.ENCOUNTERS_EVENTS_V5_0"><code class="docutils literal notranslate"><span class="pre">EventDataset.ENCOUNTERS_EVENTS_V5_0</span></code></a></li>
+<li><a class="reference internal" href="#gfwapiclient.resources.events.base.models.request.EventDataset.ENCOUNTERS_EVENTS_V4_0"><code class="docutils literal notranslate"><span class="pre">EventDataset.ENCOUNTERS_EVENTS_V4_0</span></code></a></li>
+<li><a class="reference internal" href="#gfwapiclient.resources.events.base.models.request.EventDataset.ENCOUNTERS_EVENTS_V3_0"><code class="docutils literal notranslate"><span class="pre">EventDataset.ENCOUNTERS_EVENTS_V3_0</span></code></a></li>
 <li><a class="reference internal" href="#gfwapiclient.resources.events.base.models.request.EventDataset.GAPS_EVENTS_LATEST"><code class="docutils literal notranslate"><span class="pre">EventDataset.GAPS_EVENTS_LATEST</span></code></a></li>
+<li><a class="reference internal" href="#gfwapiclient.resources.events.base.models.request.EventDataset.GAPS_EVENTS_V5_0"><code class="docutils literal notranslate"><span class="pre">EventDataset.GAPS_EVENTS_V5_0</span></code></a></li>
+<li><a class="reference internal" href="#gfwapiclient.resources.events.base.models.request.EventDataset.GAPS_EVENTS_V4_0"><code class="docutils literal notranslate"><span class="pre">EventDataset.GAPS_EVENTS_V4_0</span></code></a></li>
+<li><a class="reference internal" href="#gfwapiclient.resources.events.base.models.request.EventDataset.GAPS_EVENTS_V3_0"><code class="docutils literal notranslate"><span class="pre">EventDataset.GAPS_EVENTS_V3_0</span></code></a></li>
+<li><a class="reference internal" href="#gfwapiclient.resources.events.base.models.request.EventDataset.FISHING_EVENTS_LATEST"><code class="docutils literal notranslate"><span class="pre">EventDataset.FISHING_EVENTS_LATEST</span></code></a></li>
+<li><a class="reference internal" href="#gfwapiclient.resources.events.base.models.request.EventDataset.FISHING_EVENTS_V5_0"><code class="docutils literal notranslate"><span class="pre">EventDataset.FISHING_EVENTS_V5_0</span></code></a></li>
+<li><a class="reference internal" href="#gfwapiclient.resources.events.base.models.request.EventDataset.FISHING_EVENTS_V4_0"><code class="docutils literal notranslate"><span class="pre">EventDataset.FISHING_EVENTS_V4_0</span></code></a></li>
+<li><a class="reference internal" href="#gfwapiclient.resources.events.base.models.request.EventDataset.FISHING_EVENTS_V3_0"><code class="docutils literal notranslate"><span class="pre">EventDataset.FISHING_EVENTS_V3_0</span></code></a></li>
 <li><a class="reference internal" href="#gfwapiclient.resources.events.base.models.request.EventDataset.LOITERING_EVENTS_LATEST"><code class="docutils literal notranslate"><span class="pre">EventDataset.LOITERING_EVENTS_LATEST</span></code></a></li>
+<li><a class="reference internal" href="#gfwapiclient.resources.events.base.models.request.EventDataset.LOITERING_EVENTS_V5_0"><code class="docutils literal notranslate"><span class="pre">EventDataset.LOITERING_EVENTS_V5_0</span></code></a></li>
+<li><a class="reference internal" href="#gfwapiclient.resources.events.base.models.request.EventDataset.LOITERING_EVENTS_V4_0"><code class="docutils literal notranslate"><span class="pre">EventDataset.LOITERING_EVENTS_V4_0</span></code></a></li>
+<li><a class="reference internal" href="#gfwapiclient.resources.events.base.models.request.EventDataset.LOITERING_EVENTS_V3_0"><code class="docutils literal notranslate"><span class="pre">EventDataset.LOITERING_EVENTS_V3_0</span></code></a></li>
 <li><a class="reference internal" href="#gfwapiclient.resources.events.base.models.request.EventDataset.PORT_VISITS_EVENTS_LATEST"><code class="docutils literal notranslate"><span class="pre">EventDataset.PORT_VISITS_EVENTS_LATEST</span></code></a></li>
+<li><a class="reference internal" href="#gfwapiclient.resources.events.base.models.request.EventDataset.PORT_VISITS_EVENTS_V5_0"><code class="docutils literal notranslate"><span class="pre">EventDataset.PORT_VISITS_EVENTS_V5_0</span></code></a></li>
+<li><a class="reference internal" href="#gfwapiclient.resources.events.base.models.request.EventDataset.PORT_VISITS_EVENTS_V4_0"><code class="docutils literal notranslate"><span class="pre">EventDataset.PORT_VISITS_EVENTS_V4_0</span></code></a></li>
+<li><a class="reference internal" href="#gfwapiclient.resources.events.base.models.request.EventDataset.PORT_VISITS_EVENTS_V3_1"><code class="docutils literal notranslate"><span class="pre">EventDataset.PORT_VISITS_EVENTS_V3_1</span></code></a></li>
 </ul>
 </li>
-<li><a class="reference internal" href="#gfwapiclient.resources.events.base.models.request.EventGeometry"><code class="docutils literal notranslate"><span class="pre">EventGeometry</span></code></a><ul>
-<li><a class="reference internal" href="#gfwapiclient.resources.events.base.models.request.EventGeometry.type"><code class="docutils literal notranslate"><span class="pre">EventGeometry.type</span></code></a></li>
-<li><a class="reference internal" href="#gfwapiclient.resources.events.base.models.request.EventGeometry.coordinates"><code class="docutils literal notranslate"><span class="pre">EventGeometry.coordinates</span></code></a></li>
-</ul>
-</li>
-<li><a class="reference internal" href="#gfwapiclient.resources.events.base.models.request.EventRegion"><code class="docutils literal notranslate"><span class="pre">EventRegion</span></code></a><ul>
-<li><a class="reference internal" href="#gfwapiclient.resources.events.base.models.request.EventRegion.dataset"><code class="docutils literal notranslate"><span class="pre">EventRegion.dataset</span></code></a></li>
-<li><a class="reference internal" href="#gfwapiclient.resources.events.base.models.request.EventRegion.id"><code class="docutils literal notranslate"><span class="pre">EventRegion.id</span></code></a></li>
-</ul>
-</li>
+<li><a class="reference internal" href="#gfwapiclient.resources.events.base.models.request.EventGeometry"><code class="docutils literal notranslate"><span class="pre">EventGeometry</span></code></a></li>
+<li><a class="reference internal" href="#gfwapiclient.resources.events.base.models.request.EventRegion"><code class="docutils literal notranslate"><span class="pre">EventRegion</span></code></a></li>
 <li><a class="reference internal" href="#gfwapiclient.resources.events.base.models.request.EventBaseBody"><code class="docutils literal notranslate"><span class="pre">EventBaseBody</span></code></a><ul>
 <li><a class="reference internal" href="#gfwapiclient.resources.events.base.models.request.EventBaseBody.datasets"><code class="docutils literal notranslate"><span class="pre">EventBaseBody.datasets</span></code></a></li>
 <li><a class="reference internal" href="#gfwapiclient.resources.events.base.models.request.EventBaseBody.vessels"><code class="docutils literal notranslate"><span class="pre">EventBaseBody.vessels</span></code></a></li>
@@ -1126,9 +1259,9 @@ validated to form a valid model.</p>
       
     </aside>
   </div>
-</div><script src="../../_static/documentation_options.js?v=9172181d"></script>
-    <script src="../../_static/doctools.js?v=9bcbadda"></script>
-    <script src="../../_static/sphinx_highlight.js?v=dc90522c"></script>
+</div><script src="../../_static/documentation_options.js?v=e0a75244"></script>
+    <script src="../../_static/doctools.js?v=fd6eb6e6"></script>
+    <script src="../../_static/sphinx_highlight.js?v=6ffebe34"></script>
     <script src="../../_static/scripts/furo.js?v=46bd48cc"></script>
     <script src="../../_static/clipboard.min.js?v=a7894cd8"></script>
     <script src="../../_static/copybutton.js?v=f281be69"></script>

@@ -6,11 +6,11 @@
 <link rel="index" title="Index" href="../../genindex.html"><link rel="search" title="Search" href="../../search.html"><link rel="next" title="gfwapiclient.resources.bulk_downloads.base.models.response" href="gfwapiclient.resources.bulk_downloads.base.models.response.html"><link rel="prev" title="gfwapiclient.resources.bulk_downloads.base.models" href="gfwapiclient.resources.bulk_downloads.base.models.html">
         <link rel="prefetch" href="../../_static/logo-primary.png" as="image">
 
-    <link rel="shortcut icon" href="../../_static/favicon.ico"><!-- Generated with Sphinx 8.2.3 and Furo 2025.09.25 -->
-        <title>gfwapiclient.resources.bulk_downloads.base.models.request - Global Fishing Watch API Client documentation v1.4.0</title>
+    <link rel="shortcut icon" href="../../_static/favicon.ico"><!-- Generated with Sphinx 9.0.4 and Furo 2025.12.19 -->
+        <title>gfwapiclient.resources.bulk_downloads.base.models.request - Global Fishing Watch API Client documentation v1.5.0</title>
       <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=d111a655" />
-    <link rel="stylesheet" type="text/css" href="../../_static/styles/furo.css?v=580074bf" />
-    <link rel="stylesheet" type="text/css" href="../../_static/mystnb.8ecb98da25f57f5357bf6f572d296f466b2cfe2517ffebfabe82451661e28f02.css" />
+    <link rel="stylesheet" type="text/css" href="../../_static/styles/furo.css?v=7bdb33bb" />
+    <link rel="stylesheet" type="text/css" href="../../_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
     <link rel="stylesheet" type="text/css" href="../../_static/copybutton.css?v=76b2166b" />
     <link rel="stylesheet" type="text/css" href="../../_static/tabs.css?v=4c969af8" />
     <link rel="stylesheet" type="text/css" href="../../_static/styles/furo-extensions.css?v=8dab3a3b" />
@@ -165,7 +165,7 @@
       </label>
     </div>
     <div class="header-center">
-      <a href="../../index.html"><div class="brand">Global Fishing Watch API Client documentation v1.4.0</div></a>
+      <a href="../../index.html"><div class="brand">Global Fishing Watch API Client documentation v1.5.0</div></a>
     </div>
     <div class="header-right">
       <div class="theme-toggle-container theme-toggle-header">
@@ -456,17 +456,20 @@
 </li>
 </ul>
 </li>
+<li class="toctree-l1"><a class="reference external" href="https://github.com/GlobalFishingWatch/gfw-api-python-client/releases">Releases</a></li>
+<li class="toctree-l1"><a class="reference external" href="https://pypi.org/project/gfw-api-python-client/">PyPI</a></li>
+<li class="toctree-l1"><a class="reference external" href="https://anaconda.org/conda-forge/gfw-api-python-client">Conda</a></li>
 <li class="toctree-l1"><a class="reference external" href="https://github.com/GlobalFishingWatch/gfw-api-python-client">GitHub</a></li>
 </ul>
 <p class="caption" role="heading"><span class="caption-text">Useful Links</span></p>
 <ul>
 <li class="toctree-l1"><a class="reference external" href="https://globalfishingwatch.org/">Website</a></li>
 <li class="toctree-l1"><a class="reference external" href="https://globalfishingwatch.org/our-apis/">Our APIs</a></li>
-<li class="toctree-l1"><a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation#api-dataset">Datasets</a></li>
-<li class="toctree-l1"><a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation#data-caveat">Data Caveats</a></li>
-<li class="toctree-l1"><a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation#terms-of-use">Terms of Use</a></li>
+<li class="toctree-l1"><a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/key-concepts#api-dataset">Datasets</a></li>
+<li class="toctree-l1"><a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/data-caveats">Data Caveats</a></li>
+<li class="toctree-l1"><a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/docs/license-rate-limits#terms-of-use">Terms of Use</a></li>
 <li class="toctree-l1"><a class="reference external" href="https://globalfishingwatch.org/help-faqs/">FAQs</a></li>
-<li class="toctree-l1"><a class="reference external" href="https://globalfishingwatch.github.io/gfwr/">R package</a></li>
+<li class="toctree-l1"><a class="reference external" href="https://github.com/GlobalFishingWatch/gfwr">R package</a></li>
 </ul>
 
 </div>
@@ -518,7 +521,7 @@ various Bulk Download API endpoints.</p>
 <table class="autosummary longtable docutils align-left">
 <tbody>
 <tr class="row-odd"><td><p><a class="reference internal" href="#gfwapiclient.resources.bulk_downloads.base.models.request.BulkReportDataset" title="gfwapiclient.resources.bulk_downloads.base.models.request.BulkReportDataset"><code class="xref py py-obj docutils literal notranslate"><span class="pre">BulkReportDataset</span></code></a></p></td>
-<td><p>Bulk report dataset.</p></td>
+<td><p>Bulk download (report) API dataset.</p></td>
 </tr>
 <tr class="row-even"><td><p><a class="reference internal" href="#gfwapiclient.resources.bulk_downloads.base.models.request.BulkReportFormat" title="gfwapiclient.resources.bulk_downloads.base.models.request.BulkReportFormat"><code class="xref py py-obj docutils literal notranslate"><span class="pre">BulkReportFormat</span></code></a></p></td>
 <td><p>Bulk report result format.</p></td>
@@ -552,23 +555,35 @@ various Bulk Download API endpoints.</p>
 <h3>API<a class="headerlink" href="#api" title="Link to this heading">¶</a></h3>
 <dl class="py data">
 <dt class="sig sig-object py" id="gfwapiclient.resources.bulk_downloads.base.models.request.__all__">
-<span class="sig-prename descclassname"><span class="pre">gfwapiclient.resources.bulk_downloads.base.models.request.</span></span><span class="sig-name descname"><span class="pre">__all__</span></span><em class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">['BulkReportDataset',</span> <span class="pre">'BulkReportFileType',</span> <span class="pre">'BulkReportFormat',</span> <span class="pre">'BulkReportGeometry',</span> <span class="pre">'BulkReportReg...</span></em><a class="headerlink" href="#gfwapiclient.resources.bulk_downloads.base.models.request.__all__" title="Link to this definition">¶</a></dt>
+<span class="sig-prename descclassname"><span class="pre">gfwapiclient.resources.bulk_downloads.base.models.request.</span></span><span class="sig-name descname"><span class="pre">__all__</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">['BulkReportDataset',</span> <span class="pre">'BulkReportFileType',</span> <span class="pre">'BulkReportFormat',</span> <span class="pre">'BulkReportGeometry',</span> <span class="pre">'BulkReportReg...</span></span><a class="headerlink" href="#gfwapiclient.resources.bulk_downloads.base.models.request.__all__" title="Link to this definition">¶</a></dt>
 <dd></dd></dl>
 
 <dl class="py class">
 <dt class="sig sig-object py" id="gfwapiclient.resources.bulk_downloads.base.models.request.BulkReportDataset">
-<em class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></em><span class="sig-prename descclassname"><span class="pre">gfwapiclient.resources.bulk_downloads.base.models.request.</span></span><span class="sig-name descname"><span class="pre">BulkReportDataset</span></span><a class="headerlink" href="#gfwapiclient.resources.bulk_downloads.base.models.request.BulkReportDataset" title="Link to this definition">¶</a></dt>
-<dd><p>Bases: <a class="reference external" href="https://docs.python.org/3/library/stdtypes.html#str" title="(in Python v3.14)"><code class="xref py py-obj docutils literal notranslate"><span class="pre">str</span></code></a>, <a class="reference external" href="https://docs.python.org/3/library/enum.html#enum.Enum" title="(in Python v3.14)"><code class="xref py py-obj docutils literal notranslate"><span class="pre">enum.Enum</span></code></a></p>
-<p>Bulk report dataset.</p>
-<p>For more details on the Bulk Download API supported datasets, please refer
-to the official Global Fishing Watch API documentation:</p>
-<p>See: <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation#bulk-report-body-only-for-post-request">https://globalfishingwatch.org/our-apis/documentation#bulk-report-body-only-for-post-request</a></p>
-<p>See: <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation#supported-bulk-download-api-datasets">https://globalfishingwatch.org/our-apis/documentation#supported-bulk-download-api-datasets</a></p>
-<p>See: <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation#api-dataset">https://globalfishingwatch.org/our-apis/documentation#api-dataset</a></p>
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">gfwapiclient.resources.bulk_downloads.base.models.request.</span></span><span class="sig-name descname"><span class="pre">BulkReportDataset</span></span><a class="headerlink" href="#gfwapiclient.resources.bulk_downloads.base.models.request.BulkReportDataset" title="Link to this definition">¶</a></dt>
+<dd><p>Bases: <a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><code class="xref py py-obj docutils literal notranslate"><span class="pre">str</span></code></a>, <a class="reference external" href="https://docs.python.org/3/library/enum.html#enum.Enum" title="(in Python v3.15)"><code class="xref py py-obj docutils literal notranslate"><span class="pre">enum.Enum</span></code></a></p>
+<p>Bulk download (report) API dataset.</p>
+<p>For more details about the Bulk Download API supported datasets, dataset versioning,
+and data caveats, refer to the official Global Fishing Watch API documentation:</p>
+<p>See: <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/docs/v3/bulk-download#supported-bulk-download-api-datasets">https://globalfishingwatch.org/our-apis/documentation/docs/v3/bulk-download#supported-bulk-download-api-datasets</a></p>
+<p>See: <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/key-concepts#api-dataset">https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/key-concepts#api-dataset</a></p>
+<p>See: <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/docs/v3/bulk-download">https://globalfishingwatch.org/our-apis/documentation/docs/v3/bulk-download</a></p>
+<p>See: <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/data-caveats">https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/data-caveats</a></p>
+<p><strong>Important:</strong></p>
+<p>We recommend using the <cite>latest</cite> dataset alias to ensure access
+to the latest data improvements. When requesting a dataset using
+the <cite>latest</cite> alias, the API returns the resolved, specific dataset
+version in the <cite>x-datasets</cite> response header. This allows callers
+to identify the exact dataset version used to generate the response.</p>
+<p>For reproducibility, callers may alternatively request a specific
+dataset version using its corresponding version tag.</p>
 <dl class="simple">
 <dt>Attributes:</dt><dd><dl class="simple">
-<dt>FIXED_INFRASTRUCTURE_DATA_LATEST (str):</dt><dd><p>Latest public fixed infrastructure data dataset.
-See data caveats: <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation#sar-fixed-infrastructure-data-caveats">https://globalfishingwatch.org/our-apis/documentation#sar-fixed-infrastructure-data-caveats</a></p>
+<dt>FIXED_INFRASTRUCTURE_DATA_LATEST (str):</dt><dd><p>The latest version of the public fixed infrastructure data dataset.
+See data caveats: <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/data-caveats#sar-fixed-infrastructure-data-caveats">https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/data-caveats#sar-fixed-infrastructure-data-caveats</a></p>
+</dd>
+<dt>FIXED_INFRASTRUCTURE_DATA_V1_1 (str):</dt><dd><p>Version 1.1 of the public fixed infrastructure data dataset.
+See data caveats: <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/data-caveats#sar-fixed-infrastructure-data-caveats">https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/data-caveats#sar-fixed-infrastructure-data-caveats</a></p>
 </dd>
 </dl>
 </dd>
@@ -577,19 +592,24 @@ See data caveats: <a class="reference external" href="https://globalfishingwatch
 <p>Initialize self.  See help(type(self)) for accurate signature.</p>
 <dl class="py attribute">
 <dt class="sig sig-object py" id="gfwapiclient.resources.bulk_downloads.base.models.request.BulkReportDataset.FIXED_INFRASTRUCTURE_DATA_LATEST">
-<span class="sig-name descname"><span class="pre">FIXED_INFRASTRUCTURE_DATA_LATEST</span></span><em class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'public-fixed-infrastructure-data:latest'</span></em><a class="headerlink" href="#gfwapiclient.resources.bulk_downloads.base.models.request.BulkReportDataset.FIXED_INFRASTRUCTURE_DATA_LATEST" title="Link to this definition">¶</a></dt>
+<span class="sig-name descname"><span class="pre">FIXED_INFRASTRUCTURE_DATA_LATEST</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'public-fixed-infrastructure-data:latest'</span></span><a class="headerlink" href="#gfwapiclient.resources.bulk_downloads.base.models.request.BulkReportDataset.FIXED_INFRASTRUCTURE_DATA_LATEST" title="Link to this definition">¶</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="gfwapiclient.resources.bulk_downloads.base.models.request.BulkReportDataset.FIXED_INFRASTRUCTURE_DATA_V1_1">
+<span class="sig-name descname"><span class="pre">FIXED_INFRASTRUCTURE_DATA_V1_1</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'public-fixed-infrastructure-data:v1.1'</span></span><a class="headerlink" href="#gfwapiclient.resources.bulk_downloads.base.models.request.BulkReportDataset.FIXED_INFRASTRUCTURE_DATA_V1_1" title="Link to this definition">¶</a></dt>
 <dd></dd></dl>
 
 </dd></dl>
 
 <dl class="py class">
 <dt class="sig sig-object py" id="gfwapiclient.resources.bulk_downloads.base.models.request.BulkReportFormat">
-<em class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></em><span class="sig-prename descclassname"><span class="pre">gfwapiclient.resources.bulk_downloads.base.models.request.</span></span><span class="sig-name descname"><span class="pre">BulkReportFormat</span></span><a class="headerlink" href="#gfwapiclient.resources.bulk_downloads.base.models.request.BulkReportFormat" title="Link to this definition">¶</a></dt>
-<dd><p>Bases: <a class="reference external" href="https://docs.python.org/3/library/stdtypes.html#str" title="(in Python v3.14)"><code class="xref py py-obj docutils literal notranslate"><span class="pre">str</span></code></a>, <a class="reference external" href="https://docs.python.org/3/library/enum.html#enum.Enum" title="(in Python v3.14)"><code class="xref py py-obj docutils literal notranslate"><span class="pre">enum.Enum</span></code></a></p>
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">gfwapiclient.resources.bulk_downloads.base.models.request.</span></span><span class="sig-name descname"><span class="pre">BulkReportFormat</span></span><a class="headerlink" href="#gfwapiclient.resources.bulk_downloads.base.models.request.BulkReportFormat" title="Link to this definition">¶</a></dt>
+<dd><p>Bases: <a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><code class="xref py py-obj docutils literal notranslate"><span class="pre">str</span></code></a>, <a class="reference external" href="https://docs.python.org/3/library/enum.html#enum.Enum" title="(in Python v3.15)"><code class="xref py py-obj docutils literal notranslate"><span class="pre">enum.Enum</span></code></a></p>
 <p>Bulk report result format.</p>
 <p>For more details on the Bulk Download API supported result formats, please refer
 to the official Global Fishing Watch API documentation:</p>
-<p>See: <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation#bulk-report-body-only-for-post-request">https://globalfishingwatch.org/our-apis/documentation#bulk-report-body-only-for-post-request</a></p>
+<p>See: <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/docs/v3/bulk-download/create-bulk-report#request-body">https://globalfishingwatch.org/our-apis/documentation/docs/v3/bulk-download/create-bulk-report#request-body</a></p>
 <dl class="simple">
 <dt>Attributes:</dt><dd><dl class="simple">
 <dt>CSV (str):</dt><dd><p>CSV (Comma Separated Values) result format.</p>
@@ -603,96 +623,54 @@ to the official Global Fishing Watch API documentation:</p>
 <p>Initialize self.  See help(type(self)) for accurate signature.</p>
 <dl class="py attribute">
 <dt class="sig sig-object py" id="gfwapiclient.resources.bulk_downloads.base.models.request.BulkReportFormat.CSV">
-<span class="sig-name descname"><span class="pre">CSV</span></span><em class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'CSV'</span></em><a class="headerlink" href="#gfwapiclient.resources.bulk_downloads.base.models.request.BulkReportFormat.CSV" title="Link to this definition">¶</a></dt>
+<span class="sig-name descname"><span class="pre">CSV</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'CSV'</span></span><a class="headerlink" href="#gfwapiclient.resources.bulk_downloads.base.models.request.BulkReportFormat.CSV" title="Link to this definition">¶</a></dt>
 <dd></dd></dl>
 
 <dl class="py attribute">
 <dt class="sig sig-object py" id="gfwapiclient.resources.bulk_downloads.base.models.request.BulkReportFormat.JSON">
-<span class="sig-name descname"><span class="pre">JSON</span></span><em class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'JSON'</span></em><a class="headerlink" href="#gfwapiclient.resources.bulk_downloads.base.models.request.BulkReportFormat.JSON" title="Link to this definition">¶</a></dt>
+<span class="sig-name descname"><span class="pre">JSON</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'JSON'</span></span><a class="headerlink" href="#gfwapiclient.resources.bulk_downloads.base.models.request.BulkReportFormat.JSON" title="Link to this definition">¶</a></dt>
 <dd></dd></dl>
 
 </dd></dl>
 
 <dl class="py class">
 <dt class="sig sig-object py" id="gfwapiclient.resources.bulk_downloads.base.models.request.BulkReportGeometry">
-<em class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></em><span class="sig-prename descclassname"><span class="pre">gfwapiclient.resources.bulk_downloads.base.models.request.</span></span><span class="sig-name descname"><span class="pre">BulkReportGeometry</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">/</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">**data:</span> <span class="pre">typing.Any</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#gfwapiclient.resources.bulk_downloads.base.models.request.BulkReportGeometry" title="Link to this definition">¶</a></dt>
-<dd><p>Bases: <a class="reference internal" href="gfwapiclient.base.models.html#gfwapiclient.base.models.BaseModel" title="gfwapiclient.base.models.BaseModel"><code class="xref py py-obj docutils literal notranslate"><span class="pre">gfwapiclient.base.models.BaseModel</span></code></a></p>
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">gfwapiclient.resources.bulk_downloads.base.models.request.</span></span><span class="sig-name descname"><span class="pre">BulkReportGeometry</span></span><a class="headerlink" href="#gfwapiclient.resources.bulk_downloads.base.models.request.BulkReportGeometry" title="Link to this definition">¶</a></dt>
+<dd><p>Bases: <a class="reference internal" href="gfwapiclient.base.models.html#gfwapiclient.base.models.GeoJson" title="gfwapiclient.base.models.GeoJson"><code class="xref py py-obj docutils literal notranslate"><span class="pre">gfwapiclient.base.models.GeoJson</span></code></a></p>
 <p>Bulk report GeoJSON-like geometry input.</p>
 <p>Represents a GeoJSON-compatible custom area of interest used for filtering
 bulk report data.</p>
 <p>For more details on the Bulk Download API supported geojson/geometries, please
 refer to the official Global Fishing Watch API documentation:</p>
-<p>See: <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation#bulk-report-body-only-for-post-request">https://globalfishingwatch.org/our-apis/documentation#bulk-report-body-only-for-post-request</a></p>
-<dl class="simple">
-<dt>Attributes:</dt><dd><dl class="simple">
-<dt>type (str):</dt><dd><p>The type of geometry (e.g., “Polygon”).</p>
-</dd>
-<dt>coordinates (Any):</dt><dd><p>Geometry coordinates as a list or nested lists.</p>
-</dd>
-</dl>
-</dd>
-</dl>
-<p class="rubric">Initialization</p>
-<p>Create a new model by parsing and validating input data from keyword arguments.</p>
-<p>Raises [<cite>ValidationError</cite>][pydantic_core.ValidationError] if the input data cannot be
-validated to form a valid model.</p>
-<p><cite>self</cite> is explicitly positional-only to allow <cite>self</cite> as a field name.</p>
-<dl class="py attribute">
-<dt class="sig sig-object py" id="gfwapiclient.resources.bulk_downloads.base.models.request.BulkReportGeometry.type">
-<span class="sig-name descname"><span class="pre">type</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><a class="reference external" href="https://docs.python.org/3/library/stdtypes.html#str" title="(in Python v3.14)"><span class="pre">str</span></a></em><em class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'Field(...)'</span></em><a class="headerlink" href="#gfwapiclient.resources.bulk_downloads.base.models.request.BulkReportGeometry.type" title="Link to this definition">¶</a></dt>
-<dd></dd></dl>
-
-<dl class="py attribute">
-<dt class="sig sig-object py" id="gfwapiclient.resources.bulk_downloads.base.models.request.BulkReportGeometry.coordinates">
-<span class="sig-name descname"><span class="pre">coordinates</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><a class="reference external" href="https://docs.python.org/3/library/typing.html#typing.Any" title="(in Python v3.14)"><span class="pre">Any</span></a></em><em class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'Field(...)'</span></em><a class="headerlink" href="#gfwapiclient.resources.bulk_downloads.base.models.request.BulkReportGeometry.coordinates" title="Link to this definition">¶</a></dt>
-<dd></dd></dl>
-
+<p>See: <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/docs/v3/bulk-download/create-bulk-report#request-body">https://globalfishingwatch.org/our-apis/documentation/docs/v3/bulk-download/create-bulk-report#request-body</a></p>
 </dd></dl>
 
 <dl class="py class">
 <dt class="sig sig-object py" id="gfwapiclient.resources.bulk_downloads.base.models.request.BulkReportRegion">
-<em class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></em><span class="sig-prename descclassname"><span class="pre">gfwapiclient.resources.bulk_downloads.base.models.request.</span></span><span class="sig-name descname"><span class="pre">BulkReportRegion</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">/</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">**data:</span> <span class="pre">typing.Any</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#gfwapiclient.resources.bulk_downloads.base.models.request.BulkReportRegion" title="Link to this definition">¶</a></dt>
-<dd><p>Bases: <a class="reference internal" href="gfwapiclient.base.models.html#gfwapiclient.base.models.BaseModel" title="gfwapiclient.base.models.BaseModel"><code class="xref py py-obj docutils literal notranslate"><span class="pre">gfwapiclient.base.models.BaseModel</span></code></a></p>
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">gfwapiclient.resources.bulk_downloads.base.models.request.</span></span><span class="sig-name descname"><span class="pre">BulkReportRegion</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">/</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">**data</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference external" href="https://docs.python.org/3/library/typing.html#typing.Any" title="(in Python v3.15)"><span class="pre">Any</span></a></span></em><span class="sig-paren">)</span><a class="headerlink" href="#gfwapiclient.resources.bulk_downloads.base.models.request.BulkReportRegion" title="Link to this definition">¶</a></dt>
+<dd><p>Bases: <a class="reference internal" href="gfwapiclient.base.models.html#gfwapiclient.base.models.Region" title="gfwapiclient.base.models.Region"><code class="xref py py-obj docutils literal notranslate"><span class="pre">gfwapiclient.base.models.Region</span></code></a></p>
 <p>Bulk report region of interest.</p>
 <p>Represents a predefined area of interest used for filtering bulk report data.</p>
 <p>For more details on the Bulk Download API supported regions, please refer to the
 official Global Fishing Watch API documentation:</p>
-<p>See: <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation#bulk-report-body-only-for-post-request">https://globalfishingwatch.org/our-apis/documentation#bulk-report-body-only-for-post-request</a></p>
-<p>See: <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation#regions">https://globalfishingwatch.org/our-apis/documentation#regions</a></p>
-<dl class="simple">
-<dt>Attributes:</dt><dd><dl class="simple">
-<dt>dataset (Optional[str]):</dt><dd><p>Dataset containing the region of interest (e.g. <cite>“public-eez-areas”</cite>).</p>
-</dd>
-<dt>id (Optional[Union[str, int]]):</dt><dd><p>Region of interest identifier (ID) (e.g. <cite>8466</cite>).</p>
-</dd>
-</dl>
-</dd>
-</dl>
+<p>See: <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/docs/v3/bulk-download/create-bulk-report#request-body">https://globalfishingwatch.org/our-apis/documentation/docs/v3/bulk-download/create-bulk-report#request-body</a></p>
+<p>See: <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/reference-data#regions">https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/reference-data#regions</a></p>
+<p>See: <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/docs/v3/datasets/regions">https://globalfishingwatch.org/our-apis/documentation/docs/v3/datasets/regions</a></p>
 <p class="rubric">Initialization</p>
 <p>Create a new model by parsing and validating input data from keyword arguments.</p>
 <p>Raises [<cite>ValidationError</cite>][pydantic_core.ValidationError] if the input data cannot be
 validated to form a valid model.</p>
 <p><cite>self</cite> is explicitly positional-only to allow <cite>self</cite> as a field name.</p>
-<dl class="py attribute">
-<dt class="sig sig-object py" id="gfwapiclient.resources.bulk_downloads.base.models.request.BulkReportRegion.dataset">
-<span class="sig-name descname"><span class="pre">dataset</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><a class="reference external" href="https://docs.python.org/3/library/typing.html#typing.Optional" title="(in Python v3.14)"><span class="pre">Optional</span></a><span class="p"><span class="pre">[</span></span><a class="reference external" href="https://docs.python.org/3/library/stdtypes.html#str" title="(in Python v3.14)"><span class="pre">str</span></a><span class="p"><span class="pre">]</span></span></em><em class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'Field(...)'</span></em><a class="headerlink" href="#gfwapiclient.resources.bulk_downloads.base.models.request.BulkReportRegion.dataset" title="Link to this definition">¶</a></dt>
-<dd></dd></dl>
-
-<dl class="py attribute">
-<dt class="sig sig-object py" id="gfwapiclient.resources.bulk_downloads.base.models.request.BulkReportRegion.id">
-<span class="sig-name descname"><span class="pre">id</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><a class="reference external" href="https://docs.python.org/3/library/typing.html#typing.Optional" title="(in Python v3.14)"><span class="pre">Optional</span></a><span class="p"><span class="pre">[</span></span><a class="reference external" href="https://docs.python.org/3/library/typing.html#typing.Union" title="(in Python v3.14)"><span class="pre">Union</span></a><span class="p"><span class="pre">[</span></span><a class="reference external" href="https://docs.python.org/3/library/stdtypes.html#str" title="(in Python v3.14)"><span class="pre">str</span></a><span class="p"><span class="pre">,</span></span><span class="w"> </span><a class="reference external" href="https://docs.python.org/3/library/functions.html#int" title="(in Python v3.14)"><span class="pre">int</span></a><span class="p"><span class="pre">]</span></span><span class="p"><span class="pre">]</span></span></em><em class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'Field(...)'</span></em><a class="headerlink" href="#gfwapiclient.resources.bulk_downloads.base.models.request.BulkReportRegion.id" title="Link to this definition">¶</a></dt>
-<dd></dd></dl>
-
 </dd></dl>
 
 <dl class="py class">
 <dt class="sig sig-object py" id="gfwapiclient.resources.bulk_downloads.base.models.request.BulkReportFileType">
-<em class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></em><span class="sig-prename descclassname"><span class="pre">gfwapiclient.resources.bulk_downloads.base.models.request.</span></span><span class="sig-name descname"><span class="pre">BulkReportFileType</span></span><a class="headerlink" href="#gfwapiclient.resources.bulk_downloads.base.models.request.BulkReportFileType" title="Link to this definition">¶</a></dt>
-<dd><p>Bases: <a class="reference external" href="https://docs.python.org/3/library/stdtypes.html#str" title="(in Python v3.14)"><code class="xref py py-obj docutils literal notranslate"><span class="pre">str</span></code></a>, <a class="reference external" href="https://docs.python.org/3/library/enum.html#enum.Enum" title="(in Python v3.14)"><code class="xref py py-obj docutils literal notranslate"><span class="pre">enum.Enum</span></code></a></p>
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">gfwapiclient.resources.bulk_downloads.base.models.request.</span></span><span class="sig-name descname"><span class="pre">BulkReportFileType</span></span><a class="headerlink" href="#gfwapiclient.resources.bulk_downloads.base.models.request.BulkReportFileType" title="Link to this definition">¶</a></dt>
+<dd><p>Bases: <a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><code class="xref py py-obj docutils literal notranslate"><span class="pre">str</span></code></a>, <a class="reference external" href="https://docs.python.org/3/library/enum.html#enum.Enum" title="(in Python v3.15)"><code class="xref py py-obj docutils literal notranslate"><span class="pre">enum.Enum</span></code></a></p>
 <p>Bulk report file type.</p>
 <p>For more details on the Bulk Download API supported file types, please refer to the
 official Global Fishing Watch API documentation:</p>
-<p>See: <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation#download-bulk-report-url-parameters-for-get-requests">https://globalfishingwatch.org/our-apis/documentation#download-bulk-report-url-parameters-for-get-requests</a></p>
+<p>See: <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/docs/v3/bulk-download/download-file#parameters-query">https://globalfishingwatch.org/our-apis/documentation/docs/v3/bulk-download/download-file#parameters-query</a></p>
 <dl class="simple">
 <dt>Attributes:</dt><dd><dl class="simple">
 <dt>DATA (str):</dt><dd><p>Bulk report dataset file.</p>
@@ -708,17 +686,17 @@ official Global Fishing Watch API documentation:</p>
 <p>Initialize self.  See help(type(self)) for accurate signature.</p>
 <dl class="py attribute">
 <dt class="sig sig-object py" id="gfwapiclient.resources.bulk_downloads.base.models.request.BulkReportFileType.DATA">
-<span class="sig-name descname"><span class="pre">DATA</span></span><em class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'DATA'</span></em><a class="headerlink" href="#gfwapiclient.resources.bulk_downloads.base.models.request.BulkReportFileType.DATA" title="Link to this definition">¶</a></dt>
+<span class="sig-name descname"><span class="pre">DATA</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'DATA'</span></span><a class="headerlink" href="#gfwapiclient.resources.bulk_downloads.base.models.request.BulkReportFileType.DATA" title="Link to this definition">¶</a></dt>
 <dd></dd></dl>
 
 <dl class="py attribute">
 <dt class="sig sig-object py" id="gfwapiclient.resources.bulk_downloads.base.models.request.BulkReportFileType.README">
-<span class="sig-name descname"><span class="pre">README</span></span><em class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'README'</span></em><a class="headerlink" href="#gfwapiclient.resources.bulk_downloads.base.models.request.BulkReportFileType.README" title="Link to this definition">¶</a></dt>
+<span class="sig-name descname"><span class="pre">README</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'README'</span></span><a class="headerlink" href="#gfwapiclient.resources.bulk_downloads.base.models.request.BulkReportFileType.README" title="Link to this definition">¶</a></dt>
 <dd></dd></dl>
 
 <dl class="py attribute">
 <dt class="sig sig-object py" id="gfwapiclient.resources.bulk_downloads.base.models.request.BulkReportFileType.GEOM">
-<span class="sig-name descname"><span class="pre">GEOM</span></span><em class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'GEOM'</span></em><a class="headerlink" href="#gfwapiclient.resources.bulk_downloads.base.models.request.BulkReportFileType.GEOM" title="Link to this definition">¶</a></dt>
+<span class="sig-name descname"><span class="pre">GEOM</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'GEOM'</span></span><a class="headerlink" href="#gfwapiclient.resources.bulk_downloads.base.models.request.BulkReportFileType.GEOM" title="Link to this definition">¶</a></dt>
 <dd></dd></dl>
 
 </dd></dl>
@@ -790,6 +768,7 @@ official Global Fishing Watch API documentation:</p>
 <li><a class="reference internal" href="#gfwapiclient.resources.bulk_downloads.base.models.request.__all__"><code class="docutils literal notranslate"><span class="pre">__all__</span></code></a></li>
 <li><a class="reference internal" href="#gfwapiclient.resources.bulk_downloads.base.models.request.BulkReportDataset"><code class="docutils literal notranslate"><span class="pre">BulkReportDataset</span></code></a><ul>
 <li><a class="reference internal" href="#gfwapiclient.resources.bulk_downloads.base.models.request.BulkReportDataset.FIXED_INFRASTRUCTURE_DATA_LATEST"><code class="docutils literal notranslate"><span class="pre">BulkReportDataset.FIXED_INFRASTRUCTURE_DATA_LATEST</span></code></a></li>
+<li><a class="reference internal" href="#gfwapiclient.resources.bulk_downloads.base.models.request.BulkReportDataset.FIXED_INFRASTRUCTURE_DATA_V1_1"><code class="docutils literal notranslate"><span class="pre">BulkReportDataset.FIXED_INFRASTRUCTURE_DATA_V1_1</span></code></a></li>
 </ul>
 </li>
 <li><a class="reference internal" href="#gfwapiclient.resources.bulk_downloads.base.models.request.BulkReportFormat"><code class="docutils literal notranslate"><span class="pre">BulkReportFormat</span></code></a><ul>
@@ -797,16 +776,8 @@ official Global Fishing Watch API documentation:</p>
 <li><a class="reference internal" href="#gfwapiclient.resources.bulk_downloads.base.models.request.BulkReportFormat.JSON"><code class="docutils literal notranslate"><span class="pre">BulkReportFormat.JSON</span></code></a></li>
 </ul>
 </li>
-<li><a class="reference internal" href="#gfwapiclient.resources.bulk_downloads.base.models.request.BulkReportGeometry"><code class="docutils literal notranslate"><span class="pre">BulkReportGeometry</span></code></a><ul>
-<li><a class="reference internal" href="#gfwapiclient.resources.bulk_downloads.base.models.request.BulkReportGeometry.type"><code class="docutils literal notranslate"><span class="pre">BulkReportGeometry.type</span></code></a></li>
-<li><a class="reference internal" href="#gfwapiclient.resources.bulk_downloads.base.models.request.BulkReportGeometry.coordinates"><code class="docutils literal notranslate"><span class="pre">BulkReportGeometry.coordinates</span></code></a></li>
-</ul>
-</li>
-<li><a class="reference internal" href="#gfwapiclient.resources.bulk_downloads.base.models.request.BulkReportRegion"><code class="docutils literal notranslate"><span class="pre">BulkReportRegion</span></code></a><ul>
-<li><a class="reference internal" href="#gfwapiclient.resources.bulk_downloads.base.models.request.BulkReportRegion.dataset"><code class="docutils literal notranslate"><span class="pre">BulkReportRegion.dataset</span></code></a></li>
-<li><a class="reference internal" href="#gfwapiclient.resources.bulk_downloads.base.models.request.BulkReportRegion.id"><code class="docutils literal notranslate"><span class="pre">BulkReportRegion.id</span></code></a></li>
-</ul>
-</li>
+<li><a class="reference internal" href="#gfwapiclient.resources.bulk_downloads.base.models.request.BulkReportGeometry"><code class="docutils literal notranslate"><span class="pre">BulkReportGeometry</span></code></a></li>
+<li><a class="reference internal" href="#gfwapiclient.resources.bulk_downloads.base.models.request.BulkReportRegion"><code class="docutils literal notranslate"><span class="pre">BulkReportRegion</span></code></a></li>
 <li><a class="reference internal" href="#gfwapiclient.resources.bulk_downloads.base.models.request.BulkReportFileType"><code class="docutils literal notranslate"><span class="pre">BulkReportFileType</span></code></a><ul>
 <li><a class="reference internal" href="#gfwapiclient.resources.bulk_downloads.base.models.request.BulkReportFileType.DATA"><code class="docutils literal notranslate"><span class="pre">BulkReportFileType.DATA</span></code></a></li>
 <li><a class="reference internal" href="#gfwapiclient.resources.bulk_downloads.base.models.request.BulkReportFileType.README"><code class="docutils literal notranslate"><span class="pre">BulkReportFileType.README</span></code></a></li>
@@ -828,9 +799,9 @@ official Global Fishing Watch API documentation:</p>
       
     </aside>
   </div>
-</div><script src="../../_static/documentation_options.js?v=9172181d"></script>
-    <script src="../../_static/doctools.js?v=9bcbadda"></script>
-    <script src="../../_static/sphinx_highlight.js?v=dc90522c"></script>
+</div><script src="../../_static/documentation_options.js?v=e0a75244"></script>
+    <script src="../../_static/doctools.js?v=fd6eb6e6"></script>
+    <script src="../../_static/sphinx_highlight.js?v=6ffebe34"></script>
     <script src="../../_static/scripts/furo.js?v=46bd48cc"></script>
     <script src="../../_static/clipboard.min.js?v=a7894cd8"></script>
     <script src="../../_static/copybutton.js?v=f281be69"></script>

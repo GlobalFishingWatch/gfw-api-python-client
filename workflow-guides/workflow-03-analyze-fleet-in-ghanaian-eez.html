@@ -6,11 +6,11 @@
 <link rel="index" title="Index" href="../genindex.html"><link rel="search" title="Search" href="../search.html"><link rel="next" title="Development Guides" href="../development-guides/index.html"><link rel="prev" title="Analyze apparent fishing effort in Argentinian EEZ" href="workflow-02-analyze-apparent-fishing-effort-argentinian-eez.html">
         <link rel="prefetch" href="../_static/logo-primary.png" as="image">
 
-    <link rel="shortcut icon" href="../_static/favicon.ico"><!-- Generated with Sphinx 8.2.3 and Furo 2025.09.25 -->
-        <title>Analyze a fleet in Ghanaian EEZ - Global Fishing Watch API Client documentation v1.4.0</title>
+    <link rel="shortcut icon" href="../_static/favicon.ico"><!-- Generated with Sphinx 9.0.4 and Furo 2025.12.19 -->
+        <title>Analyze a fleet in Ghanaian EEZ - Global Fishing Watch API Client documentation v1.5.0</title>
       <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=d111a655" />
-    <link rel="stylesheet" type="text/css" href="../_static/styles/furo.css?v=580074bf" />
-    <link rel="stylesheet" type="text/css" href="../_static/mystnb.8ecb98da25f57f5357bf6f572d296f466b2cfe2517ffebfabe82451661e28f02.css" />
+    <link rel="stylesheet" type="text/css" href="../_static/styles/furo.css?v=7bdb33bb" />
+    <link rel="stylesheet" type="text/css" href="../_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
     <link rel="stylesheet" type="text/css" href="../_static/copybutton.css?v=76b2166b" />
     <link rel="stylesheet" type="text/css" href="../_static/tabs.css?v=4c969af8" />
     <link rel="stylesheet" type="text/css" href="../_static/styles/furo-extensions.css?v=8dab3a3b" />
@@ -165,7 +165,7 @@
       </label>
     </div>
     <div class="header-center">
-      <a href="../index.html"><div class="brand">Global Fishing Watch API Client documentation v1.4.0</div></a>
+      <a href="../index.html"><div class="brand">Global Fishing Watch API Client documentation v1.5.0</div></a>
     </div>
     <div class="header-right">
       <div class="theme-toggle-container theme-toggle-header">
@@ -456,17 +456,20 @@
 </li>
 </ul>
 </li>
+<li class="toctree-l1"><a class="reference external" href="https://github.com/GlobalFishingWatch/gfw-api-python-client/releases">Releases</a></li>
+<li class="toctree-l1"><a class="reference external" href="https://pypi.org/project/gfw-api-python-client/">PyPI</a></li>
+<li class="toctree-l1"><a class="reference external" href="https://anaconda.org/conda-forge/gfw-api-python-client">Conda</a></li>
 <li class="toctree-l1"><a class="reference external" href="https://github.com/GlobalFishingWatch/gfw-api-python-client">GitHub</a></li>
 </ul>
 <p class="caption" role="heading"><span class="caption-text">Useful Links</span></p>
 <ul>
 <li class="toctree-l1"><a class="reference external" href="https://globalfishingwatch.org/">Website</a></li>
 <li class="toctree-l1"><a class="reference external" href="https://globalfishingwatch.org/our-apis/">Our APIs</a></li>
-<li class="toctree-l1"><a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation#api-dataset">Datasets</a></li>
-<li class="toctree-l1"><a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation#data-caveat">Data Caveats</a></li>
-<li class="toctree-l1"><a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation#terms-of-use">Terms of Use</a></li>
+<li class="toctree-l1"><a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/key-concepts#api-dataset">Datasets</a></li>
+<li class="toctree-l1"><a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/data-caveats">Data Caveats</a></li>
+<li class="toctree-l1"><a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/docs/license-rate-limits#terms-of-use">Terms of Use</a></li>
 <li class="toctree-l1"><a class="reference external" href="https://globalfishingwatch.org/help-faqs/">FAQs</a></li>
-<li class="toctree-l1"><a class="reference external" href="https://globalfishingwatch.github.io/gfwr/">R package</a></li>
+<li class="toctree-l1"><a class="reference external" href="https://github.com/GlobalFishingWatch/gfwr">R package</a></li>
 </ul>
 
 </div>
@@ -508,7 +511,7 @@
           <p><a href="https://colab.research.google.com/github/GlobalFishingWatch/gfw-api-python-client/blob/develop/notebooks/workflow-guides/workflow-03-analyze-fleet-in-ghanaian-eez.ipynb" target="_parent"><img alt="Open In Colab" src="https://colab.research.google.com/assets/colab-badge.svg" /></a></p>
 <section class="tex2jax_ignore mathjax_ignore" id="analyze-a-fleet-in-ghanaian-eez">
 <h1>Analyze a fleet in Ghanaian EEZ<a class="headerlink" href="#analyze-a-fleet-in-ghanaian-eez" title="Link to this heading">¶</a></h1>
-<p>This guide provides detailed instructions to on how to use the <a class="reference external" href="https://github.com/GlobalFishingWatch/gfw-api-python-client">gfw-api-python-client</a> to <strong>Monitor a Fleet (a group of vessels) of Tuna Longliners in <a class="reference external" href="https://www.marineregions.org/gazetteer.php?p=details&amp;amp;id=8400">Ghanaian EEZ</a> region for Compliance</strong> using <strong><a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation#map-visualization-4wings-api">4Wings API</a></strong>, <strong><a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation#vessels-api">Vessels API</a></strong>, and <strong><a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation#events-api">Events API</a></strong>.</p>
+<p>This guide provides detailed instructions to on how to use the <a class="reference external" href="https://github.com/GlobalFishingWatch/gfw-api-python-client">gfw-api-python-client</a> to <strong>Monitor a Fleet (a group of vessels) of Tuna Longliners in <a class="reference external" href="https://www.marineregions.org/gazetteer.php?p=details&amp;id=8400">Ghanaian EEZ</a> region for Compliance</strong> using <strong><a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation#map-visualization-4wings-api">4Wings API</a></strong>, <strong><a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation#vessels-api">Vessels API</a></strong>, and <strong><a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation#events-api">Events API</a></strong>.</p>
 <p><strong>Note:</strong> See the <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation#api-dataset">Datasets</a>, <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation#data-caveat">Data Caveats</a>, and <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation#terms-of-use">Terms of Use</a> pages in the <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation#introduction">GFW API documentation</a> for details on GFW data, API licenses, and rate limits.</p>
 <section id="prerequisites">
 <h2>Prerequisites<a class="headerlink" href="#prerequisites" title="Link to this heading">¶</a></h2>
@@ -566,7 +569,7 @@
 <section id="introduction">
 <h2>Introduction<a class="headerlink" href="#introduction" title="Link to this heading">¶</a></h2>
 <p><strong>Use Case: Monitoring a Fleet of Tuna Longliners for Compliance</strong></p>
-<p>Kwame is a fisheries compliance officer in Ghana, responsible for monitoring a fleet of tuna longliners operating within <strong><a class="reference external" href="https://www.marineregions.org/gazetteer.php?p=details&amp;amp;id=8400">Ghanaian Exclusive Economic Zone (EEZ)</a></strong>. His goal is to:</p>
+<p>Kwame is a fisheries compliance officer in Ghana, responsible for monitoring a fleet of tuna longliners operating within <strong><a class="reference external" href="https://www.marineregions.org/gazetteer.php?p=details&amp;id=8400">Ghanaian Exclusive Economic Zone (EEZ)</a></strong>. His goal is to:</p>
 <ol class="arabic simple">
 <li><p>Track apparent fishing effort for <strong>longliners</strong> over the last 12 months.</p></li>
 <li><p>Identify potential vessels in this fleet, their operational patterns, and their activity levels.</p></li>
@@ -602,11 +605,11 @@
 <li><p><strong>Using Region ID</strong> - Each EEZ has a unique ID in the <strong><a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation#regions">public-eez-areas</a></strong> dataset.</p></li>
 <li><p><strong>Custom Geometries</strong> - Users can define a custom area using GeoJSON.</p></li>
 </ol>
-<p>For <strong><a class="reference external" href="https://www.marineregions.org/gazetteer.php?p=details&amp;amp;id=8400">Ghanaian EEZ, the region ID is 8400</a></strong> (public-eez-areas dataset).</p>
+<p>For <strong><a class="reference external" href="https://www.marineregions.org/gazetteer.php?p=details&amp;id=8400">Ghanaian EEZ, the region ID is 8400</a></strong> (public-eez-areas dataset).</p>
 </section>
 <section id="step-1-retrieve-fishing-effort-in-ghanaian-eez">
 <h2>Step 1: Retrieve Fishing Effort in Ghanaian EEZ<a class="headerlink" href="#step-1-retrieve-fishing-effort-in-ghanaian-eez" title="Link to this heading">¶</a></h2>
-<p>Kwame <strong>first queries</strong> the <strong><a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation#map-visualization-4wings-api">4Wings API</a></strong> to get <strong>fishing effort for all vessels</strong>, grouping them by <strong>gear type</strong> in <strong><a class="reference external" href="https://www.marineregions.org/gazetteer.php?p=details&amp;amp;id=8400">Ghanaian EEZ</a></strong>. Please <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation#ais-apparent-fishing-effort">learn more about apparent fishing effort here</a> and <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation#apparent-fishing-effort">check its data caveats here</a>.</p>
+<p>Kwame <strong>first queries</strong> the <strong><a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation#map-visualization-4wings-api">4Wings API</a></strong> to get <strong>fishing effort for all vessels</strong>, grouping them by <strong>gear type</strong> in <strong><a class="reference external" href="https://www.marineregions.org/gazetteer.php?p=details&amp;id=8400">Ghanaian EEZ</a></strong>. Please <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation#ais-apparent-fishing-effort">learn more about apparent fishing effort here</a> and <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation#apparent-fishing-effort">check its data caveats here</a>.</p>
 <p><strong>Filters Used:</strong></p>
 <ol class="arabic simple">
 <li><p><strong><a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation#regions">Region ID</a></strong> - 8400 Ghanaian EEZ</p></li>
@@ -711,37 +714,37 @@ memory usage: 1.5+ KB
     <tr>
       <th>0</th>
       <td>None</td>
-      <td>purse_seines</td>
-      <td>6.340556</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <th>1</th>
-      <td>None</td>
       <td>drifting_longlines</td>
       <td>593.138333</td>
       <td>3</td>
     </tr>
     <tr>
+      <th>1</th>
+      <td>None</td>
+      <td>purse_seines</td>
+      <td>6.340556</td>
+      <td>1</td>
+    </tr>
+    <tr>
       <th>2</th>
+      <td>None</td>
+      <td>pole_and_line</td>
+      <td>3481.509167</td>
+      <td>5</td>
+    </tr>
+    <tr>
+      <th>3</th>
       <td>None</td>
       <td>other_purse_seines</td>
       <td>26.581111</td>
       <td>1</td>
     </tr>
     <tr>
-      <th>3</th>
+      <th>4</th>
       <td>None</td>
       <td>fishing</td>
       <td>20929.563333</td>
       <td>21</td>
-    </tr>
-    <tr>
-      <th>4</th>
-      <td>None</td>
-      <td>inconclusive</td>
-      <td>30496.173611</td>
-      <td>27</td>
     </tr>
   </tbody>
 </table>
@@ -851,21 +854,22 @@ memory usage: 1.5+ KB
 <h3>What We have Learned from Step 1<a class="headerlink" href="#what-we-have-learned-from-step-1" title="Link to this heading">¶</a></h3>
 <ol class="arabic simple">
 <li><p>Kwame now has apparent fishing effort data for multiple gear types.</p></li>
-<li><p>There are <strong>potential 3 vessels</strong> operating as a <strong>longliners (i.e., drifting_longlines)</strong> in <strong><a class="reference external" href="https://www.marineregions.org/gazetteer.php?p=details&amp;amp;id=8400">Ghanaian EEZ</a></strong> with <code class="docutils literal notranslate"><span class="pre">593.138333</span> <span class="pre">hours</span></code> logged.</p></li>
+<li><p>There are <strong>potential 3 vessels</strong> operating as a <strong>longliners (i.e., drifting_longlines)</strong> in <strong><a class="reference external" href="https://www.marineregions.org/gazetteer.php?p=details&amp;id=8400">Ghanaian EEZ</a></strong> with <code class="docutils literal notranslate"><span class="pre">593.138333</span> <span class="pre">hours</span></code> logged.</p></li>
 </ol>
 </section>
 </section>
 <section id="step-2-retrieve-vessel-ids-for-longliners">
 <h2>Step 2: Retrieve Vessel IDs for Longliners<a class="headerlink" href="#step-2-retrieve-vessel-ids-for-longliners" title="Link to this heading">¶</a></h2>
-<p>Kwame refines his <strong><a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation#map-visualization-4wings-api">4Wings API</a></strong> request to group by <strong>vessel ID</strong>, and filtering only for <strong>longliners</strong> in <strong><a class="reference external" href="https://www.marineregions.org/gazetteer.php?p=details&amp;amp;id=8400">Ghanaian EEZ</a></strong>.</p>
+<p>Kwame refines his <strong><a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation#map-visualization-4wings-api">4Wings API</a></strong> request to group by <strong>vessel ID</strong>, and filtering only for <strong>longliners</strong> in <strong><a class="reference external" href="https://www.marineregions.org/gazetteer.php?p=details&amp;id=8400">Ghanaian EEZ</a></strong>.</p>
 <p><strong>Filters Used:</strong></p>
 <ol class="arabic simple">
-<li><p><strong><a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation#regions">Region ID</a></strong> - <a class="reference external" href="https://www.marineregions.org/gazetteer.php?p=details&amp;amp;id=8400">8400 Ghanaian EEZ</a></p></li>
+<li><p><strong><a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation#regions">Region ID</a></strong> - <a class="reference external" href="https://www.marineregions.org/gazetteer.php?p=details&amp;id=8400">8400 Ghanaian EEZ</a></p></li>
 <li><p><strong><a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation#report-url-parameters-for-both-post-and-get-requests">Date Range</a></strong> - Last 12 Months</p></li>
 <li><p><strong><a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation#report-url-parameters-for-both-post-and-get-requests">Grouped By</a></strong> - Vessel ID</p></li>
 </ol>
 <p><strong>Why Use group-by=VESSEL_ID?</strong></p>
 <p>Grouping by <strong>VESSEL_ID</strong> allows <strong>individual vessel identification</strong> in the response. This is crucial for <strong>tracking vessel activity</strong> and, more importantly, linking each detected vessel to the <strong><a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation#vessels-api">Vessels API</a></strong> in the next step. By structuring the query this way, we can fetch vessel details such as <strong>flag, name, and ownership records</strong> in <strong>Step 3 below</strong>.</p>
+<p><strong>Note:</strong> for the AIS apparent fishing activity and presence datasets, <code class="docutils literal notranslate"><span class="pre">group_by=&quot;VESSEL_ID&quot;</span></code> (and <code class="docutils literal notranslate"><span class="pre">&quot;MMSI&quot;</span></code>) is only available together with <code class="docutils literal notranslate"><span class="pre">spatial_aggregation=True</span></code>, as in the call below. Requests with <code class="docutils literal notranslate"><span class="pre">spatial_aggregation=False</span></code> (the default) are not accepted for these datasets at the moment.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">step_2_report_result</span> <span class="o">=</span> <span class="k">await</span> <span class="n">gfw_client</span><span class="o">.</span><span class="n">fourwings</span><span class="o">.</span><span class="n">create_fishing_effort_report</span><span class="p">(</span>
@@ -994,7 +998,7 @@ memory usage: 612.0+ bytes
 <section id="what-we-have-learned-from-step-2">
 <h3>What We have Learned from Step 2<a class="headerlink" href="#what-we-have-learned-from-step-2" title="Link to this heading">¶</a></h3>
 <ol class="arabic simple">
-<li><p>Kwame identifies <code class="docutils literal notranslate"><span class="pre">3</span> <span class="pre">vessels</span></code> operating as longliners within <strong><a class="reference external" href="https://www.marineregions.org/gazetteer.php?p=details&amp;amp;id=8400">Ghanaian EEZ</a></strong>.</p></li>
+<li><p>Kwame identifies <code class="docutils literal notranslate"><span class="pre">3</span> <span class="pre">vessels</span></code> operating as longliners within <strong><a class="reference external" href="https://www.marineregions.org/gazetteer.php?p=details&amp;id=8400">Ghanaian EEZ</a></strong>.</p></li>
 <li><p>The vessel <code class="docutils literal notranslate"><span class="pre">(mmsi:</span> <span class="pre">431100690,</span> <span class="pre">ship_name:</span> <span class="pre">SENSHU</span> <span class="pre">MARU</span> <span class="pre">NO.3)</span></code> shows significant activity with <code class="docutils literal notranslate"><span class="pre">588.879722</span> <span class="pre">hours</span></code> logged.</p></li>
 <li><p>Other vessels <code class="docutils literal notranslate"><span class="pre">(mmsi:</span> <span class="pre">416007496,</span> <span class="pre">ship_name:</span> <span class="pre">HUNG</span> <span class="pre">CHUAN</span> <span class="pre">SHUN)</span></code> and <code class="docutils literal notranslate"><span class="pre">(mmsi:</span> <span class="pre">412331032)</span></code> shows apparent fishing effort over a short duration.</p></li>
 <li><p>This response is based on <strong>AIS self-reported</strong> data and should be further validated.</p></li>
@@ -1115,21 +1119,21 @@ memory usage: 300.0+ bytes
   <tbody>
     <tr>
       <th>0</th>
-      <td>[{'id': '02eda7d2da02943eecd48813fb7d562a', 's...</td>
-      <td>[{'name': 'HER RONG SHUN FISHERIES', 'flag': '...</td>
-      <td>[{'id': '60f7bb972-2c90-4553-650b-23c38f9521bf...</td>
-    </tr>
-    <tr>
-      <th>1</th>
       <td>[{'id': '0b0dec977c1aad4ae6652c4076572cc7', 's...</td>
       <td>[{'name': 'TOMIOKA FISHERIES', 'flag': 'JPN', ...</td>
       <td>[{'id': 'c86d138c5-5d51-3620-fe01-a9e0ed37fb91...</td>
     </tr>
     <tr>
-      <th>2</th>
+      <th>1</th>
       <td>[]</td>
       <td>[]</td>
       <td>[{'id': 'f37ebdc1b-be44-0740-7904-49397360e29d...</td>
+    </tr>
+    <tr>
+      <th>2</th>
+      <td>[{'id': '02eda7d2da02943eecd48813fb7d562a', 's...</td>
+      <td>[{'name': 'HER RONG SHUN FISHERIES', 'flag': '...</td>
+      <td>[{'id': '60f7bb972-2c90-4553-650b-23c38f9521bf...</td>
     </tr>
   </tbody>
 </table>
@@ -1185,21 +1189,21 @@ memory usage: 300.0+ bytes
   <tbody>
     <tr>
       <th>0</th>
-      <td>416007496</td>
-      <td>TWN</td>
-      <td>HUNG CHUAN SHUN</td>
-      <td>HUNGCHUANSHUN</td>
-      <td>[DRIFTING_LONGLINES]</td>
-      <td>[ICCAT, IMO, ISSF, OPRT, TMT_ICCAT, TMT_OTHER_...</td>
-    </tr>
-    <tr>
-      <th>1</th>
       <td>431100690</td>
       <td>JPN</td>
       <td>SENSHU MARU NO.3</td>
       <td>SENSHUMARU3</td>
       <td>[DRIFTING_LONGLINES]</td>
       <td>[CCSBT, GFCM, IATTC, ICCAT, IMO, IOTC, OPRT, R...</td>
+    </tr>
+    <tr>
+      <th>2</th>
+      <td>416007496</td>
+      <td>TWN</td>
+      <td>HUNG CHUAN SHUN</td>
+      <td>HUNGCHUANSHUN</td>
+      <td>[DRIFTING_LONGLINES]</td>
+      <td>[ICCAT, IMO, ISSF, OPRT, TMT_ICCAT, TMT_OTHER_...</td>
     </tr>
   </tbody>
 </table>
@@ -1252,38 +1256,38 @@ memory usage: 300.0+ bytes
   <tbody>
     <tr>
       <th>0</th>
-      <td>416007496</td>
-      <td>TWN</td>
-      <td>HER RONG SHUN FISHERIES</td>
-      <td>[TMT_ICCAT, TMT_OTHER_OFFICIAL]</td>
-    </tr>
-    <tr>
-      <th>1</th>
       <td>431100690</td>
       <td>JPN</td>
       <td>TOMIOKA FISHERIES</td>
       <td>[TMT_CCSBT, TMT_IATTC, TMT_ICCAT, TMT_OTHER_OF...</td>
     </tr>
     <tr>
-      <th>2</th>
+      <th>1</th>
       <td>431100690</td>
       <td>JPN</td>
       <td>TOMIOKA</td>
       <td>[TMT_CCSBT, TMT_IATTC, TMT_ICCAT, TMT_OTHER_OF...</td>
     </tr>
     <tr>
-      <th>3</th>
+      <th>2</th>
       <td>431100690</td>
       <td>JPN</td>
       <td>YAMAMOTO YUUKI</td>
       <td>[TMT_CCSBT, TMT_IATTC, TMT_ICCAT, TMT_OTHER_OF...</td>
     </tr>
     <tr>
-      <th>4</th>
+      <th>3</th>
       <td>431100690</td>
       <td>JPN</td>
       <td>YAMAMOTO HIROKI</td>
       <td>[TMT_CCSBT, TMT_IATTC, TMT_ICCAT, TMT_OTHER_OF...</td>
+    </tr>
+    <tr>
+      <th>5</th>
+      <td>416007496</td>
+      <td>TWN</td>
+      <td>HER RONG SHUN FISHERIES</td>
+      <td>[TMT_ICCAT, TMT_OTHER_OFFICIAL]</td>
     </tr>
   </tbody>
 </table>
@@ -1338,14 +1342,6 @@ memory usage: 300.0+ bytes
   <tbody>
     <tr>
       <th>0</th>
-      <td>416007496</td>
-      <td>TWN</td>
-      <td>HUNG CHUAN SHUN</td>
-      <td>HUNGCHUANSHUN</td>
-      <td>[AIS]</td>
-    </tr>
-    <tr>
-      <th>1</th>
       <td>431100690</td>
       <td>JPN</td>
       <td>None</td>
@@ -1353,7 +1349,7 @@ memory usage: 300.0+ bytes
       <td>[AIS]</td>
     </tr>
     <tr>
-      <th>2</th>
+      <th>1</th>
       <td>431100690</td>
       <td>JPN</td>
       <td>SENSHU MARU NO.3</td>
@@ -1361,7 +1357,7 @@ memory usage: 300.0+ bytes
       <td>[AIS]</td>
     </tr>
     <tr>
-      <th>3</th>
+      <th>2</th>
       <td>431100690</td>
       <td>JPN</td>
       <td>SENSHU MARU NO3</td>
@@ -1369,11 +1365,19 @@ memory usage: 300.0+ bytes
       <td>[AIS]</td>
     </tr>
     <tr>
-      <th>4</th>
+      <th>3</th>
       <td>412331032</td>
       <td>CHN</td>
       <td>None</td>
       <td>None</td>
+      <td>[AIS]</td>
+    </tr>
+    <tr>
+      <th>4</th>
+      <td>416007496</td>
+      <td>TWN</td>
+      <td>HUNG CHUAN SHUN</td>
+      <td>HUNGCHUANSHUN</td>
       <td>[AIS]</td>
     </tr>
   </tbody>
@@ -1576,36 +1580,36 @@ memory usage: 36.1+ KB
       <th>0</th>
       <td>HUNG CHUAN SHUN</td>
       <td>416007496</td>
-      <td>27.524249</td>
-      <td>8.183333</td>
+      <td>44.026882</td>
+      <td>3.808824</td>
     </tr>
     <tr>
       <th>1</th>
       <td>HUNG CHUAN SHUN</td>
       <td>416007496</td>
-      <td>11.016940</td>
-      <td>6.285714</td>
+      <td>9.353500</td>
+      <td>8.200000</td>
     </tr>
     <tr>
       <th>2</th>
       <td>HUNG CHUAN SHUN</td>
       <td>416007496</td>
-      <td>88.156534</td>
-      <td>4.255172</td>
+      <td>9.868050</td>
+      <td>5.494444</td>
     </tr>
     <tr>
       <th>3</th>
       <td>HUNG CHUAN SHUN</td>
       <td>416007496</td>
-      <td>143.741059</td>
-      <td>5.758621</td>
+      <td>10.955310</td>
+      <td>8.555556</td>
     </tr>
     <tr>
       <th>4</th>
       <td>HUNG CHUAN SHUN</td>
       <td>416007496</td>
-      <td>129.531733</td>
-      <td>4.850420</td>
+      <td>9.630687</td>
+      <td>8.942857</td>
     </tr>
     <tr>
       <th>...</th>
@@ -1618,36 +1622,36 @@ memory usage: 36.1+ KB
       <th>409</th>
       <td>HUNG CHUAN SHUN</td>
       <td>416007496</td>
-      <td>68.003416</td>
-      <td>5.202439</td>
+      <td>101.402263</td>
+      <td>4.041791</td>
     </tr>
     <tr>
       <th>410</th>
       <td>HUNG CHUAN SHUN</td>
       <td>416007496</td>
-      <td>62.649188</td>
-      <td>4.577143</td>
+      <td>115.642159</td>
+      <td>4.743357</td>
     </tr>
     <tr>
       <th>411</th>
       <td>HUNG CHUAN SHUN</td>
       <td>416007496</td>
-      <td>85.981416</td>
-      <td>4.420408</td>
+      <td>100.019456</td>
+      <td>4.402564</td>
     </tr>
     <tr>
       <th>412</th>
       <td>HUNG CHUAN SHUN</td>
       <td>416007496</td>
-      <td>74.555684</td>
-      <td>3.927660</td>
+      <td>155.923138</td>
+      <td>4.975000</td>
     </tr>
     <tr>
       <th>413</th>
-      <td>SENSHU MARU NO.3</td>
-      <td>431100690</td>
-      <td>12.164494</td>
-      <td>5.083333</td>
+      <td>HUNG CHUAN SHUN</td>
+      <td>416007496</td>
+      <td>173.253137</td>
+      <td>4.869231</td>
     </tr>
   </tbody>
 </table>
@@ -1802,15 +1806,6 @@ memory usage: 1.2+ KB
     </tr>
     <tr>
       <th>1</th>
-      <td>None</td>
-      <td>412331032</td>
-      <td>4</td>
-      <td>DAKAR</td>
-      <td>DAKAR</td>
-      <td>DAKAR</td>
-    </tr>
-    <tr>
-      <th>2</th>
       <td>HUNG CHUAN SHUN</td>
       <td>416007496</td>
       <td>4</td>
@@ -1819,13 +1814,22 @@ memory usage: 1.2+ KB
       <td>TEMA</td>
     </tr>
     <tr>
-      <th>3</th>
+      <th>2</th>
       <td>SENSHU MARU NO.3</td>
       <td>431100690</td>
       <td>4</td>
       <td>TEMA</td>
       <td>TEMA</td>
       <td>TEMA</td>
+    </tr>
+    <tr>
+      <th>3</th>
+      <td>None</td>
+      <td>412331032</td>
+      <td>4</td>
+      <td>DAKAR</td>
+      <td>DAKAR</td>
+      <td>DAKAR</td>
     </tr>
   </tbody>
 </table>
@@ -1951,9 +1955,9 @@ memory usage: 1.2+ KB
       
     </aside>
   </div>
-</div><script src="../_static/documentation_options.js?v=9172181d"></script>
-    <script src="../_static/doctools.js?v=9bcbadda"></script>
-    <script src="../_static/sphinx_highlight.js?v=dc90522c"></script>
+</div><script src="../_static/documentation_options.js?v=e0a75244"></script>
+    <script src="../_static/doctools.js?v=fd6eb6e6"></script>
+    <script src="../_static/sphinx_highlight.js?v=6ffebe34"></script>
     <script src="../_static/scripts/furo.js?v=46bd48cc"></script>
     <script src="../_static/clipboard.min.js?v=a7894cd8"></script>
     <script src="../_static/copybutton.js?v=f281be69"></script>

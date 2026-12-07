@@ -6,11 +6,11 @@
 <link rel="index" title="Index" href="../../genindex.html"><link rel="search" title="Search" href="../../search.html"><link rel="next" title="gfwapiclient.resources.vessels.base.models.response" href="gfwapiclient.resources.vessels.base.models.response.html"><link rel="prev" title="gfwapiclient.resources.vessels.base.models" href="gfwapiclient.resources.vessels.base.models.html">
         <link rel="prefetch" href="../../_static/logo-primary.png" as="image">
 
-    <link rel="shortcut icon" href="../../_static/favicon.ico"><!-- Generated with Sphinx 8.2.3 and Furo 2025.09.25 -->
-        <title>gfwapiclient.resources.vessels.base.models.request - Global Fishing Watch API Client documentation v1.4.0</title>
+    <link rel="shortcut icon" href="../../_static/favicon.ico"><!-- Generated with Sphinx 9.0.4 and Furo 2025.12.19 -->
+        <title>gfwapiclient.resources.vessels.base.models.request - Global Fishing Watch API Client documentation v1.5.0</title>
       <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=d111a655" />
-    <link rel="stylesheet" type="text/css" href="../../_static/styles/furo.css?v=580074bf" />
-    <link rel="stylesheet" type="text/css" href="../../_static/mystnb.8ecb98da25f57f5357bf6f572d296f466b2cfe2517ffebfabe82451661e28f02.css" />
+    <link rel="stylesheet" type="text/css" href="../../_static/styles/furo.css?v=7bdb33bb" />
+    <link rel="stylesheet" type="text/css" href="../../_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
     <link rel="stylesheet" type="text/css" href="../../_static/copybutton.css?v=76b2166b" />
     <link rel="stylesheet" type="text/css" href="../../_static/tabs.css?v=4c969af8" />
     <link rel="stylesheet" type="text/css" href="../../_static/styles/furo-extensions.css?v=8dab3a3b" />
@@ -165,7 +165,7 @@
       </label>
     </div>
     <div class="header-center">
-      <a href="../../index.html"><div class="brand">Global Fishing Watch API Client documentation v1.4.0</div></a>
+      <a href="../../index.html"><div class="brand">Global Fishing Watch API Client documentation v1.5.0</div></a>
     </div>
     <div class="header-right">
       <div class="theme-toggle-container theme-toggle-header">
@@ -456,17 +456,20 @@
 </li>
 </ul>
 </li>
+<li class="toctree-l1"><a class="reference external" href="https://github.com/GlobalFishingWatch/gfw-api-python-client/releases">Releases</a></li>
+<li class="toctree-l1"><a class="reference external" href="https://pypi.org/project/gfw-api-python-client/">PyPI</a></li>
+<li class="toctree-l1"><a class="reference external" href="https://anaconda.org/conda-forge/gfw-api-python-client">Conda</a></li>
 <li class="toctree-l1"><a class="reference external" href="https://github.com/GlobalFishingWatch/gfw-api-python-client">GitHub</a></li>
 </ul>
 <p class="caption" role="heading"><span class="caption-text">Useful Links</span></p>
 <ul>
 <li class="toctree-l1"><a class="reference external" href="https://globalfishingwatch.org/">Website</a></li>
 <li class="toctree-l1"><a class="reference external" href="https://globalfishingwatch.org/our-apis/">Our APIs</a></li>
-<li class="toctree-l1"><a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation#api-dataset">Datasets</a></li>
-<li class="toctree-l1"><a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation#data-caveat">Data Caveats</a></li>
-<li class="toctree-l1"><a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation#terms-of-use">Terms of Use</a></li>
+<li class="toctree-l1"><a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/key-concepts#api-dataset">Datasets</a></li>
+<li class="toctree-l1"><a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/data-caveats">Data Caveats</a></li>
+<li class="toctree-l1"><a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/docs/license-rate-limits#terms-of-use">Terms of Use</a></li>
 <li class="toctree-l1"><a class="reference external" href="https://globalfishingwatch.org/help-faqs/">FAQs</a></li>
-<li class="toctree-l1"><a class="reference external" href="https://globalfishingwatch.github.io/gfwr/">R package</a></li>
+<li class="toctree-l1"><a class="reference external" href="https://github.com/GlobalFishingWatch/gfwr">R package</a></li>
 </ul>
 
 </div>
@@ -518,7 +521,7 @@ common parameters and enumerations for various vessel-related endpoints.</p>
 <table class="autosummary longtable docutils align-left">
 <tbody>
 <tr class="row-odd"><td><p><a class="reference internal" href="#gfwapiclient.resources.vessels.base.models.request.VesselDataset" title="gfwapiclient.resources.vessels.base.models.request.VesselDataset"><code class="xref py py-obj docutils literal notranslate"><span class="pre">VesselDataset</span></code></a></p></td>
-<td><p>Enumeration of available vessel datasets.</p></td>
+<td><p>Vessel API (identity) dataset.</p></td>
 </tr>
 <tr class="row-even"><td><p><a class="reference internal" href="#gfwapiclient.resources.vessels.base.models.request.VesselRegistryInfoData" title="gfwapiclient.resources.vessels.base.models.request.VesselRegistryInfoData"><code class="xref py py-obj docutils literal notranslate"><span class="pre">VesselRegistryInfoData</span></code></a></p></td>
 <td><p>Enumeration of registry information data options.</p></td>
@@ -555,17 +558,40 @@ common parameters and enumerations for various vessel-related endpoints.</p>
 <h3>API<a class="headerlink" href="#api" title="Link to this heading">¶</a></h3>
 <dl class="py data">
 <dt class="sig sig-object py" id="gfwapiclient.resources.vessels.base.models.request.__all__">
-<span class="sig-prename descclassname"><span class="pre">gfwapiclient.resources.vessels.base.models.request.</span></span><span class="sig-name descname"><span class="pre">__all__</span></span><em class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">['VesselBaseDetailParams',</span> <span class="pre">'VesselBaseParams',</span> <span class="pre">'VesselDataset',</span> <span class="pre">'VesselInclude',</span> <span class="pre">'VesselMatchField',...</span></em><a class="headerlink" href="#gfwapiclient.resources.vessels.base.models.request.__all__" title="Link to this definition">¶</a></dt>
+<span class="sig-prename descclassname"><span class="pre">gfwapiclient.resources.vessels.base.models.request.</span></span><span class="sig-name descname"><span class="pre">__all__</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">['VesselBaseDetailParams',</span> <span class="pre">'VesselBaseParams',</span> <span class="pre">'VesselDataset',</span> <span class="pre">'VesselInclude',</span> <span class="pre">'VesselMatchField',...</span></span><a class="headerlink" href="#gfwapiclient.resources.vessels.base.models.request.__all__" title="Link to this definition">¶</a></dt>
 <dd></dd></dl>
 
 <dl class="py class">
 <dt class="sig sig-object py" id="gfwapiclient.resources.vessels.base.models.request.VesselDataset">
-<em class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></em><span class="sig-prename descclassname"><span class="pre">gfwapiclient.resources.vessels.base.models.request.</span></span><span class="sig-name descname"><span class="pre">VesselDataset</span></span><a class="headerlink" href="#gfwapiclient.resources.vessels.base.models.request.VesselDataset" title="Link to this definition">¶</a></dt>
-<dd><p>Bases: <a class="reference external" href="https://docs.python.org/3/library/stdtypes.html#str" title="(in Python v3.14)"><code class="xref py py-obj docutils literal notranslate"><span class="pre">str</span></code></a>, <a class="reference external" href="https://docs.python.org/3/library/enum.html#enum.Enum" title="(in Python v3.14)"><code class="xref py py-obj docutils literal notranslate"><span class="pre">enum.Enum</span></code></a></p>
-<p>Enumeration of available vessel datasets.</p>
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">gfwapiclient.resources.vessels.base.models.request.</span></span><span class="sig-name descname"><span class="pre">VesselDataset</span></span><a class="headerlink" href="#gfwapiclient.resources.vessels.base.models.request.VesselDataset" title="Link to this definition">¶</a></dt>
+<dd><p>Bases: <a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><code class="xref py py-obj docutils literal notranslate"><span class="pre">str</span></code></a>, <a class="reference external" href="https://docs.python.org/3/library/enum.html#enum.Enum" title="(in Python v3.15)"><code class="xref py py-obj docutils literal notranslate"><span class="pre">enum.Enum</span></code></a></p>
+<p>Vessel API (identity) dataset.</p>
+<p>For more details about the Vessel API supported datasets, dataset versioning,
+and data caveats, refer to the official Global Fishing Watch API documentation:</p>
+<p>See: <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/key-concepts#api-dataset">https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/key-concepts#api-dataset</a></p>
+<p>See: <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/docs/v3/vessels">https://globalfishingwatch.org/our-apis/documentation/docs/v3/vessels</a></p>
+<p>See: <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/data-caveats">https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/data-caveats</a></p>
+<p><strong>Important:</strong></p>
+<p>We recommend using the <cite>latest</cite> dataset alias to ensure access
+to the latest data improvements. When requesting a dataset using
+the <cite>latest</cite> alias, the API returns the resolved, specific dataset
+version in the <cite>x-datasets</cite> response header. This allows callers
+to identify the exact dataset version used to generate the response.</p>
+<p>For reproducibility, callers may alternatively request a specific
+dataset version using its corresponding version tag.</p>
 <dl class="simple">
 <dt>Attributes:</dt><dd><dl class="simple">
-<dt>VESSEL_IDENTITY_LATEST (str):</dt><dd><p>The latest version of the public global vessel identity dataset.</p>
+<dt>VESSEL_IDENTITY_LATEST (str):</dt><dd><p>The latest version of the public global vessel identity dataset.
+See data caveats: <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/data-caveats#vessel-api---vessel-identity-information">https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/data-caveats#vessel-api—vessel-identity-information</a></p>
+</dd>
+<dt>VESSEL_IDENTITY_V5_0 (str):</dt><dd><p>Version 5.0 of the public global vessel identity dataset.
+See data caveats: <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/data-caveats#vessel-api---vessel-identity-information">https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/data-caveats#vessel-api—vessel-identity-information</a></p>
+</dd>
+<dt>VESSEL_IDENTITY_V4_0 (str):</dt><dd><p>Version 4.0 of the public global vessel identity dataset.
+See data caveats: <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/data-caveats#vessel-api---vessel-identity-information">https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/data-caveats#vessel-api—vessel-identity-information</a></p>
+</dd>
+<dt>VESSEL_IDENTITY_V3_0 (str):</dt><dd><p>Version 3.0 of the public global vessel identity dataset.
+See data caveats: <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/data-caveats#vessel-api---vessel-identity-information">https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/data-caveats#vessel-api—vessel-identity-information</a></p>
 </dd>
 </dl>
 </dd>
@@ -574,15 +600,30 @@ common parameters and enumerations for various vessel-related endpoints.</p>
 <p>Initialize self.  See help(type(self)) for accurate signature.</p>
 <dl class="py attribute">
 <dt class="sig sig-object py" id="gfwapiclient.resources.vessels.base.models.request.VesselDataset.VESSEL_IDENTITY_LATEST">
-<span class="sig-name descname"><span class="pre">VESSEL_IDENTITY_LATEST</span></span><em class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'public-global-vessel-identity:latest'</span></em><a class="headerlink" href="#gfwapiclient.resources.vessels.base.models.request.VesselDataset.VESSEL_IDENTITY_LATEST" title="Link to this definition">¶</a></dt>
+<span class="sig-name descname"><span class="pre">VESSEL_IDENTITY_LATEST</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'public-global-vessel-identity:latest'</span></span><a class="headerlink" href="#gfwapiclient.resources.vessels.base.models.request.VesselDataset.VESSEL_IDENTITY_LATEST" title="Link to this definition">¶</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="gfwapiclient.resources.vessels.base.models.request.VesselDataset.VESSEL_IDENTITY_V5_0">
+<span class="sig-name descname"><span class="pre">VESSEL_IDENTITY_V5_0</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'public-global-vessel-identity:v5.0'</span></span><a class="headerlink" href="#gfwapiclient.resources.vessels.base.models.request.VesselDataset.VESSEL_IDENTITY_V5_0" title="Link to this definition">¶</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="gfwapiclient.resources.vessels.base.models.request.VesselDataset.VESSEL_IDENTITY_V4_0">
+<span class="sig-name descname"><span class="pre">VESSEL_IDENTITY_V4_0</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'public-global-vessel-identity:v4.0'</span></span><a class="headerlink" href="#gfwapiclient.resources.vessels.base.models.request.VesselDataset.VESSEL_IDENTITY_V4_0" title="Link to this definition">¶</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="gfwapiclient.resources.vessels.base.models.request.VesselDataset.VESSEL_IDENTITY_V3_0">
+<span class="sig-name descname"><span class="pre">VESSEL_IDENTITY_V3_0</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'public-global-vessel-identity:v3.0'</span></span><a class="headerlink" href="#gfwapiclient.resources.vessels.base.models.request.VesselDataset.VESSEL_IDENTITY_V3_0" title="Link to this definition">¶</a></dt>
 <dd></dd></dl>
 
 </dd></dl>
 
 <dl class="py class">
 <dt class="sig sig-object py" id="gfwapiclient.resources.vessels.base.models.request.VesselRegistryInfoData">
-<em class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></em><span class="sig-prename descclassname"><span class="pre">gfwapiclient.resources.vessels.base.models.request.</span></span><span class="sig-name descname"><span class="pre">VesselRegistryInfoData</span></span><a class="headerlink" href="#gfwapiclient.resources.vessels.base.models.request.VesselRegistryInfoData" title="Link to this definition">¶</a></dt>
-<dd><p>Bases: <a class="reference external" href="https://docs.python.org/3/library/stdtypes.html#str" title="(in Python v3.14)"><code class="xref py py-obj docutils literal notranslate"><span class="pre">str</span></code></a>, <a class="reference external" href="https://docs.python.org/3/library/enum.html#enum.Enum" title="(in Python v3.14)"><code class="xref py py-obj docutils literal notranslate"><span class="pre">enum.Enum</span></code></a></p>
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">gfwapiclient.resources.vessels.base.models.request.</span></span><span class="sig-name descname"><span class="pre">VesselRegistryInfoData</span></span><a class="headerlink" href="#gfwapiclient.resources.vessels.base.models.request.VesselRegistryInfoData" title="Link to this definition">¶</a></dt>
+<dd><p>Bases: <a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><code class="xref py py-obj docutils literal notranslate"><span class="pre">str</span></code></a>, <a class="reference external" href="https://docs.python.org/3/library/enum.html#enum.Enum" title="(in Python v3.15)"><code class="xref py py-obj docutils literal notranslate"><span class="pre">enum.Enum</span></code></a></p>
 <p>Enumeration of registry information data options.</p>
 <dl class="simple">
 <dt>Attributes:</dt><dd><dl class="simple">
@@ -599,29 +640,38 @@ common parameters and enumerations for various vessel-related endpoints.</p>
 <p>Initialize self.  See help(type(self)) for accurate signature.</p>
 <dl class="py attribute">
 <dt class="sig sig-object py" id="gfwapiclient.resources.vessels.base.models.request.VesselRegistryInfoData.NONE">
-<span class="sig-name descname"><span class="pre">NONE</span></span><em class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'NONE'</span></em><a class="headerlink" href="#gfwapiclient.resources.vessels.base.models.request.VesselRegistryInfoData.NONE" title="Link to this definition">¶</a></dt>
+<span class="sig-name descname"><span class="pre">NONE</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'NONE'</span></span><a class="headerlink" href="#gfwapiclient.resources.vessels.base.models.request.VesselRegistryInfoData.NONE" title="Link to this definition">¶</a></dt>
 <dd></dd></dl>
 
 <dl class="py attribute">
 <dt class="sig sig-object py" id="gfwapiclient.resources.vessels.base.models.request.VesselRegistryInfoData.DELTA">
-<span class="sig-name descname"><span class="pre">DELTA</span></span><em class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'DELTA'</span></em><a class="headerlink" href="#gfwapiclient.resources.vessels.base.models.request.VesselRegistryInfoData.DELTA" title="Link to this definition">¶</a></dt>
+<span class="sig-name descname"><span class="pre">DELTA</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'DELTA'</span></span><a class="headerlink" href="#gfwapiclient.resources.vessels.base.models.request.VesselRegistryInfoData.DELTA" title="Link to this definition">¶</a></dt>
 <dd></dd></dl>
 
 <dl class="py attribute">
 <dt class="sig sig-object py" id="gfwapiclient.resources.vessels.base.models.request.VesselRegistryInfoData.ALL">
-<span class="sig-name descname"><span class="pre">ALL</span></span><em class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'ALL'</span></em><a class="headerlink" href="#gfwapiclient.resources.vessels.base.models.request.VesselRegistryInfoData.ALL" title="Link to this definition">¶</a></dt>
+<span class="sig-name descname"><span class="pre">ALL</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'ALL'</span></span><a class="headerlink" href="#gfwapiclient.resources.vessels.base.models.request.VesselRegistryInfoData.ALL" title="Link to this definition">¶</a></dt>
 <dd></dd></dl>
 
 </dd></dl>
 
 <dl class="py class">
 <dt class="sig sig-object py" id="gfwapiclient.resources.vessels.base.models.request.VesselInclude">
-<em class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></em><span class="sig-prename descclassname"><span class="pre">gfwapiclient.resources.vessels.base.models.request.</span></span><span class="sig-name descname"><span class="pre">VesselInclude</span></span><a class="headerlink" href="#gfwapiclient.resources.vessels.base.models.request.VesselInclude" title="Link to this definition">¶</a></dt>
-<dd><p>Bases: <a class="reference external" href="https://docs.python.org/3/library/stdtypes.html#str" title="(in Python v3.14)"><code class="xref py py-obj docutils literal notranslate"><span class="pre">str</span></code></a>, <a class="reference external" href="https://docs.python.org/3/library/enum.html#enum.Enum" title="(in Python v3.14)"><code class="xref py py-obj docutils literal notranslate"><span class="pre">enum.Enum</span></code></a></p>
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">gfwapiclient.resources.vessels.base.models.request.</span></span><span class="sig-name descname"><span class="pre">VesselInclude</span></span><a class="headerlink" href="#gfwapiclient.resources.vessels.base.models.request.VesselInclude" title="Link to this definition">¶</a></dt>
+<dd><p>Bases: <a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><code class="xref py py-obj docutils literal notranslate"><span class="pre">str</span></code></a>, <a class="reference external" href="https://docs.python.org/3/library/enum.html#enum.Enum" title="(in Python v3.15)"><code class="xref py py-obj docutils literal notranslate"><span class="pre">enum.Enum</span></code></a></p>
 <p>Enumeration of extra information to include in vessel details.</p>
-<dl class="simple">
-<dt>Attributes:</dt><dd><dl class="simple">
-<dt>POTENTIAL_RELATED_SELF_REPORTED_INFO (str):</dt><dd><p>Include potential related self-reported information.</p>
+<dl>
+<dt>Attributes:</dt><dd><dl>
+<dt>POTENTIAL_RELATED_SELF_REPORTED_INFO (str):</dt><dd><p>Include potential related self-reported vessel information.</p>
+<p>This include provides related <cite>vessel ids</cite> identified through
+matching with vessel registry records. It represents Global Fishing Watch’s
+best estimate for linking AIS (self-reported) vessel positions to Vessel
+Identity information derived from public registries.</p>
+<p>See how the Vessel API is used in the Vessel Viewer
+here: <a class="reference external" href="https://globalfishingwatch.org/our-apis/assets/2024_Vessel_Viewer_and_APIs_behind_It.pdf">https://globalfishingwatch.org/our-apis/assets/2024_Vessel_Viewer_and_APIs_behind_It.pdf</a></p>
+<p>For more details on the Vessels API data caveats, please refer to the
+official Global Fishing Watch API documentation
+here: <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/data-caveats#vessel-api---vessel-identity-information">https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/data-caveats#vessel-api—vessel-identity-information</a></p>
 </dd>
 </dl>
 </dd>
@@ -630,15 +680,15 @@ common parameters and enumerations for various vessel-related endpoints.</p>
 <p>Initialize self.  See help(type(self)) for accurate signature.</p>
 <dl class="py attribute">
 <dt class="sig sig-object py" id="gfwapiclient.resources.vessels.base.models.request.VesselInclude.POTENTIAL_RELATED_SELF_REPORTED_INFO">
-<span class="sig-name descname"><span class="pre">POTENTIAL_RELATED_SELF_REPORTED_INFO</span></span><em class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'POTENTIAL_RELATED_SELF_REPORTED_INFO'</span></em><a class="headerlink" href="#gfwapiclient.resources.vessels.base.models.request.VesselInclude.POTENTIAL_RELATED_SELF_REPORTED_INFO" title="Link to this definition">¶</a></dt>
+<span class="sig-name descname"><span class="pre">POTENTIAL_RELATED_SELF_REPORTED_INFO</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'POTENTIAL_RELATED_SELF_REPORTED_INFO'</span></span><a class="headerlink" href="#gfwapiclient.resources.vessels.base.models.request.VesselInclude.POTENTIAL_RELATED_SELF_REPORTED_INFO" title="Link to this definition">¶</a></dt>
 <dd></dd></dl>
 
 </dd></dl>
 
 <dl class="py class">
 <dt class="sig sig-object py" id="gfwapiclient.resources.vessels.base.models.request.VesselMatchField">
-<em class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></em><span class="sig-prename descclassname"><span class="pre">gfwapiclient.resources.vessels.base.models.request.</span></span><span class="sig-name descname"><span class="pre">VesselMatchField</span></span><a class="headerlink" href="#gfwapiclient.resources.vessels.base.models.request.VesselMatchField" title="Link to this definition">¶</a></dt>
-<dd><p>Bases: <a class="reference external" href="https://docs.python.org/3/library/stdtypes.html#str" title="(in Python v3.14)"><code class="xref py py-obj docutils literal notranslate"><span class="pre">str</span></code></a>, <a class="reference external" href="https://docs.python.org/3/library/enum.html#enum.Enum" title="(in Python v3.14)"><code class="xref py py-obj docutils literal notranslate"><span class="pre">enum.Enum</span></code></a></p>
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">gfwapiclient.resources.vessels.base.models.request.</span></span><span class="sig-name descname"><span class="pre">VesselMatchField</span></span><a class="headerlink" href="#gfwapiclient.resources.vessels.base.models.request.VesselMatchField" title="Link to this definition">¶</a></dt>
+<dd><p>Bases: <a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><code class="xref py py-obj docutils literal notranslate"><span class="pre">str</span></code></a>, <a class="reference external" href="https://docs.python.org/3/library/enum.html#enum.Enum" title="(in Python v3.15)"><code class="xref py py-obj docutils literal notranslate"><span class="pre">enum.Enum</span></code></a></p>
 <p>Enumeration of match field options for vessel search.</p>
 <dl class="simple">
 <dt>Attributes:</dt><dd><dl class="simple">
@@ -655,24 +705,24 @@ common parameters and enumerations for various vessel-related endpoints.</p>
 <p>Initialize self.  See help(type(self)) for accurate signature.</p>
 <dl class="py attribute">
 <dt class="sig sig-object py" id="gfwapiclient.resources.vessels.base.models.request.VesselMatchField.SEVERAL_FIELDS">
-<span class="sig-name descname"><span class="pre">SEVERAL_FIELDS</span></span><em class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'SEVERAL_FIELDS'</span></em><a class="headerlink" href="#gfwapiclient.resources.vessels.base.models.request.VesselMatchField.SEVERAL_FIELDS" title="Link to this definition">¶</a></dt>
+<span class="sig-name descname"><span class="pre">SEVERAL_FIELDS</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'SEVERAL_FIELDS'</span></span><a class="headerlink" href="#gfwapiclient.resources.vessels.base.models.request.VesselMatchField.SEVERAL_FIELDS" title="Link to this definition">¶</a></dt>
 <dd></dd></dl>
 
 <dl class="py attribute">
 <dt class="sig sig-object py" id="gfwapiclient.resources.vessels.base.models.request.VesselMatchField.NO_MATCH">
-<span class="sig-name descname"><span class="pre">NO_MATCH</span></span><em class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'NO_MATCH'</span></em><a class="headerlink" href="#gfwapiclient.resources.vessels.base.models.request.VesselMatchField.NO_MATCH" title="Link to this definition">¶</a></dt>
+<span class="sig-name descname"><span class="pre">NO_MATCH</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'NO_MATCH'</span></span><a class="headerlink" href="#gfwapiclient.resources.vessels.base.models.request.VesselMatchField.NO_MATCH" title="Link to this definition">¶</a></dt>
 <dd></dd></dl>
 
 <dl class="py attribute">
 <dt class="sig sig-object py" id="gfwapiclient.resources.vessels.base.models.request.VesselMatchField.ALL">
-<span class="sig-name descname"><span class="pre">ALL</span></span><em class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'ALL'</span></em><a class="headerlink" href="#gfwapiclient.resources.vessels.base.models.request.VesselMatchField.ALL" title="Link to this definition">¶</a></dt>
+<span class="sig-name descname"><span class="pre">ALL</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'ALL'</span></span><a class="headerlink" href="#gfwapiclient.resources.vessels.base.models.request.VesselMatchField.ALL" title="Link to this definition">¶</a></dt>
 <dd></dd></dl>
 
 </dd></dl>
 
 <dl class="py class">
 <dt class="sig sig-object py" id="gfwapiclient.resources.vessels.base.models.request.VesselBaseParams">
-<em class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></em><span class="sig-prename descclassname"><span class="pre">gfwapiclient.resources.vessels.base.models.request.</span></span><span class="sig-name descname"><span class="pre">VesselBaseParams</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">/</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">**data:</span> <span class="pre">typing.Any</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#gfwapiclient.resources.vessels.base.models.request.VesselBaseParams" title="Link to this definition">¶</a></dt>
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">gfwapiclient.resources.vessels.base.models.request.</span></span><span class="sig-name descname"><span class="pre">VesselBaseParams</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">/</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">**data</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference external" href="https://docs.python.org/3/library/typing.html#typing.Any" title="(in Python v3.15)"><span class="pre">Any</span></a></span></em><span class="sig-paren">)</span><a class="headerlink" href="#gfwapiclient.resources.vessels.base.models.request.VesselBaseParams" title="Link to this definition">¶</a></dt>
 <dd><p>Bases: <a class="reference internal" href="gfwapiclient.http.models.request.html#gfwapiclient.http.models.request.RequestParams" title="gfwapiclient.http.models.request.RequestParams"><code class="xref py py-obj docutils literal notranslate"><span class="pre">gfwapiclient.http.models.request.RequestParams</span></code></a></p>
 <p>Base request query parameters for all Vessels API endpoints.</p>
 <p>Provides common parameters applicable to various vessel-related endpoints.</p>
@@ -692,19 +742,19 @@ validated to form a valid model.</p>
 <p><cite>self</cite> is explicitly positional-only to allow <cite>self</cite> as a field name.</p>
 <dl class="py attribute">
 <dt class="sig sig-object py" id="gfwapiclient.resources.vessels.base.models.request.VesselBaseParams.match_fields">
-<span class="sig-name descname"><span class="pre">match_fields</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><a class="reference external" href="https://docs.python.org/3/library/typing.html#typing.Optional" title="(in Python v3.14)"><span class="pre">Optional</span></a><span class="p"><span class="pre">[</span></span><a class="reference external" href="https://docs.python.org/3/library/typing.html#typing.List" title="(in Python v3.14)"><span class="pre">List</span></a><span class="p"><span class="pre">[</span></span><a class="reference internal" href="#gfwapiclient.resources.vessels.base.models.request.VesselMatchField" title="gfwapiclient.resources.vessels.base.models.request.VesselMatchField"><span class="pre">gfwapiclient.resources.vessels.base.models.request.VesselMatchField</span></a><span class="p"><span class="pre">]</span></span><span class="p"><span class="pre">]</span></span></em><em class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'Field(...)'</span></em><a class="headerlink" href="#gfwapiclient.resources.vessels.base.models.request.VesselBaseParams.match_fields" title="Link to this definition">¶</a></dt>
+<span class="sig-name descname"><span class="pre">match_fields</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><a class="reference external" href="https://docs.python.org/3/library/typing.html#typing.Optional" title="(in Python v3.15)"><span class="pre">Optional</span></a><span class="p"><span class="pre">[</span></span><a class="reference external" href="https://docs.python.org/3/library/typing.html#typing.List" title="(in Python v3.15)"><span class="pre">List</span></a><span class="p"><span class="pre">[</span></span><a class="reference internal" href="#gfwapiclient.resources.vessels.base.models.request.VesselMatchField" title="gfwapiclient.resources.vessels.base.models.request.VesselMatchField"><span class="pre">gfwapiclient.resources.vessels.base.models.request.VesselMatchField</span></a><span class="p"><span class="pre">]</span></span><span class="p"><span class="pre">]</span></span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'Field(...)'</span></span><a class="headerlink" href="#gfwapiclient.resources.vessels.base.models.request.VesselBaseParams.match_fields" title="Link to this definition">¶</a></dt>
 <dd></dd></dl>
 
 <dl class="py attribute">
 <dt class="sig sig-object py" id="gfwapiclient.resources.vessels.base.models.request.VesselBaseParams.binary">
-<span class="sig-name descname"><span class="pre">binary</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><a class="reference external" href="https://docs.python.org/3/library/typing.html#typing.Optional" title="(in Python v3.14)"><span class="pre">Optional</span></a><span class="p"><span class="pre">[</span></span><a class="reference external" href="https://docs.python.org/3/library/functions.html#bool" title="(in Python v3.14)"><span class="pre">bool</span></a><span class="p"><span class="pre">]</span></span></em><em class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'Field(...)'</span></em><a class="headerlink" href="#gfwapiclient.resources.vessels.base.models.request.VesselBaseParams.binary" title="Link to this definition">¶</a></dt>
+<span class="sig-name descname"><span class="pre">binary</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><a class="reference external" href="https://docs.python.org/3/library/typing.html#typing.Optional" title="(in Python v3.15)"><span class="pre">Optional</span></a><span class="p"><span class="pre">[</span></span><a class="reference external" href="https://docs.python.org/3/builtins/functions.html#bool" title="(in Python v3.15)"><span class="pre">bool</span></a><span class="p"><span class="pre">]</span></span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'Field(...)'</span></span><a class="headerlink" href="#gfwapiclient.resources.vessels.base.models.request.VesselBaseParams.binary" title="Link to this definition">¶</a></dt>
 <dd></dd></dl>
 
 </dd></dl>
 
 <dl class="py class">
 <dt class="sig sig-object py" id="gfwapiclient.resources.vessels.base.models.request.VesselBaseDetailParams">
-<em class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></em><span class="sig-prename descclassname"><span class="pre">gfwapiclient.resources.vessels.base.models.request.</span></span><span class="sig-name descname"><span class="pre">VesselBaseDetailParams</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">/</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">**data:</span> <span class="pre">typing.Any</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#gfwapiclient.resources.vessels.base.models.request.VesselBaseDetailParams" title="Link to this definition">¶</a></dt>
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">gfwapiclient.resources.vessels.base.models.request.</span></span><span class="sig-name descname"><span class="pre">VesselBaseDetailParams</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">/</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">**data</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference external" href="https://docs.python.org/3/library/typing.html#typing.Any" title="(in Python v3.15)"><span class="pre">Any</span></a></span></em><span class="sig-paren">)</span><a class="headerlink" href="#gfwapiclient.resources.vessels.base.models.request.VesselBaseDetailParams" title="Link to this definition">¶</a></dt>
 <dd><p>Bases: <a class="reference internal" href="#gfwapiclient.resources.vessels.base.models.request.VesselBaseParams" title="gfwapiclient.resources.vessels.base.models.request.VesselBaseParams"><code class="xref py py-obj docutils literal notranslate"><span class="pre">gfwapiclient.resources.vessels.base.models.request.VesselBaseParams</span></code></a></p>
 <p>Base request query parameters for get vessels by IDs and get vessel by ID API endpoints.</p>
 <p>Provides common parameters for retrieving vessel details.</p>
@@ -724,12 +774,12 @@ validated to form a valid model.</p>
 <p><cite>self</cite> is explicitly positional-only to allow <cite>self</cite> as a field name.</p>
 <dl class="py attribute">
 <dt class="sig sig-object py" id="gfwapiclient.resources.vessels.base.models.request.VesselBaseDetailParams.registries_info_data">
-<span class="sig-name descname"><span class="pre">registries_info_data</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><a class="reference external" href="https://docs.python.org/3/library/typing.html#typing.Optional" title="(in Python v3.14)"><span class="pre">Optional</span></a><span class="p"><span class="pre">[</span></span><a class="reference internal" href="#gfwapiclient.resources.vessels.base.models.request.VesselRegistryInfoData" title="gfwapiclient.resources.vessels.base.models.request.VesselRegistryInfoData"><span class="pre">gfwapiclient.resources.vessels.base.models.request.VesselRegistryInfoData</span></a><span class="p"><span class="pre">]</span></span></em><em class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'Field(...)'</span></em><a class="headerlink" href="#gfwapiclient.resources.vessels.base.models.request.VesselBaseDetailParams.registries_info_data" title="Link to this definition">¶</a></dt>
+<span class="sig-name descname"><span class="pre">registries_info_data</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><a class="reference external" href="https://docs.python.org/3/library/typing.html#typing.Optional" title="(in Python v3.15)"><span class="pre">Optional</span></a><span class="p"><span class="pre">[</span></span><a class="reference internal" href="#gfwapiclient.resources.vessels.base.models.request.VesselRegistryInfoData" title="gfwapiclient.resources.vessels.base.models.request.VesselRegistryInfoData"><span class="pre">gfwapiclient.resources.vessels.base.models.request.VesselRegistryInfoData</span></a><span class="p"><span class="pre">]</span></span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'Field(...)'</span></span><a class="headerlink" href="#gfwapiclient.resources.vessels.base.models.request.VesselBaseDetailParams.registries_info_data" title="Link to this definition">¶</a></dt>
 <dd></dd></dl>
 
 <dl class="py attribute">
 <dt class="sig sig-object py" id="gfwapiclient.resources.vessels.base.models.request.VesselBaseDetailParams.includes">
-<span class="sig-name descname"><span class="pre">includes</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><a class="reference external" href="https://docs.python.org/3/library/typing.html#typing.Optional" title="(in Python v3.14)"><span class="pre">Optional</span></a><span class="p"><span class="pre">[</span></span><a class="reference external" href="https://docs.python.org/3/library/typing.html#typing.List" title="(in Python v3.14)"><span class="pre">List</span></a><span class="p"><span class="pre">[</span></span><a class="reference internal" href="#gfwapiclient.resources.vessels.base.models.request.VesselInclude" title="gfwapiclient.resources.vessels.base.models.request.VesselInclude"><span class="pre">gfwapiclient.resources.vessels.base.models.request.VesselInclude</span></a><span class="p"><span class="pre">]</span></span><span class="p"><span class="pre">]</span></span></em><em class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'Field(...)'</span></em><a class="headerlink" href="#gfwapiclient.resources.vessels.base.models.request.VesselBaseDetailParams.includes" title="Link to this definition">¶</a></dt>
+<span class="sig-name descname"><span class="pre">includes</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><a class="reference external" href="https://docs.python.org/3/library/typing.html#typing.Optional" title="(in Python v3.15)"><span class="pre">Optional</span></a><span class="p"><span class="pre">[</span></span><a class="reference external" href="https://docs.python.org/3/library/typing.html#typing.List" title="(in Python v3.15)"><span class="pre">List</span></a><span class="p"><span class="pre">[</span></span><a class="reference internal" href="#gfwapiclient.resources.vessels.base.models.request.VesselInclude" title="gfwapiclient.resources.vessels.base.models.request.VesselInclude"><span class="pre">gfwapiclient.resources.vessels.base.models.request.VesselInclude</span></a><span class="p"><span class="pre">]</span></span><span class="p"><span class="pre">]</span></span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'Field(...)'</span></span><a class="headerlink" href="#gfwapiclient.resources.vessels.base.models.request.VesselBaseDetailParams.includes" title="Link to this definition">¶</a></dt>
 <dd></dd></dl>
 
 </dd></dl>
@@ -801,6 +851,9 @@ validated to form a valid model.</p>
 <li><a class="reference internal" href="#gfwapiclient.resources.vessels.base.models.request.__all__"><code class="docutils literal notranslate"><span class="pre">__all__</span></code></a></li>
 <li><a class="reference internal" href="#gfwapiclient.resources.vessels.base.models.request.VesselDataset"><code class="docutils literal notranslate"><span class="pre">VesselDataset</span></code></a><ul>
 <li><a class="reference internal" href="#gfwapiclient.resources.vessels.base.models.request.VesselDataset.VESSEL_IDENTITY_LATEST"><code class="docutils literal notranslate"><span class="pre">VesselDataset.VESSEL_IDENTITY_LATEST</span></code></a></li>
+<li><a class="reference internal" href="#gfwapiclient.resources.vessels.base.models.request.VesselDataset.VESSEL_IDENTITY_V5_0"><code class="docutils literal notranslate"><span class="pre">VesselDataset.VESSEL_IDENTITY_V5_0</span></code></a></li>
+<li><a class="reference internal" href="#gfwapiclient.resources.vessels.base.models.request.VesselDataset.VESSEL_IDENTITY_V4_0"><code class="docutils literal notranslate"><span class="pre">VesselDataset.VESSEL_IDENTITY_V4_0</span></code></a></li>
+<li><a class="reference internal" href="#gfwapiclient.resources.vessels.base.models.request.VesselDataset.VESSEL_IDENTITY_V3_0"><code class="docutils literal notranslate"><span class="pre">VesselDataset.VESSEL_IDENTITY_V3_0</span></code></a></li>
 </ul>
 </li>
 <li><a class="reference internal" href="#gfwapiclient.resources.vessels.base.models.request.VesselRegistryInfoData"><code class="docutils literal notranslate"><span class="pre">VesselRegistryInfoData</span></code></a><ul>
@@ -844,9 +897,9 @@ validated to form a valid model.</p>
       
     </aside>
   </div>
-</div><script src="../../_static/documentation_options.js?v=9172181d"></script>
-    <script src="../../_static/doctools.js?v=9bcbadda"></script>
-    <script src="../../_static/sphinx_highlight.js?v=dc90522c"></script>
+</div><script src="../../_static/documentation_options.js?v=e0a75244"></script>
+    <script src="../../_static/doctools.js?v=fd6eb6e6"></script>
+    <script src="../../_static/sphinx_highlight.js?v=6ffebe34"></script>
     <script src="../../_static/scripts/furo.js?v=46bd48cc"></script>
     <script src="../../_static/clipboard.min.js?v=a7894cd8"></script>
     <script src="../../_static/copybutton.js?v=f281be69"></script>

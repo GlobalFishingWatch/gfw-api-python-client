@@ -6,11 +6,11 @@
 <link rel="index" title="Index" href="../../genindex.html"><link rel="search" title="Search" href="../../search.html"><link rel="next" title="gfwapiclient.__version__" href="gfwapiclient.__version__.html"><link rel="prev" title="gfwapiclient.base" href="gfwapiclient.base.html">
         <link rel="prefetch" href="../../_static/logo-primary.png" as="image">
 
-    <link rel="shortcut icon" href="../../_static/favicon.ico"><!-- Generated with Sphinx 8.2.3 and Furo 2025.09.25 -->
-        <title>gfwapiclient.base.models - Global Fishing Watch API Client documentation v1.4.0</title>
+    <link rel="shortcut icon" href="../../_static/favicon.ico"><!-- Generated with Sphinx 9.0.4 and Furo 2025.12.19 -->
+        <title>gfwapiclient.base.models - Global Fishing Watch API Client documentation v1.5.0</title>
       <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=d111a655" />
-    <link rel="stylesheet" type="text/css" href="../../_static/styles/furo.css?v=580074bf" />
-    <link rel="stylesheet" type="text/css" href="../../_static/mystnb.8ecb98da25f57f5357bf6f572d296f466b2cfe2517ffebfabe82451661e28f02.css" />
+    <link rel="stylesheet" type="text/css" href="../../_static/styles/furo.css?v=7bdb33bb" />
+    <link rel="stylesheet" type="text/css" href="../../_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
     <link rel="stylesheet" type="text/css" href="../../_static/copybutton.css?v=76b2166b" />
     <link rel="stylesheet" type="text/css" href="../../_static/tabs.css?v=4c969af8" />
     <link rel="stylesheet" type="text/css" href="../../_static/styles/furo-extensions.css?v=8dab3a3b" />
@@ -165,7 +165,7 @@
       </label>
     </div>
     <div class="header-center">
-      <a href="../../index.html"><div class="brand">Global Fishing Watch API Client documentation v1.4.0</div></a>
+      <a href="../../index.html"><div class="brand">Global Fishing Watch API Client documentation v1.5.0</div></a>
     </div>
     <div class="header-right">
       <div class="theme-toggle-container theme-toggle-header">
@@ -456,17 +456,20 @@
 </li>
 </ul>
 </li>
+<li class="toctree-l1"><a class="reference external" href="https://github.com/GlobalFishingWatch/gfw-api-python-client/releases">Releases</a></li>
+<li class="toctree-l1"><a class="reference external" href="https://pypi.org/project/gfw-api-python-client/">PyPI</a></li>
+<li class="toctree-l1"><a class="reference external" href="https://anaconda.org/conda-forge/gfw-api-python-client">Conda</a></li>
 <li class="toctree-l1"><a class="reference external" href="https://github.com/GlobalFishingWatch/gfw-api-python-client">GitHub</a></li>
 </ul>
 <p class="caption" role="heading"><span class="caption-text">Useful Links</span></p>
 <ul>
 <li class="toctree-l1"><a class="reference external" href="https://globalfishingwatch.org/">Website</a></li>
 <li class="toctree-l1"><a class="reference external" href="https://globalfishingwatch.org/our-apis/">Our APIs</a></li>
-<li class="toctree-l1"><a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation#api-dataset">Datasets</a></li>
-<li class="toctree-l1"><a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation#data-caveat">Data Caveats</a></li>
-<li class="toctree-l1"><a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation#terms-of-use">Terms of Use</a></li>
+<li class="toctree-l1"><a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/key-concepts#api-dataset">Datasets</a></li>
+<li class="toctree-l1"><a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/data-caveats">Data Caveats</a></li>
+<li class="toctree-l1"><a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/docs/license-rate-limits#terms-of-use">Terms of Use</a></li>
 <li class="toctree-l1"><a class="reference external" href="https://globalfishingwatch.org/help-faqs/">FAQs</a></li>
-<li class="toctree-l1"><a class="reference external" href="https://globalfishingwatch.github.io/gfwr/">R package</a></li>
+<li class="toctree-l1"><a class="reference external" href="https://github.com/GlobalFishingWatch/gfwr">R package</a></li>
 </ul>
 
 </div>
@@ -518,6 +521,21 @@
 <tr class="row-odd"><td><p><a class="reference internal" href="#gfwapiclient.base.models.BaseModel" title="gfwapiclient.base.models.BaseModel"><code class="xref py py-obj docutils literal notranslate"><span class="pre">BaseModel</span></code></a></p></td>
 <td><p>Base model for domain data models.</p></td>
 </tr>
+<tr class="row-even"><td><p><a class="reference internal" href="#gfwapiclient.base.models.RegionDataset" title="gfwapiclient.base.models.RegionDataset"><code class="xref py py-obj docutils literal notranslate"><span class="pre">RegionDataset</span></code></a></p></td>
+<td><p>Regions API dataset.</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="#gfwapiclient.base.models.Region" title="gfwapiclient.base.models.Region"><code class="xref py py-obj docutils literal notranslate"><span class="pre">Region</span></code></a></p></td>
+<td><p>Region of interest.</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="#gfwapiclient.base.models.OnInvalid" title="gfwapiclient.base.models.OnInvalid"><code class="xref py py-obj docutils literal notranslate"><span class="pre">OnInvalid</span></code></a></p></td>
+<td><p>Error handling strategy.</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="#gfwapiclient.base.models.SupportsGeoJsonInterface" title="gfwapiclient.base.models.SupportsGeoJsonInterface"><code class="xref py py-obj docutils literal notranslate"><span class="pre">SupportsGeoJsonInterface</span></code></a></p></td>
+<td><p>Protocol for objects exposing a GeoJSON interface.</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="#gfwapiclient.base.models.GeoJson" title="gfwapiclient.base.models.GeoJson"><code class="xref py py-obj docutils literal notranslate"><span class="pre">GeoJson</span></code></a></p></td>
+<td><p>Custom GeoJSON-compatible region (or area) of interest.</p></td>
+</tr>
 </tbody>
 </table>
 </div>
@@ -538,12 +556,12 @@
 <h3>API<a class="headerlink" href="#api" title="Link to this heading">¶</a></h3>
 <dl class="py data">
 <dt class="sig sig-object py" id="gfwapiclient.base.models.__all__">
-<span class="sig-prename descclassname"><span class="pre">gfwapiclient.base.models.</span></span><span class="sig-name descname"><span class="pre">__all__</span></span><em class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">['BaseModel']</span></em><a class="headerlink" href="#gfwapiclient.base.models.__all__" title="Link to this definition">¶</a></dt>
+<span class="sig-prename descclassname"><span class="pre">gfwapiclient.base.models.</span></span><span class="sig-name descname"><span class="pre">__all__</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">['BaseModel',</span> <span class="pre">'GeoJson',</span> <span class="pre">'Geometry',</span> <span class="pre">'OnInvalid',</span> <span class="pre">'Region',</span> <span class="pre">'RegionDataset']</span></span><a class="headerlink" href="#gfwapiclient.base.models.__all__" title="Link to this definition">¶</a></dt>
 <dd></dd></dl>
 
 <dl class="py class">
 <dt class="sig sig-object py" id="gfwapiclient.base.models.BaseModel">
-<em class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></em><span class="sig-prename descclassname"><span class="pre">gfwapiclient.base.models.</span></span><span class="sig-name descname"><span class="pre">BaseModel</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">/</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">**data:</span> <span class="pre">typing.Any</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#gfwapiclient.base.models.BaseModel" title="Link to this definition">¶</a></dt>
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">gfwapiclient.base.models.</span></span><span class="sig-name descname"><span class="pre">BaseModel</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">/</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">**data</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference external" href="https://docs.python.org/3/library/typing.html#typing.Any" title="(in Python v3.15)"><span class="pre">Any</span></a></span></em><span class="sig-paren">)</span><a class="headerlink" href="#gfwapiclient.base.models.BaseModel" title="Link to this definition">¶</a></dt>
 <dd><p>Bases: <code class="xref py py-obj docutils literal notranslate"><span class="pre">pydantic.BaseModel</span></code></p>
 <p>Base model for domain data models.</p>
 <p>This class extends <cite>pydantic.BaseModel</cite> to:</p>
@@ -579,8 +597,386 @@ validated to form a valid model.</p>
 <p><cite>self</cite> is explicitly positional-only to allow <cite>self</cite> as a field name.</p>
 <dl class="py attribute">
 <dt class="sig sig-object py" id="gfwapiclient.base.models.BaseModel.model_config">
-<span class="sig-name descname"><span class="pre">model_config</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><a class="reference external" href="https://docs.python.org/3/library/typing.html#typing.ClassVar" title="(in Python v3.14)"><span class="pre">ClassVar</span></a><span class="p"><span class="pre">[</span></span><span class="pre">pydantic.ConfigDict</span><span class="p"><span class="pre">]</span></span></em><em class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'ConfigDict(...)'</span></em><a class="headerlink" href="#gfwapiclient.base.models.BaseModel.model_config" title="Link to this definition">¶</a></dt>
+<span class="sig-name descname"><span class="pre">model_config</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><a class="reference external" href="https://docs.python.org/3/library/typing.html#typing.ClassVar" title="(in Python v3.15)"><span class="pre">ClassVar</span></a><span class="p"><span class="pre">[</span></span><span class="pre">pydantic.ConfigDict</span><span class="p"><span class="pre">]</span></span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'ConfigDict(...)'</span></span><a class="headerlink" href="#gfwapiclient.base.models.BaseModel.model_config" title="Link to this definition">¶</a></dt>
 <dd></dd></dl>
+
+</dd></dl>
+
+<dl class="py class">
+<dt class="sig sig-object py" id="gfwapiclient.base.models.RegionDataset">
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">gfwapiclient.base.models.</span></span><span class="sig-name descname"><span class="pre">RegionDataset</span></span><a class="headerlink" href="#gfwapiclient.base.models.RegionDataset" title="Link to this definition">¶</a></dt>
+<dd><p>Bases: <a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><code class="xref py py-obj docutils literal notranslate"><span class="pre">str</span></code></a>, <a class="reference external" href="https://docs.python.org/3/library/enum.html#enum.Enum" title="(in Python v3.15)"><code class="xref py py-obj docutils literal notranslate"><span class="pre">enum.Enum</span></code></a></p>
+<p>Regions API dataset.</p>
+<p>For more details on the Regions API supported datasets, please refer
+to the official Global Fishing Watch API documentation:</p>
+<p>See: <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/reference-data#regions">https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/reference-data#regions</a></p>
+<p>See: <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/docs/v3/datasets/regions">https://globalfishingwatch.org/our-apis/documentation/docs/v3/datasets/regions</a></p>
+<dl class="simple">
+<dt>Attributes:</dt><dd><dl class="simple">
+<dt>PUBLIC_EEZ_AREAS (str):</dt><dd><p>Exclusive Economic Zone (EEZ) regions dataset.</p>
+</dd>
+<dt>PUBLIC_MPA_ALL (str):</dt><dd><p>Marine Protected Area (MPA) regions dataset.</p>
+</dd>
+<dt>PUBLIC_RFMO (str):</dt><dd><p>Regional Fisheries Management Organization (RFMO) regions dataset.</p>
+</dd>
+</dl>
+</dd>
+</dl>
+<p class="rubric">Initialization</p>
+<p>Initialize self.  See help(type(self)) for accurate signature.</p>
+<dl class="py attribute">
+<dt class="sig sig-object py" id="gfwapiclient.base.models.RegionDataset.PUBLIC_EEZ_AREAS">
+<span class="sig-name descname"><span class="pre">PUBLIC_EEZ_AREAS</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'public-eez-areas'</span></span><a class="headerlink" href="#gfwapiclient.base.models.RegionDataset.PUBLIC_EEZ_AREAS" title="Link to this definition">¶</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="gfwapiclient.base.models.RegionDataset.PUBLIC_MPA_ALL">
+<span class="sig-name descname"><span class="pre">PUBLIC_MPA_ALL</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'public-mpa-all'</span></span><a class="headerlink" href="#gfwapiclient.base.models.RegionDataset.PUBLIC_MPA_ALL" title="Link to this definition">¶</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="gfwapiclient.base.models.RegionDataset.PUBLIC_RFMO">
+<span class="sig-name descname"><span class="pre">PUBLIC_RFMO</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'public-rfmo'</span></span><a class="headerlink" href="#gfwapiclient.base.models.RegionDataset.PUBLIC_RFMO" title="Link to this definition">¶</a></dt>
+<dd></dd></dl>
+
+</dd></dl>
+
+<dl class="py class">
+<dt class="sig sig-object py" id="gfwapiclient.base.models.Region">
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">gfwapiclient.base.models.</span></span><span class="sig-name descname"><span class="pre">Region</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">/</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">**data</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference external" href="https://docs.python.org/3/library/typing.html#typing.Any" title="(in Python v3.15)"><span class="pre">Any</span></a></span></em><span class="sig-paren">)</span><a class="headerlink" href="#gfwapiclient.base.models.Region" title="Link to this definition">¶</a></dt>
+<dd><p>Bases: <a class="reference internal" href="#gfwapiclient.base.models.BaseModel" title="gfwapiclient.base.models.BaseModel"><code class="xref py py-obj docutils literal notranslate"><span class="pre">gfwapiclient.base.models.BaseModel</span></code></a></p>
+<p>Region of interest.</p>
+<p>Represents a predefined geographic region (or area) of interest supported by
+the Global Fishing Watch APIs, including:</p>
+<ul class="simple">
+<li><p>Exclusive Economic Zones (EEZ)</p></li>
+<li><p>Marine Protected Areas (MPA)</p></li>
+<li><p>Regional Fisheries Management Organizations (RFMO)</p></li>
+</ul>
+<p>The predefined region (or area) of interest are used in other
+Global Fishing Watch API endpoints when:</p>
+<ul class="simple">
+<li><p>Create a report of a specified region.</p></li>
+</ul>
+<p>See: <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/docs/v3/4wings/report">https://globalfishingwatch.org/our-apis/documentation/docs/v3/4wings/report</a></p>
+<ul class="simple">
+<li><p>Get All Events:</p></li>
+</ul>
+<p>See: <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/docs/v3/events/get-all-events">https://globalfishingwatch.org/our-apis/documentation/docs/v3/events/get-all-events</a></p>
+<ul class="simple">
+<li><p>Create a Bulk Report.</p></li>
+</ul>
+<p>See <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/docs/v3/bulk-download/create-bulk-report">https://globalfishingwatch.org/our-apis/documentation/docs/v3/bulk-download/create-bulk-report</a></p>
+<p>For more details on the predefined region (or area) of interest, please refer
+to the official Global Fishing Watch API documentation:</p>
+<p>See: <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/reference-data#regions">https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/reference-data#regions</a></p>
+<p>See: <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/docs/v3/datasets/regions">https://globalfishingwatch.org/our-apis/documentation/docs/v3/datasets/regions</a></p>
+<p>For more details on the predefined region (or area) of interest data caveats,
+please refer to the official Global Fishing Watch API documentation:</p>
+<p>See: <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/data-caveats#exclusive-economic-zone-boundaries-definition">https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/data-caveats#exclusive-economic-zone-boundaries-definition</a></p>
+<p>See: <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/data-caveats#marine-protected-area-boundaries-definition">https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/data-caveats#marine-protected-area-boundaries-definition</a></p>
+<p>See: <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/data-caveats#what-does-it-mean-if-an-event-is-within-a-specific-geographic-area-such-as-an-eezmpa-or-rfmo">https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/data-caveats#what-does-it-mean-if-an-event-is-within-a-specific-geographic-area-such-as-an-eezmpa-or-rfmo</a></p>
+<p>See: <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/data-caveats#how-does-gfw-calculate-that-an-event-has-a-publicly-listed-authorization">https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/data-caveats#how-does-gfw-calculate-that-an-event-has-a-publicly-listed-authorization</a></p>
+<p>See: <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/data-caveats#insights-api---rfmo-iuu-vessel-list">https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/data-caveats#insights-api—rfmo-iuu-vessel-list</a></p>
+<p>See: <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/data-caveats#exclusive-economic-zone-boundaries-definitions">https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/data-caveats#exclusive-economic-zone-boundaries-definitions</a></p>
+<p>See: <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/data-caveats#marine-protected-area-boundaries-definition-1">https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/data-caveats#marine-protected-area-boundaries-definition-1</a></p>
+<dl class="simple">
+<dt>Attributes:</dt><dd><dl class="simple">
+<dt>dataset (Optional[RegionDataset]):</dt><dd><p>Dataset name (or ID) containing the region of interest (e.g.,
+<cite>“public-eez-areas”</cite>).</p>
+</dd>
+<dt>id (Optional[str]):</dt><dd><p>Unique identifier (ID) for the region of interest (e.g., <cite>“8466”</cite>).</p>
+</dd>
+</dl>
+</dd>
+</dl>
+<p class="rubric">Initialization</p>
+<p>Create a new model by parsing and validating input data from keyword arguments.</p>
+<p>Raises [<cite>ValidationError</cite>][pydantic_core.ValidationError] if the input data cannot be
+validated to form a valid model.</p>
+<p><cite>self</cite> is explicitly positional-only to allow <cite>self</cite> as a field name.</p>
+<dl class="py attribute">
+<dt class="sig sig-object py" id="gfwapiclient.base.models.Region.dataset">
+<span class="sig-name descname"><span class="pre">dataset</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><a class="reference external" href="https://docs.python.org/3/library/typing.html#typing.Optional" title="(in Python v3.15)"><span class="pre">Optional</span></a><span class="p"><span class="pre">[</span></span><a class="reference internal" href="#gfwapiclient.base.models.RegionDataset" title="gfwapiclient.base.models.RegionDataset"><span class="pre">gfwapiclient.base.models.RegionDataset</span></a><span class="p"><span class="pre">]</span></span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'Field(...)'</span></span><a class="headerlink" href="#gfwapiclient.base.models.Region.dataset" title="Link to this definition">¶</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="gfwapiclient.base.models.Region.id">
+<span class="sig-name descname"><span class="pre">id</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><a class="reference external" href="https://docs.python.org/3/library/typing.html#typing.Optional" title="(in Python v3.15)"><span class="pre">Optional</span></a><span class="p"><span class="pre">[</span></span><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><span class="pre">str</span></a><span class="p"><span class="pre">]</span></span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'Field(...)'</span></span><a class="headerlink" href="#gfwapiclient.base.models.Region.id" title="Link to this definition">¶</a></dt>
+<dd></dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="gfwapiclient.base.models.Region.normalize_id">
+<span class="property"><span class="k"><span class="pre">classmethod</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">normalize_id</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">value</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference external" href="https://docs.python.org/3/library/typing.html#typing.Any" title="(in Python v3.15)"><span class="pre">Any</span></a></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><a class="reference external" href="https://docs.python.org/3/library/typing.html#typing.Optional" title="(in Python v3.15)"><span class="pre">Optional</span></a><span class="p"><span class="pre">[</span></span><a class="reference external" href="https://docs.python.org/3/library/typing.html#typing.Any" title="(in Python v3.15)"><span class="pre">Any</span></a><span class="p"><span class="pre">]</span></span></span></span><a class="headerlink" href="#gfwapiclient.base.models.Region.normalize_id" title="Link to this definition">¶</a></dt>
+<dd><p>Normalize the region identifier (ID) to a string.</p>
+<p>Ensures the <cite>id</cite> field is consistently represented as a string.
+Empty or whitespace-only values are normalized to <cite>None</cite>.</p>
+<dl class="simple">
+<dt>Args:</dt><dd><dl class="simple">
+<dt>value (Any):</dt><dd><p>The raw region <cite>id</cite> value to validate.</p>
+</dd>
+</dl>
+</dd>
+<dt>Returns:</dt><dd><dl class="simple">
+<dt>Optional[Any]:</dt><dd><p>The normalized region string <cite>id</cite>, or <cite>None</cite> if the value
+is empty or missing.</p>
+</dd>
+</dl>
+</dd>
+</dl>
+</dd></dl>
+
+</dd></dl>
+
+<dl class="py class">
+<dt class="sig sig-object py" id="gfwapiclient.base.models.OnInvalid">
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">gfwapiclient.base.models.</span></span><span class="sig-name descname"><span class="pre">OnInvalid</span></span><a class="headerlink" href="#gfwapiclient.base.models.OnInvalid" title="Link to this definition">¶</a></dt>
+<dd><p>Bases: <a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><code class="xref py py-obj docutils literal notranslate"><span class="pre">str</span></code></a>, <a class="reference external" href="https://docs.python.org/3/library/enum.html#enum.Enum" title="(in Python v3.15)"><code class="xref py py-obj docutils literal notranslate"><span class="pre">enum.Enum</span></code></a></p>
+<p>Error handling strategy.</p>
+<dl class="simple">
+<dt>Attributes:</dt><dd><dl class="simple">
+<dt>RAISE (str):</dt><dd><p>Raise the underlying exception immediately.</p>
+</dd>
+<dt>IGNORE (str):</dt><dd><p>Suppress the underlying exception and return <cite>None</cite>.</p>
+</dd>
+</dl>
+</dd>
+</dl>
+<p class="rubric">Initialization</p>
+<p>Initialize self.  See help(type(self)) for accurate signature.</p>
+<dl class="py attribute">
+<dt class="sig sig-object py" id="gfwapiclient.base.models.OnInvalid.RAISE">
+<span class="sig-name descname"><span class="pre">RAISE</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'raise'</span></span><a class="headerlink" href="#gfwapiclient.base.models.OnInvalid.RAISE" title="Link to this definition">¶</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="gfwapiclient.base.models.OnInvalid.IGNORE">
+<span class="sig-name descname"><span class="pre">IGNORE</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'ignore'</span></span><a class="headerlink" href="#gfwapiclient.base.models.OnInvalid.IGNORE" title="Link to this definition">¶</a></dt>
+<dd></dd></dl>
+
+</dd></dl>
+
+<dl class="py class">
+<dt class="sig sig-object py" id="gfwapiclient.base.models.SupportsGeoJsonInterface">
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">gfwapiclient.base.models.</span></span><span class="sig-name descname"><span class="pre">SupportsGeoJsonInterface</span></span><a class="headerlink" href="#gfwapiclient.base.models.SupportsGeoJsonInterface" title="Link to this definition">¶</a></dt>
+<dd><p>Bases: <a class="reference external" href="https://docs.python.org/3/library/typing.html#typing.Protocol" title="(in Python v3.15)"><code class="xref py py-obj docutils literal notranslate"><span class="pre">typing.Protocol</span></code></a></p>
+<p>Protocol for objects exposing a GeoJSON interface.</p>
+<p>For more details on <cite>GeoJSON</cite> and <cite>__geo_interface__</cite>, please refer
+to the official documentations:</p>
+<p>See: <a class="reference external" href="https://geojson.org/">https://geojson.org/</a></p>
+<p>See: <a class="reference external" href="https://gist.github.com/sgillies/2217756">https://gist.github.com/sgillies/2217756</a></p>
+<dl class="py property">
+<dt class="sig sig-object py" id="gfwapiclient.base.models.SupportsGeoJsonInterface.__geo_interface__">
+<span class="property"><span class="k"><span class="pre">property</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">__geo_interface__</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><a class="reference external" href="https://docs.python.org/3/library/typing.html#typing.Dict" title="(in Python v3.15)"><span class="pre">Dict</span></a><span class="p"><span class="pre">[</span></span><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><span class="pre">str</span></a><span class="p"><span class="pre">,</span></span><span class="w"> </span><a class="reference external" href="https://docs.python.org/3/library/typing.html#typing.Any" title="(in Python v3.15)"><span class="pre">Any</span></a><span class="p"><span class="pre">]</span></span></span><a class="headerlink" href="#gfwapiclient.base.models.SupportsGeoJsonInterface.__geo_interface__" title="Link to this definition">¶</a></dt>
+<dd></dd></dl>
+
+</dd></dl>
+
+<dl class="py class">
+<dt class="sig sig-object py" id="gfwapiclient.base.models.GeoJson">
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">gfwapiclient.base.models.</span></span><span class="sig-name descname"><span class="pre">GeoJson</span></span><a class="headerlink" href="#gfwapiclient.base.models.GeoJson" title="Link to this definition">¶</a></dt>
+<dd><p>Bases: <code class="xref py py-obj docutils literal notranslate"><span class="pre">geojson_pydantic.features.FeatureCollection</span></code>[<code class="xref py py-obj docutils literal notranslate"><span class="pre">geojson_pydantic.features.Feature</span></code>[<code class="xref py py-obj docutils literal notranslate"><span class="pre">geojson_pydantic.geometries.Geometry</span></code>, <a class="reference external" href="https://docs.python.org/3/library/typing.html#typing.Union" title="(in Python v3.15)"><code class="xref py py-obj docutils literal notranslate"><span class="pre">typing.Union</span></code></a>[<a class="reference external" href="https://docs.python.org/3/library/typing.html#typing.Dict" title="(in Python v3.15)"><code class="xref py py-obj docutils literal notranslate"><span class="pre">typing.Dict</span></code></a>[<a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><code class="xref py py-obj docutils literal notranslate"><span class="pre">str</span></code></a>, <a class="reference external" href="https://docs.python.org/3/library/typing.html#typing.Any" title="(in Python v3.15)"><code class="xref py py-obj docutils literal notranslate"><span class="pre">typing.Any</span></code></a>], <a class="reference internal" href="#gfwapiclient.base.models.BaseModel" title="gfwapiclient.base.models.BaseModel"><code class="xref py py-obj docutils literal notranslate"><span class="pre">gfwapiclient.base.models.BaseModel</span></code></a>]]]</p>
+<p>Custom GeoJSON-compatible region (or area) of interest.</p>
+<p>Represents a GeoJSON-compatible custom geographic region (or area) of interest
+supported by the Global Fishing Watch APIs.</p>
+<p>The GeoJSON-compatible custom geographic regions (areas of interest) are used
+in other Global Fishing Watch API endpoints when:</p>
+<ul class="simple">
+<li><p>Create a report of a specified region.</p></li>
+</ul>
+<p>See: <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/docs/v3/4wings/report">https://globalfishingwatch.org/our-apis/documentation/docs/v3/4wings/report</a></p>
+<ul class="simple">
+<li><p>Get All Events:</p></li>
+</ul>
+<p>See: <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/docs/v3/events/get-all-events">https://globalfishingwatch.org/our-apis/documentation/docs/v3/events/get-all-events</a></p>
+<ul class="simple">
+<li><p>Create a Bulk Report.</p></li>
+</ul>
+<p>See <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/docs/v3/bulk-download/create-bulk-report">https://globalfishingwatch.org/our-apis/documentation/docs/v3/bulk-download/create-bulk-report</a></p>
+<p>For more details on <cite>GeoJSON</cite> and <cite>__geo_interface__</cite>, please refer
+to the official documentations:</p>
+<p>See: <a class="reference external" href="https://geojson.org/">https://geojson.org/</a></p>
+<p>See: <a class="reference external" href="https://gist.github.com/sgillies/2217756">https://gist.github.com/sgillies/2217756</a></p>
+<dl class="simple">
+<dt>Attributes:</dt><dd><dl class="simple">
+<dt>type (Literal[“FeatureCollection”]):</dt><dd><p>The GeoJSON object type. Always set to <cite>“FeatureCollection”</cite>.</p>
+</dd>
+<dt>features (List[Feature[Geometry, Union[Dict[str, Any], BaseModel]]]):</dt><dd><p>A list of GeoJSON Feature objects contained in this collection.
+Each feature consists of a geometry object and an optional
+properties object.</p>
+</dd>
+</dl>
+</dd>
+</dl>
+<dl class="py attribute">
+<dt class="sig sig-object py" id="gfwapiclient.base.models.GeoJson._file_path_adapter">
+<span class="sig-name descname"><span class="pre">_file_path_adapter</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><a class="reference external" href="https://docs.python.org/3/library/typing.html#typing.ClassVar" title="(in Python v3.15)"><span class="pre">ClassVar</span></a><span class="p"><span class="pre">[</span></span><a class="reference external" href="https://docs.python.org/3/library/typing.html#typing.Optional" title="(in Python v3.15)"><span class="pre">Optional</span></a><span class="p"><span class="pre">[</span></span><span class="pre">pydantic.TypeAdapter</span><span class="p"><span class="pre">[</span></span><span class="pre">pydantic.FilePath</span><span class="p"><span class="pre">]</span></span><span class="p"><span class="pre">]</span></span><span class="p"><span class="pre">]</span></span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">None</span></span><a class="headerlink" href="#gfwapiclient.base.models.GeoJson._file_path_adapter" title="Link to this definition">¶</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="gfwapiclient.base.models.GeoJson._json_dict_adapter">
+<span class="sig-name descname"><span class="pre">_json_dict_adapter</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><a class="reference external" href="https://docs.python.org/3/library/typing.html#typing.ClassVar" title="(in Python v3.15)"><span class="pre">ClassVar</span></a><span class="p"><span class="pre">[</span></span><a class="reference external" href="https://docs.python.org/3/library/typing.html#typing.Optional" title="(in Python v3.15)"><span class="pre">Optional</span></a><span class="p"><span class="pre">[</span></span><span class="pre">pydantic.TypeAdapter</span><span class="p"><span class="pre">[</span></span><span class="pre">pydantic.Json</span><span class="p"><span class="pre">[</span></span><a class="reference external" href="https://docs.python.org/3/library/typing.html#typing.Dict" title="(in Python v3.15)"><span class="pre">Dict</span></a><span class="p"><span class="pre">[</span></span><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><span class="pre">str</span></a><span class="p"><span class="pre">,</span></span><span class="w"> </span><a class="reference external" href="https://docs.python.org/3/library/typing.html#typing.Any" title="(in Python v3.15)"><span class="pre">Any</span></a><span class="p"><span class="pre">]</span></span><span class="p"><span class="pre">]</span></span><span class="p"><span class="pre">]</span></span><span class="p"><span class="pre">]</span></span><span class="p"><span class="pre">]</span></span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">None</span></span><a class="headerlink" href="#gfwapiclient.base.models.GeoJson._json_dict_adapter" title="Link to this definition">¶</a></dt>
+<dd></dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="gfwapiclient.base.models.GeoJson.to_geometry">
+<span class="sig-name descname"><span class="pre">to_geometry</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">geojson_pydantic.geometries.Geometry</span></span></span><a class="headerlink" href="#gfwapiclient.base.models.GeoJson.to_geometry" title="Link to this definition">¶</a></dt>
+<dd><p>Convert a <cite>GeoJson</cite> object into into a single or collection of geometry.</p>
+<p>This method extracts and aggregates all geometries contained within the
+features of <cite>GeoJson</cite> object. The resulting <cite>Geometry</cite> represents the
+union of all geometries contained in the <cite>GeoJson</cite>:</p>
+<ul class="simple">
+<li><p>Multiple features are converted into a <cite>GeometryCollection</cite>.</p></li>
+<li><p>Individual features return their geometry directly i.e., <cite>Point</cite>,</p></li>
+</ul>
+<p><cite>MultiPoint</cite>, <cite>LineString</cite>, <cite>MultiLineString</cite>, <cite>Polygon</cite>, or <cite>MultiPolygon</cite>.
+- Features without geometries (<cite>geometry=None</cite>) are ignored.</p>
+<dl class="simple">
+<dt>Returns:</dt><dd><dl class="simple">
+<dt>Geometry:</dt><dd><p>A single or collection of geometry representing all geometries contained in the <cite>GeoJson</cite> object.</p>
+</dd>
+</dl>
+</dd>
+<dt>Raises:</dt><dd><dl class="simple">
+<dt>ValueError:</dt><dd><p>If the <cite>GeoJson</cite> object contains no valid geometries.</p>
+</dd>
+</dl>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="gfwapiclient.base.models.GeoJson.normalize_geojson">
+<span class="property"><span class="k"><span class="pre">classmethod</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">normalize_geojson</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">value</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference external" href="https://docs.python.org/3/library/typing.html#typing.Any" title="(in Python v3.15)"><span class="pre">Any</span></a></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><a class="reference external" href="https://docs.python.org/3/library/typing.html#typing.Optional" title="(in Python v3.15)"><span class="pre">Optional</span></a><span class="p"><span class="pre">[</span></span><a class="reference external" href="https://docs.python.org/3/library/typing.html#typing.Any" title="(in Python v3.15)"><span class="pre">Any</span></a><span class="p"><span class="pre">]</span></span></span></span><a class="headerlink" href="#gfwapiclient.base.models.GeoJson.normalize_geojson" title="Link to this definition">¶</a></dt>
+<dd><p>Normalize arbitrary input into a GeoJSON FeatureCollection.</p>
+<p>Converts different forms of GeoJSON-compatible input into a standard
+FeatureCollection format, which is the internal representation used by
+<cite>GeoJson</cite>.</p>
+<dl class="simple">
+<dt>Args:</dt><dd><dl class="simple">
+<dt>value (Any):</dt><dd><p>The value to normalize.</p>
+</dd>
+</dl>
+</dd>
+<dt>Returns:</dt><dd><dl class="simple">
+<dt>Optional[Any]:</dt><dd><p>The normalized GeoJSON FeatureCollection, otherwise the input
+is returned as-is.</p>
+</dd>
+</dl>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="gfwapiclient.base.models.GeoJson.from_file_or_geojson">
+<span class="property"><span class="k"><span class="pre">classmethod</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">from_file_or_geojson</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">source</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference external" href="https://docs.python.org/3/library/typing.html#typing.Union" title="(in Python v3.15)"><span class="pre">Union</span></a><span class="p"><span class="pre">[</span></span><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><span class="pre">str</span></a><span class="p"><span class="pre">,</span></span><span class="w"> </span><a class="reference external" href="https://docs.python.org/3/library/pathlib.html#pathlib.Path" title="(in Python v3.15)"><span class="pre">pathlib.Path</span></a><span class="p"><span class="pre">,</span></span><span class="w"> </span><a class="reference external" href="https://docs.python.org/3/library/typing.html#typing.Dict" title="(in Python v3.15)"><span class="pre">Dict</span></a><span class="p"><span class="pre">[</span></span><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><span class="pre">str</span></a><span class="p"><span class="pre">,</span></span><span class="w"> </span><a class="reference external" href="https://docs.python.org/3/library/typing.html#typing.Any" title="(in Python v3.15)"><span class="pre">Any</span></a><span class="p"><span class="pre">]</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><a class="reference internal" href="#gfwapiclient.base.models.SupportsGeoJsonInterface" title="gfwapiclient.base.models.SupportsGeoJsonInterface"><span class="pre">gfwapiclient.base.models.SupportsGeoJsonInterface</span></a><span class="p"><span class="pre">]</span></span></span></em>, <em class="sig-param"><span class="o"><span class="pre">**</span></span><span class="n"><span class="pre">kwargs</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference external" href="https://docs.python.org/3/library/typing.html#typing.Any" title="(in Python v3.15)"><span class="pre">Any</span></a></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><a class="reference external" href="https://docs.python.org/3/library/typing.html#typing.Self" title="(in Python v3.15)"><span class="pre">Self</span></a></span></span><a class="headerlink" href="#gfwapiclient.base.models.GeoJson.from_file_or_geojson" title="Link to this definition">¶</a></dt>
+<dd><p>Create a <cite>GeoJson</cite> instance from a spatial data source.</p>
+<p>Reads a spatial file (e.g., GeoJSON, Shapefile, etc.), GeoJSON-string,
+GeoJSON-dictionary, GeoDataFrame, or an object implementing <cite>__geo_interface__</cite>
+and converts it into a <cite>GeoJson</cite> instance.</p>
+<p>For more details on <cite>GeoJSON</cite> and <cite>__geo_interface__</cite>, please refer
+to the official documentations:</p>
+<p>See: <a class="reference external" href="https://geojson.org/">https://geojson.org/</a></p>
+<p>See: <a class="reference external" href="https://gist.github.com/sgillies/2217756">https://gist.github.com/sgillies/2217756</a></p>
+<p>When <cite>source</cite> is a filesystem path, the file is read using <cite>geopandas.read_file</cite>.</p>
+<p>Supported formats depend on the underlying GDAL installation,
+commonly including:</p>
+<ul class="simple">
+<li><p>GeoJSON (.geojson, .json)</p></li>
+<li><p>ESRI Shapefile (.shp)</p></li>
+<li><p>GeoPackage (.gpkg)</p></li>
+<li><p>FlatGeobuf (.fgb)</p></li>
+<li><p>KML / KMZ (if enabled)</p></li>
+<li><p>many additional OGR-supported formats</p></li>
+</ul>
+<p>See: <a class="reference external" href="https://geopandas.org/en/stable/docs/reference/api/geopandas.read_file.html">https://geopandas.org/en/stable/docs/reference/api/geopandas.read_file.html</a></p>
+<p>See: <a class="reference external" href="https://gdal.org/drivers/vector/index.html">https://gdal.org/drivers/vector/index.html</a></p>
+<p>A properly configured GDAL installation is required.</p>
+<dl>
+<dt>Args:</dt><dd><dl>
+<dt>source (Union[str, Path, Dict[str, Any], SupportsGeoJsonInterface]):</dt><dd><p>Spatial input source.</p>
+<p>Path to a spatial file (e.g., GeoJSON, Shapefile, etc.).
+Example: <cite>“path/to/your/spatial/file.shp”</cite> or
+<cite>“path/to/your/spatial/file.json”</cite>.</p>
+<p>GeoJSON-compatible object provided as a JSON-string, Python dictionary,
+<cite>geopandas.GeoDataFrame</cite>, <cite>shapely</cite>, or an object implementing
+<cite>__geo_interface__</cite>.
+Example: <cite>‘{“type”: “Polygon”, “coordinates”: […]}’</cite> or
+<cite>{“type”: “Polygon”, “coordinates”: […]}</cite>.</p>
+</dd>
+<dt><a href="#id1"><span class="problematic" id="id2">**</span></a>kwargs (Dict[str, Any]):</dt><dd><p>Additional keyword arguments passed to <cite>geopandas.read_file()</cite>
+when reading from a file.</p>
+</dd>
+</dl>
+</dd>
+<dt>Returns:</dt><dd><dl class="simple">
+<dt>GeoJson:</dt><dd><p>A fully populated <cite>GeoJson</cite> instance.</p>
+</dd>
+</dl>
+</dd>
+<dt>Raises:</dt><dd><dl class="simple">
+<dt>ValueError:</dt><dd><p>If the source cannot be interpreted as a valid spatial input source.</p>
+</dd>
+<dt>ValidationError:</dt><dd><p>If <cite>GeoJson</cite> validation fails.</p>
+</dd>
+</dl>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="gfwapiclient.base.models.GeoJson.parse_file_path">
+<span class="property"><span class="k"><span class="pre">classmethod</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">parse_file_path</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">value</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><span class="pre">str</span></a></span></em>, <em class="sig-param"><span class="n"><span class="pre">on_invalid</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="#gfwapiclient.base.models.OnInvalid" title="gfwapiclient.base.models.OnInvalid"><span class="pre">gfwapiclient.base.models.OnInvalid</span></a></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">OnInvalid.IGNORE</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><a class="reference external" href="https://docs.python.org/3/library/typing.html#typing.Optional" title="(in Python v3.15)"><span class="pre">Optional</span></a><span class="p"><span class="pre">[</span></span><a class="reference external" href="https://docs.python.org/3/library/pathlib.html#pathlib.Path" title="(in Python v3.15)"><span class="pre">pathlib.Path</span></a><span class="p"><span class="pre">]</span></span></span></span><a class="headerlink" href="#gfwapiclient.base.models.GeoJson.parse_file_path" title="Link to this definition">¶</a></dt>
+<dd><p>Parse, validate and convert a filesystem path into <cite>Path</cite>.</p>
+<p>Attempts to interpret a string as a valid existing file path using
+Pydantic’s <cite>TypeAdapter</cite> and <cite>FilePath</cite> validator.</p>
+<dl class="simple">
+<dt>Args:</dt><dd><dl class="simple">
+<dt>value (str):</dt><dd><p>Candidate filesystem path.</p>
+</dd>
+<dt>on_invalid (OnInvalid, default=OnInvalid.IGNORE):</dt><dd><p>Behaviour when parsing or validation fails.</p>
+</dd>
+</dl>
+</dd>
+<dt>Returns:</dt><dd><dl class="simple">
+<dt>Optional[Path]:</dt><dd><p>Validated path if successful, otherwise <cite>None</cite>.</p>
+</dd>
+</dl>
+</dd>
+<dt>Raises:</dt><dd><dl class="simple">
+<dt>ValidationError:</dt><dd><p>If validation fails and <cite>on_invalid=OnInvalid.RAISE</cite>.</p>
+</dd>
+<dt>OSError:</dt><dd><p>If filesystem access fails and <cite>on_invalid=OnInvalid.RAISE</cite>.</p>
+</dd>
+</dl>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="gfwapiclient.base.models.GeoJson.parse_geojson_json">
+<span class="property"><span class="k"><span class="pre">classmethod</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">parse_geojson_json</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">value</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><span class="pre">str</span></a></span></em>, <em class="sig-param"><span class="n"><span class="pre">on_invalid</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="#gfwapiclient.base.models.OnInvalid" title="gfwapiclient.base.models.OnInvalid"><span class="pre">gfwapiclient.base.models.OnInvalid</span></a></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">OnInvalid.IGNORE</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><a class="reference external" href="https://docs.python.org/3/library/typing.html#typing.Optional" title="(in Python v3.15)"><span class="pre">Optional</span></a><span class="p"><span class="pre">[</span></span><a class="reference external" href="https://docs.python.org/3/library/typing.html#typing.Dict" title="(in Python v3.15)"><span class="pre">Dict</span></a><span class="p"><span class="pre">[</span></span><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><span class="pre">str</span></a><span class="p"><span class="pre">,</span></span><span class="w"> </span><a class="reference external" href="https://docs.python.org/3/library/typing.html#typing.Any" title="(in Python v3.15)"><span class="pre">Any</span></a><span class="p"><span class="pre">]</span></span><span class="p"><span class="pre">]</span></span></span></span><a class="headerlink" href="#gfwapiclient.base.models.GeoJson.parse_geojson_json" title="Link to this definition">¶</a></dt>
+<dd><p>Parse, validate and convert a GeoJSON JSON-string into <cite>dict</cite>.</p>
+<dl class="simple">
+<dt>Args:</dt><dd><dl class="simple">
+<dt>value (str):</dt><dd><p>JSON string expected to represent a GeoJSON object.</p>
+</dd>
+<dt>on_invalid (OnInvalid, default=OnInvalid.IGNORE):</dt><dd><p>Behaviour when parsing or validation fails.</p>
+</dd>
+</dl>
+</dd>
+<dt>Returns:</dt><dd><dl class="simple">
+<dt>Optional[Dict[str, Any]]:</dt><dd><p>Parsed GeoJSON dictionary or <cite>None</cite>.</p>
+</dd>
+</dl>
+</dd>
+<dt>Raises:</dt><dd><dl class="simple">
+<dt>ValidationError:</dt><dd><p>If JSON parsing or validation fails and <cite>on_invalid=OnInvalid.RAISE</cite>.</p>
+</dd>
+</dl>
+</dd>
+</dl>
+</dd></dl>
 
 </dd></dl>
 
@@ -653,6 +1049,37 @@ validated to form a valid model.</p>
 <li><a class="reference internal" href="#gfwapiclient.base.models.BaseModel.model_config"><code class="docutils literal notranslate"><span class="pre">BaseModel.model_config</span></code></a></li>
 </ul>
 </li>
+<li><a class="reference internal" href="#gfwapiclient.base.models.RegionDataset"><code class="docutils literal notranslate"><span class="pre">RegionDataset</span></code></a><ul>
+<li><a class="reference internal" href="#gfwapiclient.base.models.RegionDataset.PUBLIC_EEZ_AREAS"><code class="docutils literal notranslate"><span class="pre">RegionDataset.PUBLIC_EEZ_AREAS</span></code></a></li>
+<li><a class="reference internal" href="#gfwapiclient.base.models.RegionDataset.PUBLIC_MPA_ALL"><code class="docutils literal notranslate"><span class="pre">RegionDataset.PUBLIC_MPA_ALL</span></code></a></li>
+<li><a class="reference internal" href="#gfwapiclient.base.models.RegionDataset.PUBLIC_RFMO"><code class="docutils literal notranslate"><span class="pre">RegionDataset.PUBLIC_RFMO</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#gfwapiclient.base.models.Region"><code class="docutils literal notranslate"><span class="pre">Region</span></code></a><ul>
+<li><a class="reference internal" href="#gfwapiclient.base.models.Region.dataset"><code class="docutils literal notranslate"><span class="pre">Region.dataset</span></code></a></li>
+<li><a class="reference internal" href="#gfwapiclient.base.models.Region.id"><code class="docutils literal notranslate"><span class="pre">Region.id</span></code></a></li>
+<li><a class="reference internal" href="#gfwapiclient.base.models.Region.normalize_id"><code class="docutils literal notranslate"><span class="pre">Region.normalize_id()</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#gfwapiclient.base.models.OnInvalid"><code class="docutils literal notranslate"><span class="pre">OnInvalid</span></code></a><ul>
+<li><a class="reference internal" href="#gfwapiclient.base.models.OnInvalid.RAISE"><code class="docutils literal notranslate"><span class="pre">OnInvalid.RAISE</span></code></a></li>
+<li><a class="reference internal" href="#gfwapiclient.base.models.OnInvalid.IGNORE"><code class="docutils literal notranslate"><span class="pre">OnInvalid.IGNORE</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#gfwapiclient.base.models.SupportsGeoJsonInterface"><code class="docutils literal notranslate"><span class="pre">SupportsGeoJsonInterface</span></code></a><ul>
+<li><a class="reference internal" href="#gfwapiclient.base.models.SupportsGeoJsonInterface.__geo_interface__"><code class="docutils literal notranslate"><span class="pre">SupportsGeoJsonInterface.__geo_interface__</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#gfwapiclient.base.models.GeoJson"><code class="docutils literal notranslate"><span class="pre">GeoJson</span></code></a><ul>
+<li><a class="reference internal" href="#gfwapiclient.base.models.GeoJson._file_path_adapter"><code class="docutils literal notranslate"><span class="pre">GeoJson._file_path_adapter</span></code></a></li>
+<li><a class="reference internal" href="#gfwapiclient.base.models.GeoJson._json_dict_adapter"><code class="docutils literal notranslate"><span class="pre">GeoJson._json_dict_adapter</span></code></a></li>
+<li><a class="reference internal" href="#gfwapiclient.base.models.GeoJson.to_geometry"><code class="docutils literal notranslate"><span class="pre">GeoJson.to_geometry()</span></code></a></li>
+<li><a class="reference internal" href="#gfwapiclient.base.models.GeoJson.normalize_geojson"><code class="docutils literal notranslate"><span class="pre">GeoJson.normalize_geojson()</span></code></a></li>
+<li><a class="reference internal" href="#gfwapiclient.base.models.GeoJson.from_file_or_geojson"><code class="docutils literal notranslate"><span class="pre">GeoJson.from_file_or_geojson()</span></code></a></li>
+<li><a class="reference internal" href="#gfwapiclient.base.models.GeoJson.parse_file_path"><code class="docutils literal notranslate"><span class="pre">GeoJson.parse_file_path()</span></code></a></li>
+<li><a class="reference internal" href="#gfwapiclient.base.models.GeoJson.parse_geojson_json"><code class="docutils literal notranslate"><span class="pre">GeoJson.parse_geojson_json()</span></code></a></li>
+</ul>
+</li>
 </ul>
 </li>
 </ul>
@@ -668,9 +1095,9 @@ validated to form a valid model.</p>
       
     </aside>
   </div>
-</div><script src="../../_static/documentation_options.js?v=9172181d"></script>
-    <script src="../../_static/doctools.js?v=9bcbadda"></script>
-    <script src="../../_static/sphinx_highlight.js?v=dc90522c"></script>
+</div><script src="../../_static/documentation_options.js?v=e0a75244"></script>
+    <script src="../../_static/doctools.js?v=fd6eb6e6"></script>
+    <script src="../../_static/sphinx_highlight.js?v=6ffebe34"></script>
     <script src="../../_static/scripts/furo.js?v=46bd48cc"></script>
     <script src="../../_static/clipboard.min.js?v=a7894cd8"></script>
     <script src="../../_static/copybutton.js?v=f281be69"></script>

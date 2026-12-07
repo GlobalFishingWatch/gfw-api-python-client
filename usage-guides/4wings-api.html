@@ -6,11 +6,11 @@
 <link rel="index" title="Index" href="../genindex.html"><link rel="search" title="Search" href="../search.html"><link rel="next" title="Vessels API" href="vessels-api.html"><link rel="prev" title="Usage Guides" href="index.html">
         <link rel="prefetch" href="../_static/logo-primary.png" as="image">
 
-    <link rel="shortcut icon" href="../_static/favicon.ico"><!-- Generated with Sphinx 8.2.3 and Furo 2025.09.25 -->
-        <title>4Wings API - Global Fishing Watch API Client documentation v1.4.0</title>
+    <link rel="shortcut icon" href="../_static/favicon.ico"><!-- Generated with Sphinx 9.0.4 and Furo 2025.12.19 -->
+        <title>4Wings API - Global Fishing Watch API Client documentation v1.5.0</title>
       <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=d111a655" />
-    <link rel="stylesheet" type="text/css" href="../_static/styles/furo.css?v=580074bf" />
-    <link rel="stylesheet" type="text/css" href="../_static/mystnb.8ecb98da25f57f5357bf6f572d296f466b2cfe2517ffebfabe82451661e28f02.css" />
+    <link rel="stylesheet" type="text/css" href="../_static/styles/furo.css?v=7bdb33bb" />
+    <link rel="stylesheet" type="text/css" href="../_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
     <link rel="stylesheet" type="text/css" href="../_static/copybutton.css?v=76b2166b" />
     <link rel="stylesheet" type="text/css" href="../_static/tabs.css?v=4c969af8" />
     <link rel="stylesheet" type="text/css" href="../_static/styles/furo-extensions.css?v=8dab3a3b" />
@@ -165,7 +165,7 @@
       </label>
     </div>
     <div class="header-center">
-      <a href="../index.html"><div class="brand">Global Fishing Watch API Client documentation v1.4.0</div></a>
+      <a href="../index.html"><div class="brand">Global Fishing Watch API Client documentation v1.5.0</div></a>
     </div>
     <div class="header-right">
       <div class="theme-toggle-container theme-toggle-header">
@@ -456,17 +456,20 @@
 </li>
 </ul>
 </li>
+<li class="toctree-l1"><a class="reference external" href="https://github.com/GlobalFishingWatch/gfw-api-python-client/releases">Releases</a></li>
+<li class="toctree-l1"><a class="reference external" href="https://pypi.org/project/gfw-api-python-client/">PyPI</a></li>
+<li class="toctree-l1"><a class="reference external" href="https://anaconda.org/conda-forge/gfw-api-python-client">Conda</a></li>
 <li class="toctree-l1"><a class="reference external" href="https://github.com/GlobalFishingWatch/gfw-api-python-client">GitHub</a></li>
 </ul>
 <p class="caption" role="heading"><span class="caption-text">Useful Links</span></p>
 <ul>
 <li class="toctree-l1"><a class="reference external" href="https://globalfishingwatch.org/">Website</a></li>
 <li class="toctree-l1"><a class="reference external" href="https://globalfishingwatch.org/our-apis/">Our APIs</a></li>
-<li class="toctree-l1"><a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation#api-dataset">Datasets</a></li>
-<li class="toctree-l1"><a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation#data-caveat">Data Caveats</a></li>
-<li class="toctree-l1"><a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation#terms-of-use">Terms of Use</a></li>
+<li class="toctree-l1"><a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/key-concepts#api-dataset">Datasets</a></li>
+<li class="toctree-l1"><a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/data-caveats">Data Caveats</a></li>
+<li class="toctree-l1"><a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/docs/license-rate-limits#terms-of-use">Terms of Use</a></li>
 <li class="toctree-l1"><a class="reference external" href="https://globalfishingwatch.org/help-faqs/">FAQs</a></li>
-<li class="toctree-l1"><a class="reference external" href="https://globalfishingwatch.github.io/gfwr/">R package</a></li>
+<li class="toctree-l1"><a class="reference external" href="https://github.com/GlobalFishingWatch/gfwr">R package</a></li>
 </ul>
 
 </div>
@@ -508,10 +511,37 @@
           <section class="tex2jax_ignore mathjax_ignore" id="wings-api">
 <h1>4Wings API<a class="headerlink" href="#wings-api" title="Link to this heading">¶</a></h1>
 <p><a href="https://colab.research.google.com/github/GlobalFishingWatch/gfw-api-python-client/blob/develop/notebooks/usage-guides/4wings-api.ipynb" target="_parent"><img alt="Open In Colab" src="https://colab.research.google.com/assets/colab-badge.svg" /></a></p>
-<p>This guide provides detailed instructions on how to use the <a class="reference external" href="https://github.com/GlobalFishingWatch/gfw-api-python-client">gfw-api-python-client</a> to access the <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation#map-visualization-4wings-api">4Wings API</a>, which is designed for generating reports and statistics on activities within specified regions. This API is particularly useful for creating data visualizations related to fishing effort and other vessel activities. Here is a <a class="reference external" href="https://github.com/GlobalFishingWatch/gfw-api-python-client/blob/develop/notebooks/usage-guides/4wings-api.ipynb">Jupyter Notebook</a> version of this guide with more usage examples.</p>
+<p>This guide provides detailed instructions on how to use the <a class="reference external" href="https://github.com/GlobalFishingWatch/gfw-api-python-client">gfw-api-python-client</a> to access the <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/docs/v3/4wings">4Wings API</a>, which is designed for generating reports and statistics on activities within specified regions. This API is particularly useful for creating data visualizations related to fishing activity and other vessel activities. Here is a <a class="reference external" href="https://github.com/GlobalFishingWatch/gfw-api-python-client/blob/develop/notebooks/usage-guides/4wings-api.ipynb">Jupyter Notebook</a> version of this guide with more usage examples.</p>
 <blockquote>
-<div><p><strong>Note:</strong> See the <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation#api-dataset">Datasets</a>, <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation#apparent-fishing-effort">AIS Apparent Fishing Effort Data Caveats</a>, <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation#ais-vessel-presence-caveats">AIS Vessel Presence Data Caveats</a>, <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation#sar-vessel-detections-data-caveats">SAR Vessel Detections Data Caveats</a>, and <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation#terms-of-use">Terms of Use</a> pages in the <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation#introduction">GFW API documentation</a> for details on GFW data, API licenses, and rate limits.</p>
+<div><p><strong>Note:</strong> See the <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/key-concepts#api-dataset">Datasets</a>, <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/data-caveats#apparent-fishing-activity">AIS Apparent Fishing Effort Data Caveats</a>, <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/data-caveats#ais-vessel-presence-caveats">AIS Vessel Presence Data Caveats</a>, <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/data-caveats#sar-vessel-detections-data-caveats">SAR Vessel Detections Data Caveats</a>, and <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/docs/license-rate-limits#terms-of-use">Terms of Use</a> pages in the <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/">GFW API documentation</a> for details on GFW data, API licenses, and rate limits.</p>
 </div></blockquote>
+<blockquote>
+<p><strong>Important – Supported datasets, versions, and shortcut methods</strong></p>
+<ul class="simple">
+<li><p><strong>Fishing activity:</strong></p>
+<ul>
+<li><p><strong>Recommended (default):</strong> <code class="docutils literal notranslate"><span class="pre">public-global-fishing-effort:latest</span></code></p></li>
+<li><p><strong>Specific versions:</strong> <code class="docutils literal notranslate"><span class="pre">public-global-fishing-effort:v5.0</span></code>, <code class="docutils literal notranslate"><span class="pre">public-global-fishing-effort:v4.0</span></code>, <code class="docutils literal notranslate"><span class="pre">public-global-fishing-effort:v3.0</span></code></p></li>
+<li><p><strong>Shortcut method:</strong> <code class="docutils literal notranslate"><span class="pre">create_fishing_effort_report()</span></code> – creates a fishing activity report using <code class="docutils literal notranslate"><span class="pre">public-global-fishing-effort:latest</span></code> by default.</p></li>
+</ul>
+</li>
+<li><p><strong>AIS vessel presence:</strong></p>
+<ul>
+<li><p><strong>Recommended (default):</strong> <code class="docutils literal notranslate"><span class="pre">public-global-presence:latest</span></code></p></li>
+<li><p><strong>Specific versions:</strong> <code class="docutils literal notranslate"><span class="pre">public-global-presence:v5.0</span></code>, <code class="docutils literal notranslate"><span class="pre">public-global-presence:v4.0</span></code>, <code class="docutils literal notranslate"><span class="pre">public-global-presence:v3.0</span></code></p></li>
+<li><p><strong>Shortcut method:</strong> <code class="docutils literal notranslate"><span class="pre">create_ais_presence_report()</span></code> – creates an AIS vessel presence report using <code class="docutils literal notranslate"><span class="pre">public-global-presence:latest</span></code> by default.</p></li>
+</ul>
+</li>
+<li><p><strong>SAR vessel presence:</strong></p>
+<ul>
+<li><p><strong>Recommended (default):</strong> <code class="docutils literal notranslate"><span class="pre">public-global-sar-presence:latest</span></code></p></li>
+<li><p><strong>Specific versions:</strong> <code class="docutils literal notranslate"><span class="pre">public-global-sar-presence:v5.0</span></code>, <code class="docutils literal notranslate"><span class="pre">public-global-sar-presence:v4.0</span></code>, <code class="docutils literal notranslate"><span class="pre">public-global-sar-presence:v3.0</span></code></p></li>
+<li><p><strong>Shortcut method:</strong> <code class="docutils literal notranslate"><span class="pre">create_sar_presence_report()</span></code> – creates a SAR vessel presence report using <code class="docutils literal notranslate"><span class="pre">public-global-sar-presence:latest</span></code> by default.</p></li>
+</ul>
+</li>
+</ul>
+<p>If no <code class="docutils literal notranslate"><span class="pre">datasets</span></code> are specified on <code class="docutils literal notranslate"><span class="pre">datasets</span></code> parameter, the <a class="reference external" href="https://github.com/GlobalFishingWatch/gfw-api-python-client">gfw-api-python-client</a> uses the <code class="docutils literal notranslate"><span class="pre">latest</span></code> alias by default. We recommend using <code class="docutils literal notranslate"><span class="pre">latest</span></code> to automatically access the most recent data improvements. Specific versions support reproducibility but may be deprecated and eventually retired. See the <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/key-concepts#api-dataset">Datasets</a> page in the <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/">GFW API documentation</a> for details on supported GFW datasets and versioning.</p>
+</blockquote>
 <section id="prerequisites">
 <h2>Prerequisites<a class="headerlink" href="#prerequisites" title="Link to this heading">¶</a></h2>
 <ul class="simple">
@@ -522,6 +552,8 @@
 <h2>Getting Started<a class="headerlink" href="#getting-started" title="Link to this heading">¶</a></h2>
 <p>To interact with the 4Wings endpoints, you first need to instantiate the <code class="docutils literal notranslate"><span class="pre">gfw.Client</span></code> and then access the <code class="docutils literal notranslate"><span class="pre">fourwings</span></code> resource:</p>
 <div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">os</span>
+
+<span class="kn">import</span><span class="w"> </span><span class="nn">geopandas</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">gpd</span>
 
 <span class="kn">import</span><span class="w"> </span><span class="nn">gfwapiclient</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">gfw</span>
 
@@ -536,24 +568,34 @@
 <span class="p">)</span>
 </pre></div>
 </div>
-<p>The <code class="docutils literal notranslate"><span class="pre">gfw_client.fourwings</span></code> object provides methods to generate reports, retrieve the last generated report, and get global fishing effort statistics. These methods return a <code class="docutils literal notranslate"><span class="pre">result</span></code> object, which offers convenient ways to access the data as Pydantic models using <code class="docutils literal notranslate"><span class="pre">.data()</span></code> or as pandas DataFrames using <code class="docutils literal notranslate"><span class="pre">.df()</span></code>.</p>
+<p>The <code class="docutils literal notranslate"><span class="pre">gfw_client.fourwings</span></code> object provides methods to generate reports, retrieve the last generated report, and get global fishing activity statistics. These methods return a <code class="docutils literal notranslate"><span class="pre">result</span></code> object, which offers convenient ways to access the data as Pydantic models using <code class="docutils literal notranslate"><span class="pre">.data()</span></code> or as pandas DataFrames using <code class="docutils literal notranslate"><span class="pre">.df()</span></code>.</p>
 <blockquote>
 <div><p><strong>Tip:</strong> Use <a class="reference external" href="https://ipython.readthedocs.io/en/stable/">IPython</a> or Python 3.11+ with <code class="docutils literal notranslate"><span class="pre">python</span> <span class="pre">-m</span> <span class="pre">asyncio</span></code> to run <code class="docutils literal notranslate"><span class="pre">gfw-api-python-client</span></code> code interactively, as these environments support executing <code class="docutils literal notranslate"><span class="pre">async</span></code> / <code class="docutils literal notranslate"><span class="pre">await</span></code> expressions directly in the console.</p>
 </div></blockquote>
 </section>
 <section id="creating-a-fishing-effort-report-create-fishing-effort-report">
 <h2>Creating a Fishing Effort Report (<code class="docutils literal notranslate"><span class="pre">create_fishing_effort_report</span></code>)<a class="headerlink" href="#creating-a-fishing-effort-report-create-fishing-effort-report" title="Link to this heading">¶</a></h2>
-<p>Generates <strong>AIS (Automatic Identification System) apparent fishing effort</strong> reports to visualize fishing activity. Please <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation#ais-apparent-fishing-effort">learn more about apparent fishing effort here</a> and <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation#apparent-fishing-effort">check its data caveats here</a>.</p>
+<p>Generates <strong>AIS (Automatic Identification System) apparent fishing activity</strong> reports to visualize fishing activity. Please <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/docs/v3/4wings#ais-apparent-fishing-activity">learn more about apparent fishing activity here</a> and <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/data-caveats#apparent-fishing-activity">check its data caveats here</a>.</p>
+<blockquote>
+<div><p><strong>Note:</strong> See how to use the <a class="reference external" href="https://globalfishingwatch.github.io/gfw-api-python-client/usage-guides/references-data-api.html">Reference Data API - Usage Guides</a> to obtain and filter predefined <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/reference-data#regions"><strong>Regions of Interest (ROIs)</strong></a>, such as Exclusive Economic Zones (<strong>EEZs</strong>), Marine Protected Areas (<strong>MPAs</strong>), and Regional Fisheries Management Organizations (<strong>RFMOs</strong>).</p>
+</div></blockquote>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">eez_rois_result</span> <span class="o">=</span> <span class="k">await</span> <span class="n">gfw_client</span><span class="o">.</span><span class="n">references</span><span class="o">.</span><span class="n">get_eez_regions</span><span class="p">(</span><span class="n">iso3</span><span class="o">=</span><span class="s2">&quot;RUS&quot;</span><span class="p">)</span>
+<span class="n">rus_eez_roi</span> <span class="o">=</span> <span class="n">eez_rois_result</span><span class="o">.</span><span class="n">data</span><span class="p">()[</span><span class="mi">0</span><span class="p">]</span>
+
+<span class="nb">print</span><span class="p">((</span><span class="n">rus_eez_roi</span><span class="o">.</span><span class="n">id</span><span class="p">,</span> <span class="n">rus_eez_roi</span><span class="o">.</span><span class="n">dataset</span><span class="p">,</span> <span class="n">rus_eez_roi</span><span class="o">.</span><span class="n">label</span><span class="p">,</span> <span class="n">rus_eez_roi</span><span class="o">.</span><span class="n">iso3</span><span class="p">))</span>
+</pre></div>
+</div>
+<p><strong>Output:</strong></p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="p">(</span><span class="s1">&#39;5690&#39;</span><span class="p">,</span> <span class="s1">&#39;public-eez-areas&#39;</span><span class="p">,</span> <span class="s1">&#39;Russian Exclusive Economic Zone&#39;</span><span class="p">,</span> <span class="s1">&#39;RUS&#39;</span><span class="p">)</span>
+</pre></div>
+</div>
 <div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">fishing_effort_report_result</span> <span class="o">=</span> <span class="k">await</span> <span class="n">gfw_client</span><span class="o">.</span><span class="n">fourwings</span><span class="o">.</span><span class="n">create_fishing_effort_report</span><span class="p">(</span>
     <span class="n">spatial_resolution</span><span class="o">=</span><span class="s2">&quot;LOW&quot;</span><span class="p">,</span>
     <span class="n">temporal_resolution</span><span class="o">=</span><span class="s2">&quot;MONTHLY&quot;</span><span class="p">,</span>
     <span class="n">group_by</span><span class="o">=</span><span class="s2">&quot;FLAG&quot;</span><span class="p">,</span>
     <span class="n">start_date</span><span class="o">=</span><span class="s2">&quot;2022-01-01&quot;</span><span class="p">,</span>
     <span class="n">end_date</span><span class="o">=</span><span class="s2">&quot;2022-05-01&quot;</span><span class="p">,</span>
-    <span class="n">region</span><span class="o">=</span><span class="p">{</span>
-        <span class="s2">&quot;dataset&quot;</span><span class="p">:</span> <span class="s2">&quot;public-eez-areas&quot;</span><span class="p">,</span>
-        <span class="s2">&quot;id&quot;</span><span class="p">:</span> <span class="s2">&quot;5690&quot;</span><span class="p">,</span>
-    <span class="p">},</span>
+    <span class="n">region</span><span class="o">=</span><span class="n">rus_eez_roi</span><span class="p">,</span>
 <span class="p">)</span>
 </pre></div>
 </div>
@@ -620,20 +662,30 @@ memory usage: 4.9+ MB
 </section>
 <section id="creating-an-ais-presence-report-create-ais-presence-report">
 <h2>Creating an AIS Presence Report (<code class="docutils literal notranslate"><span class="pre">create_ais_presence_report</span></code>)<a class="headerlink" href="#creating-an-ais-presence-report-create-ais-presence-report" title="Link to this heading">¶</a></h2>
-<p>Generates <strong>AIS (Automatic Identification System) vessel presence</strong> reports to visualize movement patterns of any vessel type. Please <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation#ais-vessel-presence">learn more about AIS vessel presence here</a> and <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation#ais-vessel-presence-caveats">check its data caveats here</a>.</p>
+<p>Generates <strong>AIS (Automatic Identification System) vessel presence</strong> reports to visualize movement patterns of any vessel type. Please <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/docs/v3/4wings#ais-vessel-presence">learn more about AIS vessel presence here</a> and <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/data-caveats#ais-vessel-presence-caveats">check its data caveats here</a>.</p>
 <blockquote>
 <div><p><strong>Disclaimer:</strong> AIS vessel presence is one of the largest datasets available. To prevent timeouts and ensure optimal performance, keep requests manageable: prefer simple, small regions and shorter time ranges (e.g., a few days).</p>
 </div></blockquote>
+<blockquote>
+<div><p><strong>Note:</strong> See how to use the <a class="reference external" href="https://globalfishingwatch.github.io/gfw-api-python-client/usage-guides/references-data-api.html">Reference Data API - Usage Guides</a> to obtain and filter predefined <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/reference-data#regions"><strong>Regions of Interest (ROIs)</strong></a>, such as Exclusive Economic Zones (<strong>EEZs</strong>), Marine Protected Areas (<strong>MPAs</strong>), and Regional Fisheries Management Organizations (<strong>RFMOs</strong>).</p>
+</div></blockquote>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">eez_rois_result</span> <span class="o">=</span> <span class="k">await</span> <span class="n">gfw_client</span><span class="o">.</span><span class="n">references</span><span class="o">.</span><span class="n">get_eez_regions</span><span class="p">(</span><span class="n">iso3</span><span class="o">=</span><span class="s2">&quot;RUS&quot;</span><span class="p">)</span>
+<span class="n">rus_eez_roi</span> <span class="o">=</span> <span class="n">eez_rois_result</span><span class="o">.</span><span class="n">data</span><span class="p">()[</span><span class="mi">0</span><span class="p">]</span>
+
+<span class="nb">print</span><span class="p">((</span><span class="n">rus_eez_roi</span><span class="o">.</span><span class="n">id</span><span class="p">,</span> <span class="n">rus_eez_roi</span><span class="o">.</span><span class="n">dataset</span><span class="p">,</span> <span class="n">rus_eez_roi</span><span class="o">.</span><span class="n">label</span><span class="p">,</span> <span class="n">rus_eez_roi</span><span class="o">.</span><span class="n">iso3</span><span class="p">))</span>
+</pre></div>
+</div>
+<p><strong>Output:</strong></p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="p">(</span><span class="s1">&#39;5690&#39;</span><span class="p">,</span> <span class="s1">&#39;public-eez-areas&#39;</span><span class="p">,</span> <span class="s1">&#39;Russian Exclusive Economic Zone&#39;</span><span class="p">,</span> <span class="s1">&#39;RUS&#39;</span><span class="p">)</span>
+</pre></div>
+</div>
 <div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">ais_presence_report_result</span> <span class="o">=</span> <span class="k">await</span> <span class="n">gfw_client</span><span class="o">.</span><span class="n">fourwings</span><span class="o">.</span><span class="n">create_ais_presence_report</span><span class="p">(</span>
     <span class="n">spatial_resolution</span><span class="o">=</span><span class="s2">&quot;LOW&quot;</span><span class="p">,</span>
     <span class="n">temporal_resolution</span><span class="o">=</span><span class="s2">&quot;MONTHLY&quot;</span><span class="p">,</span>
     <span class="n">group_by</span><span class="o">=</span><span class="s2">&quot;FLAG&quot;</span><span class="p">,</span>
     <span class="n">start_date</span><span class="o">=</span><span class="s2">&quot;2022-01-01&quot;</span><span class="p">,</span>
     <span class="n">end_date</span><span class="o">=</span><span class="s2">&quot;2022-05-01&quot;</span><span class="p">,</span>
-    <span class="n">region</span><span class="o">=</span><span class="p">{</span>
-        <span class="s2">&quot;dataset&quot;</span><span class="p">:</span> <span class="s2">&quot;public-eez-areas&quot;</span><span class="p">,</span>
-        <span class="s2">&quot;id&quot;</span><span class="p">:</span> <span class="s2">&quot;5690&quot;</span><span class="p">,</span>
-    <span class="p">},</span>
+    <span class="n">region</span><span class="o">=</span><span class="n">rus_eez_roi</span><span class="p">,</span>
 <span class="p">)</span>
 </pre></div>
 </div>
@@ -700,20 +752,30 @@ memory usage: 41.9+ MB
 </section>
 <section id="creating-a-sar-vessel-detections-report-create-sar-presence-report">
 <h2>Creating a SAR Vessel Detections Report (<code class="docutils literal notranslate"><span class="pre">create_sar_presence_report</span></code>)<a class="headerlink" href="#creating-a-sar-vessel-detections-report-create-sar-presence-report" title="Link to this heading">¶</a></h2>
-<p>Generates <strong>SAR (Synthetic-Aperture Radar) vessel detections</strong> reports to identify vessels detected via radar, including non-broadcasting (possible <code class="docutils literal notranslate"><span class="pre">&quot;dark&quot;</span></code>) vessels. Please <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation#sar-vessel-detections">learn more about SAR vessel detections here</a> and <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation#sar-vessel-detections-data-caveats">check its data caveats here</a>.</p>
+<p>Generates <strong>SAR (Synthetic-Aperture Radar) vessel detections</strong> reports to identify vessels detected via radar, including non-broadcasting (possible <code class="docutils literal notranslate"><span class="pre">&quot;dark&quot;</span></code>) vessels. Please <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/docs/v3/4wings#sar-vessel-detections">learn more about SAR vessel detections here</a> and <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/data-caveats#sar-vessel-detections-data-caveats">check its data caveats here</a>.</p>
 <blockquote>
 <div><p><strong>Important:</strong> <strong>AIS vessel presence</strong> shows where vessels <strong>reported their positions</strong> via the <strong>Automatic Identification System (AIS)</strong>. <strong>SAR vessel detection</strong> shows where <strong>Synthetic Aperture Radar (SAR) satellites detected</strong> vessels on the ocean surface, even if they <strong>weren’t transmitting AIS</strong>.</p>
 </div></blockquote>
+<blockquote>
+<div><p><strong>Note:</strong> See how to use the <a class="reference external" href="https://globalfishingwatch.github.io/gfw-api-python-client/usage-guides/references-data-api.html">Reference Data API - Usage Guides</a> to obtain and filter predefined <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/reference-data#regions"><strong>Regions of Interest (ROIs)</strong></a>, such as Exclusive Economic Zones (<strong>EEZs</strong>), Marine Protected Areas (<strong>MPAs</strong>), and Regional Fisheries Management Organizations (<strong>RFMOs</strong>).</p>
+</div></blockquote>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">eez_rois_result</span> <span class="o">=</span> <span class="k">await</span> <span class="n">gfw_client</span><span class="o">.</span><span class="n">references</span><span class="o">.</span><span class="n">get_eez_regions</span><span class="p">(</span><span class="n">iso3</span><span class="o">=</span><span class="s2">&quot;RUS&quot;</span><span class="p">)</span>
+<span class="n">rus_eez_roi</span> <span class="o">=</span> <span class="n">eez_rois_result</span><span class="o">.</span><span class="n">data</span><span class="p">()[</span><span class="mi">0</span><span class="p">]</span>
+
+<span class="nb">print</span><span class="p">((</span><span class="n">rus_eez_roi</span><span class="o">.</span><span class="n">id</span><span class="p">,</span> <span class="n">rus_eez_roi</span><span class="o">.</span><span class="n">dataset</span><span class="p">,</span> <span class="n">rus_eez_roi</span><span class="o">.</span><span class="n">label</span><span class="p">,</span> <span class="n">rus_eez_roi</span><span class="o">.</span><span class="n">iso3</span><span class="p">))</span>
+</pre></div>
+</div>
+<p><strong>Output:</strong></p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="p">(</span><span class="s1">&#39;5690&#39;</span><span class="p">,</span> <span class="s1">&#39;public-eez-areas&#39;</span><span class="p">,</span> <span class="s1">&#39;Russian Exclusive Economic Zone&#39;</span><span class="p">,</span> <span class="s1">&#39;RUS&#39;</span><span class="p">)</span>
+</pre></div>
+</div>
 <div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">sar_presence_report_result</span> <span class="o">=</span> <span class="k">await</span> <span class="n">gfw_client</span><span class="o">.</span><span class="n">fourwings</span><span class="o">.</span><span class="n">create_sar_presence_report</span><span class="p">(</span>
     <span class="n">spatial_resolution</span><span class="o">=</span><span class="s2">&quot;LOW&quot;</span><span class="p">,</span>
     <span class="n">temporal_resolution</span><span class="o">=</span><span class="s2">&quot;MONTHLY&quot;</span><span class="p">,</span>
     <span class="n">group_by</span><span class="o">=</span><span class="s2">&quot;GEARTYPE&quot;</span><span class="p">,</span>
     <span class="n">start_date</span><span class="o">=</span><span class="s2">&quot;2022-01-01&quot;</span><span class="p">,</span>
     <span class="n">end_date</span><span class="o">=</span><span class="s2">&quot;2022-05-01&quot;</span><span class="p">,</span>
-    <span class="n">region</span><span class="o">=</span><span class="p">{</span>
-        <span class="s2">&quot;dataset&quot;</span><span class="p">:</span> <span class="s2">&quot;public-eez-areas&quot;</span><span class="p">,</span>
-        <span class="s2">&quot;id&quot;</span><span class="p">:</span> <span class="s2">&quot;5690&quot;</span><span class="p">,</span>
-    <span class="p">},</span>
+    <span class="n">region</span><span class="o">=</span><span class="n">rus_eez_roi</span><span class="p">,</span>
 <span class="p">)</span>
 </pre></div>
 </div>
@@ -778,13 +840,26 @@ memory usage: 624.3+ KB
 </div>
 </section>
 </section>
-<section id="creating-a-report-create-report">
-<h2>Creating a Report (<code class="docutils literal notranslate"><span class="pre">create_report</span></code>)<a class="headerlink" href="#creating-a-report-create-report" title="Link to this heading">¶</a></h2>
-<p>Generates a report for any <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation#supported-datasets">supported datasets</a>, using fully customizable parameters. <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation#data-caveat">Please check the data caveats here</a>.</p>
+<section id="creating-a-generic-report-from-predefined-region-create-report">
+<h2>Creating a Generic Report from Predefined Region (<code class="docutils literal notranslate"><span class="pre">create_report</span></code>)<a class="headerlink" href="#creating-a-generic-report-from-predefined-region-create-report" title="Link to this heading">¶</a></h2>
+<p>Generates a report for any <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/docs/v3/4wings#supported-datasets">supported datasets</a>, using fully customizable parameters. <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/data-caveats">Please check the data caveats here</a>.</p>
 <blockquote>
 <div><p><strong>Note:</strong> AIS vessel presence (i.e., <code class="docutils literal notranslate"><span class="pre">&quot;public-global-sar-presence:latest&quot;</span></code> dataset) does <strong>not</strong> support <code class="docutils literal notranslate"><span class="pre">&quot;GEARTYPE&quot;</span></code> or <code class="docutils literal notranslate"><span class="pre">&quot;FLAGANDGEARTYPE&quot;</span></code> as <code class="docutils literal notranslate"><span class="pre">group_by</span></code> criteria.</p>
 </div></blockquote>
-<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">report_result</span> <span class="o">=</span> <span class="k">await</span> <span class="n">gfw_client</span><span class="o">.</span><span class="n">fourwings</span><span class="o">.</span><span class="n">create_report</span><span class="p">(</span>
+<blockquote>
+<div><p><strong>Note:</strong> See how to use the <a class="reference external" href="https://globalfishingwatch.github.io/gfw-api-python-client/usage-guides/references-data-api.html">Reference Data API - Usage Guides</a> to obtain and filter predefined <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/reference-data#regions"><strong>Regions of Interest (ROIs)</strong></a>, such as Exclusive Economic Zones (<strong>EEZs</strong>), Marine Protected Areas (<strong>MPAs</strong>), and Regional Fisheries Management Organizations (<strong>RFMOs</strong>).</p>
+</div></blockquote>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">eez_rois_result</span> <span class="o">=</span> <span class="k">await</span> <span class="n">gfw_client</span><span class="o">.</span><span class="n">references</span><span class="o">.</span><span class="n">get_eez_regions</span><span class="p">(</span><span class="n">iso3</span><span class="o">=</span><span class="s2">&quot;RUS&quot;</span><span class="p">)</span>
+<span class="n">rus_eez_roi</span> <span class="o">=</span> <span class="n">eez_rois_result</span><span class="o">.</span><span class="n">data</span><span class="p">()[</span><span class="mi">0</span><span class="p">]</span>
+
+<span class="nb">print</span><span class="p">((</span><span class="n">rus_eez_roi</span><span class="o">.</span><span class="n">id</span><span class="p">,</span> <span class="n">rus_eez_roi</span><span class="o">.</span><span class="n">dataset</span><span class="p">,</span> <span class="n">rus_eez_roi</span><span class="o">.</span><span class="n">label</span><span class="p">,</span> <span class="n">rus_eez_roi</span><span class="o">.</span><span class="n">iso3</span><span class="p">))</span>
+</pre></div>
+</div>
+<p><strong>Output:</strong></p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="p">(</span><span class="s1">&#39;5690&#39;</span><span class="p">,</span> <span class="s1">&#39;public-eez-areas&#39;</span><span class="p">,</span> <span class="s1">&#39;Russian Exclusive Economic Zone&#39;</span><span class="p">,</span> <span class="s1">&#39;RUS&#39;</span><span class="p">)</span>
+</pre></div>
+</div>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">predefined_report_result</span> <span class="o">=</span> <span class="k">await</span> <span class="n">gfw_client</span><span class="o">.</span><span class="n">fourwings</span><span class="o">.</span><span class="n">create_report</span><span class="p">(</span>
     <span class="n">spatial_resolution</span><span class="o">=</span><span class="s2">&quot;LOW&quot;</span><span class="p">,</span>
     <span class="n">temporal_resolution</span><span class="o">=</span><span class="s2">&quot;MONTHLY&quot;</span><span class="p">,</span>
     <span class="n">group_by</span><span class="o">=</span><span class="s2">&quot;FLAG&quot;</span><span class="p">,</span>
@@ -795,28 +870,24 @@ memory usage: 624.3+ KB
     <span class="p">],</span>
     <span class="n">start_date</span><span class="o">=</span><span class="s2">&quot;2022-01-01&quot;</span><span class="p">,</span>
     <span class="n">end_date</span><span class="o">=</span><span class="s2">&quot;2022-05-01&quot;</span><span class="p">,</span>
-    <span class="n">region</span><span class="o">=</span><span class="p">{</span>
-        <span class="s2">&quot;dataset&quot;</span><span class="p">:</span> <span class="s2">&quot;public-eez-areas&quot;</span><span class="p">,</span>
-        <span class="s2">&quot;id&quot;</span><span class="p">:</span> <span class="s2">&quot;5690&quot;</span><span class="p">,</span>
-    <span class="p">},</span>
+    <span class="n">region</span><span class="o">=</span><span class="n">rus_eez_roi</span><span class="p">,</span>
 <span class="p">)</span>
 </pre></div>
 </div>
 <section id="id5">
 <h3>Access the report data as Pydantic models<a class="headerlink" href="#id5" title="Link to this heading">¶</a></h3>
-<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">report_data</span> <span class="o">=</span> <span class="n">report_result</span><span class="o">.</span><span class="n">data</span><span class="p">()</span>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">predefined_report_data</span> <span class="o">=</span> <span class="n">predefined_report_result</span><span class="o">.</span><span class="n">data</span><span class="p">()</span>
 
-<span class="n">report_item</span> <span class="o">=</span> <span class="n">report_data</span><span class="p">[</span><span class="o">-</span><span class="mi">1</span><span class="p">]</span>
+<span class="n">predefined_report_item</span> <span class="o">=</span> <span class="n">predefined_report_data</span><span class="p">[</span><span class="o">-</span><span class="mi">1</span><span class="p">]</span>
 
 <span class="nb">print</span><span class="p">((</span>
-    <span class="n">report_item</span><span class="o">.</span><span class="n">date</span><span class="p">,</span>
-    <span class="n">report_item</span><span class="o">.</span><span class="n">flag</span><span class="p">,</span>
-    <span class="n">report_item</span><span class="o">.</span><span class="n">hours</span><span class="p">,</span>
-    <span class="n">report_item</span><span class="o">.</span><span class="n">vessel_ids</span><span class="p">,</span>
-    <span class="n">report_item</span><span class="o">.</span><span class="n">lat</span><span class="p">,</span>
-    <span class="n">report_item</span><span class="o">.</span><span class="n">lon</span><span class="p">,</span>
+    <span class="n">predefined_report_item</span><span class="o">.</span><span class="n">date</span><span class="p">,</span>
+    <span class="n">predefined_report_item</span><span class="o">.</span><span class="n">flag</span><span class="p">,</span>
+    <span class="n">predefined_report_item</span><span class="o">.</span><span class="n">hours</span><span class="p">,</span>
+    <span class="n">predefined_report_item</span><span class="o">.</span><span class="n">vessel_ids</span><span class="p">,</span>
+    <span class="n">predefined_report_item</span><span class="o">.</span><span class="n">lat</span><span class="p">,</span>
+    <span class="n">predefined_report_item</span><span class="o">.</span><span class="n">lon</span><span class="p">,</span>
 <span class="p">))</span>
-<span class="nb">print</span><span class="p">(</span><span class="n">report_item</span><span class="o">.</span><span class="n">model_dump</span><span class="p">())</span>
 </pre></div>
 </div>
 <p><strong>Output:</strong></p>
@@ -826,21 +897,20 @@ memory usage: 624.3+ KB
 </section>
 <section id="id6">
 <h3>Access the report data as a DataFrame<a class="headerlink" href="#id6" title="Link to this heading">¶</a></h3>
-<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">report_df</span> <span class="o">=</span> <span class="n">report_result</span><span class="o">.</span><span class="n">df</span><span class="p">()</span>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">predefined_report_df</span> <span class="o">=</span> <span class="n">predefined_report_result</span><span class="o">.</span><span class="n">df</span><span class="p">()</span>
 
-<span class="nb">print</span><span class="p">(</span><span class="n">report_df</span><span class="o">.</span><span class="n">info</span><span class="p">())</span>
-<span class="nb">print</span><span class="p">(</span><span class="n">report_df</span><span class="p">[[</span><span class="s2">&quot;date&quot;</span><span class="p">,</span> <span class="s2">&quot;flag&quot;</span><span class="p">,</span> <span class="s2">&quot;hours&quot;</span><span class="p">,</span> <span class="s2">&quot;lat&quot;</span><span class="p">,</span> <span class="s2">&quot;lon&quot;</span><span class="p">]]</span><span class="o">.</span><span class="n">head</span><span class="p">())</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">predefined_report_df</span><span class="o">.</span><span class="n">info</span><span class="p">())</span>
 </pre></div>
 </div>
 <p><strong>Output:</strong></p>
-<div class="highlight-default notranslate"><div class="highlight"><pre><span></span>&lt;class &#39;pandas.core.frame.DataFrame&#39;&gt;
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span>&lt;class &#39;pandas.DataFrame&#39;&gt;
 RangeIndex: 310599 entries, 0 to 310598
 Data columns (total 20 columns):
  #   Column                   Non-Null Count   Dtype
 ---  ------                   --------------   -----
- 0   date                     310599 non-null  object
+ 0   date                     310599 non-null  str
  1   detections               3995 non-null    float64
- 2   flag                     310599 non-null  object
+ 2   flag                     310599 non-null  str
  3   gear_type                0 non-null       object
  4   hours                    306604 non-null  float64
  5   vessel_ids               310599 non-null  int64
@@ -854,12 +924,101 @@ Data columns (total 20 columns):
  13  mmsi                     0 non-null       object
  14  call_sign                0 non-null       object
  15  dataset                  0 non-null       object
- 16  report_dataset           310599 non-null  object
+ 16  report_dataset           310599 non-null  str
  17  ship_name                0 non-null       object
  18  lat                      310599 non-null  float64
  19  lon                      310599 non-null  float64
-dtypes: float64(4), int64(1), object(15)
+dtypes: float64(4), int64(1), object(12), str(3)
 memory usage: 47.4+ MB
+</pre></div>
+</div>
+</section>
+</section>
+<section id="creating-a-generic-report-from-custom-region-create-report">
+<h2>Creating a Generic Report from Custom Region (<code class="docutils literal notranslate"><span class="pre">create_report</span></code>)<a class="headerlink" href="#creating-a-generic-report-from-custom-region-create-report" title="Link to this heading">¶</a></h2>
+<p>Generates a report for any <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/docs/v3/4wings#supported-datasets">supported datasets</a>, using fully customizable parameters. <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/data-caveats">Please check the data caveats here</a>.</p>
+<blockquote>
+<div><p><strong>Note:</strong> AIS vessel presence (i.e., <code class="docutils literal notranslate"><span class="pre">&quot;public-global-sar-presence:latest&quot;</span></code> dataset) does <strong>not</strong> support <code class="docutils literal notranslate"><span class="pre">&quot;GEARTYPE&quot;</span></code> or <code class="docutils literal notranslate"><span class="pre">&quot;FLAGANDGEARTYPE&quot;</span></code> as <code class="docutils literal notranslate"><span class="pre">group_by</span></code> criteria.</p>
+</div></blockquote>
+<blockquote>
+<div><p><strong>Note:</strong> Custom region can either a path to a spatial file (e.g., GeoJSON, Shapefile, etc.), GeoJSON-like object (e.g., JSON string, dictionary, <code class="docutils literal notranslate"><span class="pre">geopandas.GeoDataFrame</span></code>, <code class="docutils literal notranslate"><span class="pre">shapely</span></code>, an object implementing <code class="docutils literal notranslate"><span class="pre">__geo_interface__</span></code> etc.) or <code class="docutils literal notranslate"><span class="pre">GeoJson</span></code> model instance. Spatial files are loaded using <a class="reference external" href="https://geopandas.org/en/stable/docs/reference/api/geopandas.read_file.html">geopandas.read_file</a> and supported formats depend on a properly configured <a class="reference external" href="https://geopandas.org/en/stable/getting_started/install.html#installing-with-pip">geopandas/GDAL installation</a>.</p>
+</div></blockquote>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">filename</span> <span class="o">=</span> <span class="s2">&quot;https://raw.githubusercontent.com/GlobalFishingWatch/gfw-api-python-client/refs/heads/develop/tests/fixtures/fourwings/geojson/geojson.shp&quot;</span>
+
+<span class="n">custom_roi_gdf</span> <span class="o">=</span> <span class="n">gpd</span><span class="o">.</span><span class="n">read_file</span><span class="p">(</span><span class="n">filename</span><span class="p">)</span>
+</pre></div>
+</div>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">custom_report_result</span> <span class="o">=</span> <span class="k">await</span> <span class="n">gfw_client</span><span class="o">.</span><span class="n">fourwings</span><span class="o">.</span><span class="n">create_report</span><span class="p">(</span>
+    <span class="n">spatial_resolution</span><span class="o">=</span><span class="s2">&quot;LOW&quot;</span><span class="p">,</span>
+    <span class="n">temporal_resolution</span><span class="o">=</span><span class="s2">&quot;MONTHLY&quot;</span><span class="p">,</span>
+    <span class="n">group_by</span><span class="o">=</span><span class="s2">&quot;FLAG&quot;</span><span class="p">,</span>
+    <span class="n">datasets</span><span class="o">=</span><span class="p">[</span>
+        <span class="s2">&quot;public-global-fishing-effort:latest&quot;</span><span class="p">,</span>
+        <span class="s2">&quot;public-global-sar-presence:latest&quot;</span><span class="p">,</span>
+        <span class="s2">&quot;public-global-presence:latest&quot;</span><span class="p">,</span>
+    <span class="p">],</span>
+    <span class="n">start_date</span><span class="o">=</span><span class="s2">&quot;2022-01-01&quot;</span><span class="p">,</span>
+    <span class="n">end_date</span><span class="o">=</span><span class="s2">&quot;2022-05-01&quot;</span><span class="p">,</span>
+    <span class="n">geojson</span><span class="o">=</span><span class="n">custom_roi_gdf</span><span class="p">,</span>
+<span class="p">)</span>
+</pre></div>
+</div>
+<section id="id7">
+<h3>Access the report data as Pydantic models<a class="headerlink" href="#id7" title="Link to this heading">¶</a></h3>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">custom_report_data</span> <span class="o">=</span> <span class="n">custom_report_result</span><span class="o">.</span><span class="n">data</span><span class="p">()</span>
+
+<span class="n">custom_report_item</span> <span class="o">=</span> <span class="n">custom_report_data</span><span class="p">[</span><span class="o">-</span><span class="mi">1</span><span class="p">]</span>
+
+<span class="nb">print</span><span class="p">((</span>
+    <span class="n">custom_report_item</span><span class="o">.</span><span class="n">date</span><span class="p">,</span>
+    <span class="n">custom_report_item</span><span class="o">.</span><span class="n">flag</span><span class="p">,</span>
+    <span class="n">custom_report_item</span><span class="o">.</span><span class="n">hours</span><span class="p">,</span>
+    <span class="n">custom_report_item</span><span class="o">.</span><span class="n">vessel_ids</span><span class="p">,</span>
+    <span class="n">custom_report_item</span><span class="o">.</span><span class="n">lat</span><span class="p">,</span>
+    <span class="n">custom_report_item</span><span class="o">.</span><span class="n">lon</span><span class="p">,</span>
+<span class="p">))</span>
+</pre></div>
+</div>
+<p><strong>Output:</strong></p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="p">(</span><span class="s1">&#39;2022-01&#39;</span><span class="p">,</span> <span class="s1">&#39;NOR&#39;</span><span class="p">,</span> <span class="mf">1.0</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="o">-</span><span class="mf">25.9</span><span class="p">,</span> <span class="o">-</span><span class="mf">76.3</span><span class="p">)</span>
+</pre></div>
+</div>
+</section>
+<section id="id8">
+<h3>Access the report data as a DataFrame<a class="headerlink" href="#id8" title="Link to this heading">¶</a></h3>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">custom_report_df</span> <span class="o">=</span> <span class="n">custom_report_result</span><span class="o">.</span><span class="n">df</span><span class="p">()</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="n">custom_report_df</span><span class="o">.</span><span class="n">info</span><span class="p">())</span>
+</pre></div>
+</div>
+<p><strong>Output:</strong></p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span>&lt;class &#39;pandas.DataFrame&#39;&gt;
+RangeIndex: 6740 entries, 0 to 6739
+Data columns (total 20 columns):
+ #   Column                   Non-Null Count  Dtype
+---  ------                   --------------  -----
+ 0   date                     6740 non-null   str
+ 1   detections               0 non-null      object
+ 2   flag                     6740 non-null   str
+ 3   gear_type                0 non-null      object
+ 4   hours                    6740 non-null   float64
+ 5   vessel_ids               6740 non-null   int64
+ 6   vessel_id                0 non-null      object
+ 7   vessel_type              0 non-null      object
+ 8   entry_timestamp          0 non-null      object
+ 9   exit_timestamp           0 non-null      object
+ 10  first_transmission_date  0 non-null      object
+ 11  last_transmission_date   0 non-null      object
+ 12  imo                      0 non-null      object
+ 13  mmsi                     0 non-null      object
+ 14  call_sign                0 non-null      object
+ 15  dataset                  0 non-null      object
+ 16  report_dataset           6740 non-null   str
+ 17  ship_name                0 non-null      object
+ 18  lat                      6740 non-null   float64
+ 19  lon                      6740 non-null   float64
+dtypes: float64(3), int64(1), object(13), str(3)
+memory usage: 1.0+ MB
 </pre></div>
 </div>
 </section>
@@ -955,9 +1114,14 @@ memory usage: 47.4+ MB
 <li><a class="reference internal" href="#id4">Access the report data as a DataFrame</a></li>
 </ul>
 </li>
-<li><a class="reference internal" href="#creating-a-report-create-report">Creating a Report (<code class="docutils literal notranslate"><span class="pre">create_report</span></code>)</a><ul>
+<li><a class="reference internal" href="#creating-a-generic-report-from-predefined-region-create-report">Creating a Generic Report from Predefined Region (<code class="docutils literal notranslate"><span class="pre">create_report</span></code>)</a><ul>
 <li><a class="reference internal" href="#id5">Access the report data as Pydantic models</a></li>
 <li><a class="reference internal" href="#id6">Access the report data as a DataFrame</a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#creating-a-generic-report-from-custom-region-create-report">Creating a Generic Report from Custom Region (<code class="docutils literal notranslate"><span class="pre">create_report</span></code>)</a><ul>
+<li><a class="reference internal" href="#id7">Access the report data as Pydantic models</a></li>
+<li><a class="reference internal" href="#id8">Access the report data as a DataFrame</a></li>
 </ul>
 </li>
 <li><a class="reference internal" href="#reference-data">Reference Data</a></li>
@@ -973,9 +1137,9 @@ memory usage: 47.4+ MB
       
     </aside>
   </div>
-</div><script src="../_static/documentation_options.js?v=9172181d"></script>
-    <script src="../_static/doctools.js?v=9bcbadda"></script>
-    <script src="../_static/sphinx_highlight.js?v=dc90522c"></script>
+</div><script src="../_static/documentation_options.js?v=e0a75244"></script>
+    <script src="../_static/doctools.js?v=fd6eb6e6"></script>
+    <script src="../_static/sphinx_highlight.js?v=6ffebe34"></script>
     <script src="../_static/scripts/furo.js?v=46bd48cc"></script>
     <script src="../_static/clipboard.min.js?v=a7894cd8"></script>
     <script src="../_static/copybutton.js?v=f281be69"></script>

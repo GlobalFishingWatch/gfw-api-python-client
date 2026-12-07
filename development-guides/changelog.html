@@ -6,11 +6,11 @@
 <link rel="index" title="Index" href="../genindex.html"><link rel="search" title="Search" href="../search.html"><link rel="next" title="License" href="license.html"><link rel="prev" title="Security" href="security.html">
         <link rel="prefetch" href="../_static/logo-primary.png" as="image">
 
-    <link rel="shortcut icon" href="../_static/favicon.ico"><!-- Generated with Sphinx 8.2.3 and Furo 2025.09.25 -->
-        <title>Changelog - Global Fishing Watch API Client documentation v1.4.0</title>
+    <link rel="shortcut icon" href="../_static/favicon.ico"><!-- Generated with Sphinx 9.0.4 and Furo 2025.12.19 -->
+        <title>Changelog - Global Fishing Watch API Client documentation v1.5.0</title>
       <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=d111a655" />
-    <link rel="stylesheet" type="text/css" href="../_static/styles/furo.css?v=580074bf" />
-    <link rel="stylesheet" type="text/css" href="../_static/mystnb.8ecb98da25f57f5357bf6f572d296f466b2cfe2517ffebfabe82451661e28f02.css" />
+    <link rel="stylesheet" type="text/css" href="../_static/styles/furo.css?v=7bdb33bb" />
+    <link rel="stylesheet" type="text/css" href="../_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
     <link rel="stylesheet" type="text/css" href="../_static/copybutton.css?v=76b2166b" />
     <link rel="stylesheet" type="text/css" href="../_static/tabs.css?v=4c969af8" />
     <link rel="stylesheet" type="text/css" href="../_static/styles/furo-extensions.css?v=8dab3a3b" />
@@ -165,7 +165,7 @@
       </label>
     </div>
     <div class="header-center">
-      <a href="../index.html"><div class="brand">Global Fishing Watch API Client documentation v1.4.0</div></a>
+      <a href="../index.html"><div class="brand">Global Fishing Watch API Client documentation v1.5.0</div></a>
     </div>
     <div class="header-right">
       <div class="theme-toggle-container theme-toggle-header">
@@ -456,17 +456,20 @@
 </li>
 </ul>
 </li>
+<li class="toctree-l1"><a class="reference external" href="https://github.com/GlobalFishingWatch/gfw-api-python-client/releases">Releases</a></li>
+<li class="toctree-l1"><a class="reference external" href="https://pypi.org/project/gfw-api-python-client/">PyPI</a></li>
+<li class="toctree-l1"><a class="reference external" href="https://anaconda.org/conda-forge/gfw-api-python-client">Conda</a></li>
 <li class="toctree-l1"><a class="reference external" href="https://github.com/GlobalFishingWatch/gfw-api-python-client">GitHub</a></li>
 </ul>
 <p class="caption" role="heading"><span class="caption-text">Useful Links</span></p>
 <ul>
 <li class="toctree-l1"><a class="reference external" href="https://globalfishingwatch.org/">Website</a></li>
 <li class="toctree-l1"><a class="reference external" href="https://globalfishingwatch.org/our-apis/">Our APIs</a></li>
-<li class="toctree-l1"><a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation#api-dataset">Datasets</a></li>
-<li class="toctree-l1"><a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation#data-caveat">Data Caveats</a></li>
-<li class="toctree-l1"><a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation#terms-of-use">Terms of Use</a></li>
+<li class="toctree-l1"><a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/key-concepts#api-dataset">Datasets</a></li>
+<li class="toctree-l1"><a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/data-caveats">Data Caveats</a></li>
+<li class="toctree-l1"><a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/docs/license-rate-limits#terms-of-use">Terms of Use</a></li>
 <li class="toctree-l1"><a class="reference external" href="https://globalfishingwatch.org/help-faqs/">FAQs</a></li>
-<li class="toctree-l1"><a class="reference external" href="https://globalfishingwatch.github.io/gfwr/">R package</a></li>
+<li class="toctree-l1"><a class="reference external" href="https://github.com/GlobalFishingWatch/gfwr">R package</a></li>
 </ul>
 
 </div>
@@ -508,10 +511,65 @@
           <section class="tex2jax_ignore mathjax_ignore" id="changelog">
 <h1>Changelog<a class="headerlink" href="#changelog" title="Link to this heading">¶</a></h1>
 <p>All notable changes to this project will be documented in this file.</p>
-<section id="v1-4-0-2026-01-13">
-<h2>v1.4.0 (2026-01-13)<a class="headerlink" href="#v1-4-0-2026-01-13" title="Link to this heading">¶</a></h2>
+<section id="v1-5-0-2026-12-07">
+<h2>v1.5.0 (2026-12-07)<a class="headerlink" href="#v1-5-0-2026-12-07" title="Link to this heading">¶</a></h2>
 <section id="feat">
 <h3>Feat<a class="headerlink" href="#feat" title="Link to this heading">¶</a></h3>
+<ul class="simple">
+<li><p><strong>vessels</strong>: add support for v3.0 vessel identity dataset</p></li>
+<li><p><strong>fourwings</strong>: add support for v3.0 report datasets</p></li>
+<li><p><strong>events</strong>: add support for v3.0 and v3.1 event datasets</p></li>
+<li><p><strong>fourwings</strong>: add support for versioned report datasets</p></li>
+<li><p><strong>events</strong>: add support for versioned event datasets</p></li>
+<li><p><strong>bulk-downloads</strong>: add support for versioned fixed infrastructure data datasets</p></li>
+<li><p><strong>vessels</strong>: add support for versioned vessel identity datasets</p></li>
+<li><p><strong>insights</strong>: add support for longline set event insights</p></li>
+<li><p><strong>bulk-downloads</strong>: add dataset filtering to get all bulk reports</p></li>
+<li><p><strong>bulk-downloads</strong>: expose dataset filtering and tracking on bulk reports</p></li>
+<li><p><strong>events</strong>: introduce EventResult base class and utility properties</p></li>
+<li><p><strong>fourwings</strong>: add utility properties to FourWingsReportResult</p></li>
+<li><p><strong>vessels</strong>: add matched transmission dates and improve matched vessel ids to Result</p></li>
+<li><p><strong>http</strong>: add flat_map utility to Result</p></li>
+<li><p><strong>vessels</strong>: introduce VesselResult base class and vessel_ids property</p></li>
+<li><p><strong>http</strong>: add collection and mapping utilities to Result</p></li>
+<li><p><strong>datasets</strong>: add GeoJson support for SAR fixed infrastructure API endpoint</p></li>
+<li><p>unify GeoJson usage across resources</p></li>
+<li><p><strong>core</strong>: add GeoJson to_geometry helper and expand geometry test fixtures</p></li>
+<li><p><strong>core</strong>: add unified GeoJson source parsing, validation, and protocol support</p></li>
+<li><p><strong>core</strong>: expand GeoJson model to support GeometryCollection</p></li>
+<li><p><strong>insights</strong>: improve insights API models, request handling, and documentation</p></li>
+<li><p><strong>http</strong>: add lazy iteration and improve predicate-based filter and find</p></li>
+<li><p><strong>insights</strong>: extend vessel identity response models with FLAG and MOU support</p></li>
+<li><p><strong>insights</strong>: add new vessel identity insight types</p></li>
+<li><p><strong>events</strong>: normalize GeoJSON input using GeoJson model</p></li>
+<li><p><strong>fourwings</strong>: normalize GeoJSON input using GeoJson model</p></li>
+<li><p><strong>bulk-downloads</strong>: normalize GeoJSON input using GeoJson model</p></li>
+<li><p><strong>core</strong>: add GeoJson model for custom regions of interest</p></li>
+<li><p><strong>references</strong>: add field filters for EEZ, MPA, and RFMO regions endpoints</p></li>
+<li><p><strong>http</strong>: add predicate-based find method to Result</p></li>
+<li><p><strong>http</strong>: add predicate-based filter method to Result</p></li>
+<li><p><strong>core</strong>: add Region model and RegionDataset enum</p></li>
+<li><p><strong>references</strong>: enhance regions models, fixtures, and documentation</p></li>
+</ul>
+</section>
+<section id="refactor">
+<h3>Refactor<a class="headerlink" href="#refactor" title="Link to this heading">¶</a></h3>
+<ul class="simple">
+<li><p><strong>http</strong>: validate Result <strong>add</strong> iterable items</p></li>
+<li><p>support Region usage across resources and loosen kwargs typing</p></li>
+<li><p><strong>http</strong>: optimize Result length checking and return NotImplemented in <strong>add</strong></p></li>
+<li><p><strong>http</strong>: replace Result extend with immutable <strong>add</strong> method</p></li>
+<li><p><strong>events</strong>: migrate geojson handling to only Geometry model</p></li>
+<li><p><strong>bulk-downloads</strong>: migrate geojson handling to only Geometry model</p></li>
+<li><p>unify region request models and expand caveats docstrings</p></li>
+<li><p><strong>references</strong>: unify region items with Region base model</p></li>
+</ul>
+</section>
+</section>
+<section id="v1-4-0-2026-01-13">
+<h2>v1.4.0 (2026-01-13)<a class="headerlink" href="#v1-4-0-2026-01-13" title="Link to this heading">¶</a></h2>
+<section id="id1">
+<h3>Feat<a class="headerlink" href="#id1" title="Link to this heading">¶</a></h3>
 <ul class="simple">
 <li><p><strong>bulk-downloads</strong>: implement bulk report query API endpoints and models</p></li>
 <li><p><strong>bulk-downloads</strong>: implement bulk report API endpoints</p></li>
@@ -531,14 +589,14 @@
 </section>
 <section id="v1-3-0-2025-09-17">
 <h2>v1.3.0 (2025-09-17)<a class="headerlink" href="#v1-3-0-2025-09-17" title="Link to this heading">¶</a></h2>
-<section id="id1">
-<h3>Feat<a class="headerlink" href="#id1" title="Link to this heading">¶</a></h3>
+<section id="id2">
+<h3>Feat<a class="headerlink" href="#id2" title="Link to this heading">¶</a></h3>
 <ul class="simple">
 <li><p><strong>fourwings</strong>: add <code class="docutils literal notranslate"><span class="pre">distance_from_port_km</span></code> param to report requests</p></li>
 </ul>
 </section>
-<section id="refactor">
-<h3>Refactor<a class="headerlink" href="#refactor" title="Link to this heading">¶</a></h3>
+<section id="id3">
+<h3>Refactor<a class="headerlink" href="#id3" title="Link to this heading">¶</a></h3>
 <ul class="simple">
 <li><p><strong>events</strong>: remove <code class="docutils literal notranslate"><span class="pre">gap_intentional_disabling</span></code> parameter from requests and tests</p></li>
 </ul>
@@ -546,8 +604,8 @@
 </section>
 <section id="v1-2-0-2025-09-02">
 <h2>v1.2.0 (2025-09-02)<a class="headerlink" href="#v1-2-0-2025-09-02" title="Link to this heading">¶</a></h2>
-<section id="id2">
-<h3>Feat<a class="headerlink" href="#id2" title="Link to this heading">¶</a></h3>
+<section id="id4">
+<h3>Feat<a class="headerlink" href="#id4" title="Link to this heading">¶</a></h3>
 <ul class="simple">
 <li><p><strong>fourwings</strong>: add methods to create AIS and SAR presence reports</p></li>
 <li><p><strong>fourwings</strong>: support AIS vessel presence dataset in create report API</p></li>
@@ -556,8 +614,8 @@
 </section>
 <section id="v1-1-0-2025-06-08">
 <h2>v1.1.0 (2025-06-08)<a class="headerlink" href="#v1-1-0-2025-06-08" title="Link to this heading">¶</a></h2>
-<section id="id3">
-<h3>Feat<a class="headerlink" href="#id3" title="Link to this heading">¶</a></h3>
+<section id="id5">
+<h3>Feat<a class="headerlink" href="#id5" title="Link to this heading">¶</a></h3>
 <ul class="simple">
 <li><p>add support for Python 3.11</p></li>
 <li><p><strong>datasets</strong>: implement get SAR fixed infrastructure API endpoint</p></li>
@@ -566,8 +624,8 @@
 </section>
 <section id="v1-0-1-2025-04-11">
 <h2>v1.0.1 (2025-04-11)<a class="headerlink" href="#v1-0-1-2025-04-11" title="Link to this heading">¶</a></h2>
-<section id="id4">
-<h3>Feat<a class="headerlink" href="#id4" title="Link to this heading">¶</a></h3>
+<section id="id6">
+<h3>Feat<a class="headerlink" href="#id6" title="Link to this heading">¶</a></h3>
 <ul class="simple">
 <li><p><strong>events</strong>: implement get events and get events stats API endpoints</p></li>
 <li><p><strong>vessels</strong>: implement search and get by ids API endpoints</p></li>
@@ -587,8 +645,8 @@
 <li><p><strong>core</strong>: introduce <code class="docutils literal notranslate"><span class="pre">BaseModel</span></code> for domain data models</p></li>
 </ul>
 </section>
-<section id="id5">
-<h3>Refactor<a class="headerlink" href="#id5" title="Link to this heading">¶</a></h3>
+<section id="id7">
+<h3>Refactor<a class="headerlink" href="#id7" title="Link to this heading">¶</a></h3>
 <ul class="simple">
 <li><p><strong>fourwings</strong>: rename get_report to create_report</p></li>
 <li><p><strong>exceptions</strong>: define GFWAPIClientError default error message a constant</p></li>
@@ -655,27 +713,32 @@
           <div class="toc-tree">
             <ul>
 <li><a class="reference internal" href="#">Changelog</a><ul>
-<li><a class="reference internal" href="#v1-4-0-2026-01-13">v1.4.0 (2026-01-13)</a><ul>
+<li><a class="reference internal" href="#v1-5-0-2026-12-07">v1.5.0 (2026-12-07)</a><ul>
 <li><a class="reference internal" href="#feat">Feat</a></li>
+<li><a class="reference internal" href="#refactor">Refactor</a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#v1-4-0-2026-01-13">v1.4.0 (2026-01-13)</a><ul>
+<li><a class="reference internal" href="#id1">Feat</a></li>
 <li><a class="reference internal" href="#fix">Fix</a></li>
 </ul>
 </li>
 <li><a class="reference internal" href="#v1-3-0-2025-09-17">v1.3.0 (2025-09-17)</a><ul>
-<li><a class="reference internal" href="#id1">Feat</a></li>
-<li><a class="reference internal" href="#refactor">Refactor</a></li>
+<li><a class="reference internal" href="#id2">Feat</a></li>
+<li><a class="reference internal" href="#id3">Refactor</a></li>
 </ul>
 </li>
 <li><a class="reference internal" href="#v1-2-0-2025-09-02">v1.2.0 (2025-09-02)</a><ul>
-<li><a class="reference internal" href="#id2">Feat</a></li>
+<li><a class="reference internal" href="#id4">Feat</a></li>
 </ul>
 </li>
 <li><a class="reference internal" href="#v1-1-0-2025-06-08">v1.1.0 (2025-06-08)</a><ul>
-<li><a class="reference internal" href="#id3">Feat</a></li>
+<li><a class="reference internal" href="#id5">Feat</a></li>
 </ul>
 </li>
 <li><a class="reference internal" href="#v1-0-1-2025-04-11">v1.0.1 (2025-04-11)</a><ul>
-<li><a class="reference internal" href="#id4">Feat</a></li>
-<li><a class="reference internal" href="#id5">Refactor</a></li>
+<li><a class="reference internal" href="#id6">Feat</a></li>
+<li><a class="reference internal" href="#id7">Refactor</a></li>
 </ul>
 </li>
 </ul>
@@ -689,9 +752,9 @@
       
     </aside>
   </div>
-</div><script src="../_static/documentation_options.js?v=9172181d"></script>
-    <script src="../_static/doctools.js?v=9bcbadda"></script>
-    <script src="../_static/sphinx_highlight.js?v=dc90522c"></script>
+</div><script src="../_static/documentation_options.js?v=e0a75244"></script>
+    <script src="../_static/doctools.js?v=fd6eb6e6"></script>
+    <script src="../_static/sphinx_highlight.js?v=6ffebe34"></script>
     <script src="../_static/scripts/furo.js?v=46bd48cc"></script>
     <script src="../_static/clipboard.min.js?v=a7894cd8"></script>
     <script src="../_static/copybutton.js?v=f281be69"></script>

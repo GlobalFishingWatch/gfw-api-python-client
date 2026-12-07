@@ -6,11 +6,11 @@
 <link rel="index" title="Index" href="genindex.html"><link rel="search" title="Search" href="search.html"><link rel="next" title="Usage Guides" href="usage-guides/index.html"><link rel="prev" title="Getting Started" href="getting-started.html">
         <link rel="prefetch" href="_static/logo-primary.png" as="image">
 
-    <link rel="shortcut icon" href="_static/favicon.ico"><!-- Generated with Sphinx 8.2.3 and Furo 2025.09.25 -->
-        <title>Installation - Global Fishing Watch API Client documentation v1.4.0</title>
+    <link rel="shortcut icon" href="_static/favicon.ico"><!-- Generated with Sphinx 9.0.4 and Furo 2025.12.19 -->
+        <title>Installation - Global Fishing Watch API Client documentation v1.5.0</title>
       <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=d111a655" />
-    <link rel="stylesheet" type="text/css" href="_static/styles/furo.css?v=580074bf" />
-    <link rel="stylesheet" type="text/css" href="_static/mystnb.8ecb98da25f57f5357bf6f572d296f466b2cfe2517ffebfabe82451661e28f02.css" />
+    <link rel="stylesheet" type="text/css" href="_static/styles/furo.css?v=7bdb33bb" />
+    <link rel="stylesheet" type="text/css" href="_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
     <link rel="stylesheet" type="text/css" href="_static/copybutton.css?v=76b2166b" />
     <link rel="stylesheet" type="text/css" href="_static/tabs.css?v=4c969af8" />
     <link rel="stylesheet" type="text/css" href="_static/styles/furo-extensions.css?v=8dab3a3b" />
@@ -165,7 +165,7 @@
       </label>
     </div>
     <div class="header-center">
-      <a href="index.html"><div class="brand">Global Fishing Watch API Client documentation v1.4.0</div></a>
+      <a href="index.html"><div class="brand">Global Fishing Watch API Client documentation v1.5.0</div></a>
     </div>
     <div class="header-right">
       <div class="theme-toggle-container theme-toggle-header">
@@ -456,17 +456,20 @@
 </li>
 </ul>
 </li>
+<li class="toctree-l1"><a class="reference external" href="https://github.com/GlobalFishingWatch/gfw-api-python-client/releases">Releases</a></li>
+<li class="toctree-l1"><a class="reference external" href="https://pypi.org/project/gfw-api-python-client/">PyPI</a></li>
+<li class="toctree-l1"><a class="reference external" href="https://anaconda.org/conda-forge/gfw-api-python-client">Conda</a></li>
 <li class="toctree-l1"><a class="reference external" href="https://github.com/GlobalFishingWatch/gfw-api-python-client">GitHub</a></li>
 </ul>
 <p class="caption" role="heading"><span class="caption-text">Useful Links</span></p>
 <ul>
 <li class="toctree-l1"><a class="reference external" href="https://globalfishingwatch.org/">Website</a></li>
 <li class="toctree-l1"><a class="reference external" href="https://globalfishingwatch.org/our-apis/">Our APIs</a></li>
-<li class="toctree-l1"><a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation#api-dataset">Datasets</a></li>
-<li class="toctree-l1"><a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation#data-caveat">Data Caveats</a></li>
-<li class="toctree-l1"><a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation#terms-of-use">Terms of Use</a></li>
+<li class="toctree-l1"><a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/key-concepts#api-dataset">Datasets</a></li>
+<li class="toctree-l1"><a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/data-caveats">Data Caveats</a></li>
+<li class="toctree-l1"><a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/docs/license-rate-limits#terms-of-use">Terms of Use</a></li>
 <li class="toctree-l1"><a class="reference external" href="https://globalfishingwatch.org/help-faqs/">FAQs</a></li>
-<li class="toctree-l1"><a class="reference external" href="https://globalfishingwatch.github.io/gfwr/">R package</a></li>
+<li class="toctree-l1"><a class="reference external" href="https://github.com/GlobalFishingWatch/gfwr">R package</a></li>
 </ul>
 
 </div>
@@ -513,15 +516,20 @@
 <p>Before you begin, ensure you have the following installed on your system:</p>
 <ul class="simple">
 <li><p><strong>Python</strong> &gt;= 3.11 (<a class="reference external" href="https://www.python.org/downloads/">Download Python</a>)</p></li>
-<li><p><strong>pip</strong> &gt;= 25 (<a class="reference external" href="https://pip.pypa.io/en/stable/installation/">Upgrade pip</a>)</p></li>
+<li><p><strong>pip</strong> &gt;= 25 (<a class="reference external" href="https://pip.pypa.io/en/stable/installation/">Upgrade pip</a>), or <strong>Conda</strong> &gt;= 26 (<a class="reference external" href="https://docs.conda.io/projects/conda/en/latest/index.html">Installing Conda</a> - <a class="reference external" href="https://docs.conda.io/projects/conda/en/latest/user-guide/install/index.html#term-Miniforge">Miniforge</a> distribution is recommended)</p></li>
 <li><p><strong>Virtual Environment Tool</strong> (<a class="reference external" href="https://docs.python.org/3/library/venv.html">venv</a>)</p></li>
 </ul>
 </section>
 <section id="creating-and-activating-a-virtual-environment">
 <h2>Creating and Activating a Virtual Environment<a class="headerlink" href="#creating-and-activating-a-virtual-environment" title="Link to this heading">¶</a></h2>
 <p>Using a virtual environment helps avoid conflicts with other Python projects and ensures that the dependencies for the <code class="docutils literal notranslate"><span class="pre">gfw-api-python-client</span></code> are managed separately.</p>
+<section id="using-venv-pip-users">
+<h3>Using <code class="docutils literal notranslate"><span class="pre">venv</span></code> (pip users)<a class="headerlink" href="#using-venv-pip-users" title="Link to this heading">¶</a></h3>
+<p>The built-in
+<a class="reference external" href="https://docs.python.org/3/library/venv.html"><code class="docutils literal notranslate"><span class="pre">venv</span></code></a>
+module is the recommended option when installing the package with <code class="docutils literal notranslate"><span class="pre">pip</span></code>.</p>
 <section id="on-macos-and-linux">
-<h3>On macOS and Linux<a class="headerlink" href="#on-macos-and-linux" title="Link to this heading">¶</a></h3>
+<h4>On macOS and Linux<a class="headerlink" href="#on-macos-and-linux" title="Link to this heading">¶</a></h4>
 <ul>
 <li><p>Open your terminal and navigate to the directory where you want to create your project.</p></li>
 <li><p>Create a new virtual environment named <code class="docutils literal notranslate"><span class="pre">.venv</span></code>:</p>
@@ -538,7 +546,7 @@
 <p>Your terminal prompt should now be prefixed with <code class="docutils literal notranslate"><span class="pre">(.venv)</span></code>, indicating that the virtual environment is active.</p>
 </section>
 <section id="on-windows">
-<h3>On Windows<a class="headerlink" href="#on-windows" title="Link to this heading">¶</a></h3>
+<h4>On Windows<a class="headerlink" href="#on-windows" title="Link to this heading">¶</a></h4>
 <ul>
 <li><p>Open Command Prompt or PowerShell and navigate to the directory where you want to create your project.</p></li>
 <li><p>Create a new virtual environment named <code class="docutils literal notranslate"><span class="pre">.venv</span></code>:</p>
@@ -555,6 +563,19 @@
 <p>Your terminal prompt should now be prefixed with <code class="docutils literal notranslate"><span class="pre">(.venv)</span></code>, indicating that the virtual environment is active.</p>
 </section>
 </section>
+<section id="using-conda">
+<h3>Using Conda<a class="headerlink" href="#using-conda" title="Link to this heading">¶</a></h3>
+<p>If you use <a class="reference external" href="https://conda.io/en/latest/">Conda</a> (<a class="reference external" href="https://docs.conda.io/projects/conda/en/latest/user-guide/install/index.html#term-Miniforge">Miniforge</a> distribution is recommended), create and activate a dedicated environment before installing the package:</p>
+<div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>conda<span class="w"> </span>create<span class="w"> </span>-n<span class="w"> </span>gfw<span class="w"> </span><span class="nv">python</span><span class="o">=</span><span class="m">3</span>.11
+conda<span class="w"> </span>activate<span class="w"> </span>gfw
+
+conda<span class="w"> </span>config<span class="w"> </span>--add<span class="w"> </span>channels<span class="w"> </span>conda-forge
+conda<span class="w"> </span>config<span class="w"> </span>--set<span class="w"> </span>channel_priority<span class="w"> </span>strict
+</pre></div>
+</div>
+<p>Your terminal prompt should now be prefixed with <code class="docutils literal notranslate"><span class="pre">(gfw)</span></code>, indicating that the virtual environment is active.</p>
+</section>
+</section>
 <section id="installation-methods">
 <h2>Installation Methods<a class="headerlink" href="#installation-methods" title="Link to this heading">¶</a></h2>
 <p>Choose one of the following methods to install the <code class="docutils literal notranslate"><span class="pre">gfw-api-python-client</span></code>.</p>
@@ -565,6 +586,14 @@
 </pre></div>
 </div>
 <p><code class="docutils literal notranslate"><span class="pre">pip</span></code> will automatically download and install the <code class="docutils literal notranslate"><span class="pre">gfw-api-python-client</span></code> and its required dependencies.</p>
+</section>
+<section id="installing-from-conda-conda-forge">
+<h3>Installing from Conda (<code class="docutils literal notranslate"><span class="pre">conda-forge</span></code>)<a class="headerlink" href="#installing-from-conda-conda-forge" title="Link to this heading">¶</a></h3>
+<p>This method installs the stable, pre-packaged version of the <code class="docutils literal notranslate"><span class="pre">gfw-api-python-client</span></code> from the <a class="reference external" href="https://anaconda.org/conda-forge/gfw-api-python-client">Conda</a> package manager.</p>
+<div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>conda<span class="w"> </span>install<span class="w"> </span>-c<span class="w"> </span>conda-forge<span class="w"> </span>gfw-api-python-client
+</pre></div>
+</div>
+<p><code class="docutils literal notranslate"><span class="pre">conda</span></code> will automatically download and install the <code class="docutils literal notranslate"><span class="pre">gfw-api-python-client</span></code> and its required dependencies.</p>
 </section>
 <section id="installing-from-source">
 <h3>Installing from Source<a class="headerlink" href="#installing-from-source" title="Link to this heading">¶</a></h3>
@@ -591,6 +620,13 @@
 <h3>Updating a pip Installation<a class="headerlink" href="#updating-a-pip-installation" title="Link to this heading">¶</a></h3>
 <p>To upgrade an existing installation to the latest version available on PyPI:</p>
 <div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>python<span class="w"> </span>-m<span class="w"> </span>pip<span class="w"> </span>install<span class="w"> </span>--upgrade<span class="w"> </span>gfw-api-python-client
+</pre></div>
+</div>
+</section>
+<section id="updating-a-conda-conda-forge-installation">
+<h3>Updating a Conda (<code class="docutils literal notranslate"><span class="pre">conda-forge</span></code>) Installation<a class="headerlink" href="#updating-a-conda-conda-forge-installation" title="Link to this heading">¶</a></h3>
+<p>To upgrade an existing installation to the latest version available on Conda:</p>
+<div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>conda<span class="w"> </span>update<span class="w"> </span>-c<span class="w"> </span>conda-forge<span class="w"> </span>gfw-api-python-client
 </pre></div>
 </div>
 </section>
@@ -697,17 +733,23 @@
 <li><a class="reference internal" href="#">Installation</a><ul>
 <li><a class="reference internal" href="#prerequisites">Prerequisites</a></li>
 <li><a class="reference internal" href="#creating-and-activating-a-virtual-environment">Creating and Activating a Virtual Environment</a><ul>
+<li><a class="reference internal" href="#using-venv-pip-users">Using <code class="docutils literal notranslate"><span class="pre">venv</span></code> (pip users)</a><ul>
 <li><a class="reference internal" href="#on-macos-and-linux">On macOS and Linux</a></li>
 <li><a class="reference internal" href="#on-windows">On Windows</a></li>
 </ul>
 </li>
+<li><a class="reference internal" href="#using-conda">Using Conda</a></li>
+</ul>
+</li>
 <li><a class="reference internal" href="#installation-methods">Installation Methods</a><ul>
 <li><a class="reference internal" href="#installing-the-latest-release-via-pip-recommended">Installing the Latest Release via pip (Recommended)</a></li>
+<li><a class="reference internal" href="#installing-from-conda-conda-forge">Installing from Conda (<code class="docutils literal notranslate"><span class="pre">conda-forge</span></code>)</a></li>
 <li><a class="reference internal" href="#installing-from-source">Installing from Source</a></li>
 </ul>
 </li>
 <li><a class="reference internal" href="#updating-the-package">Updating the Package</a><ul>
 <li><a class="reference internal" href="#updating-a-pip-installation">Updating a pip Installation</a></li>
+<li><a class="reference internal" href="#updating-a-conda-conda-forge-installation">Updating a Conda (<code class="docutils literal notranslate"><span class="pre">conda-forge</span></code>) Installation</a></li>
 <li><a class="reference internal" href="#updating-an-installation-from-source">Updating an Installation from Source</a></li>
 </ul>
 </li>
@@ -724,9 +766,9 @@
       
     </aside>
   </div>
-</div><script src="_static/documentation_options.js?v=9172181d"></script>
-    <script src="_static/doctools.js?v=9bcbadda"></script>
-    <script src="_static/sphinx_highlight.js?v=dc90522c"></script>
+</div><script src="_static/documentation_options.js?v=e0a75244"></script>
+    <script src="_static/doctools.js?v=fd6eb6e6"></script>
+    <script src="_static/sphinx_highlight.js?v=6ffebe34"></script>
     <script src="_static/scripts/furo.js?v=46bd48cc"></script>
     <script src="_static/clipboard.min.js?v=a7894cd8"></script>
     <script src="_static/copybutton.js?v=f281be69"></script>

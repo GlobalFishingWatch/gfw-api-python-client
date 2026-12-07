@@ -131,6 +131,13 @@ API
 
       .. autodoc2-docstring:: gfwapiclient.resources.bulk_downloads.base.models.response.BulkReportItem.id
 
+   .. py:attribute:: dataset
+      :canonical: gfwapiclient.resources.bulk_downloads.base.models.response.BulkReportItem.dataset
+      :type: typing.Optional[str]
+      :value: 'Field(...)'
+
+      .. autodoc2-docstring:: gfwapiclient.resources.bulk_downloads.base.models.response.BulkReportItem.dataset
+
    .. py:attribute:: name
       :canonical: gfwapiclient.resources.bulk_downloads.base.models.response.BulkReportItem.name
       :type: typing.Optional[str]

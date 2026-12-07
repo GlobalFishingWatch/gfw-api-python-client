@@ -6,11 +6,11 @@
 <link rel="index" title="Index" href="../genindex.html"><link rel="search" title="Search" href="../search.html"><link rel="next" title="Events API" href="events-api.html"><link rel="prev" title="4Wings API" href="4wings-api.html">
         <link rel="prefetch" href="../_static/logo-primary.png" as="image">
 
-    <link rel="shortcut icon" href="../_static/favicon.ico"><!-- Generated with Sphinx 8.2.3 and Furo 2025.09.25 -->
-        <title>Vessels API - Global Fishing Watch API Client documentation v1.4.0</title>
+    <link rel="shortcut icon" href="../_static/favicon.ico"><!-- Generated with Sphinx 9.0.4 and Furo 2025.12.19 -->
+        <title>Vessels API - Global Fishing Watch API Client documentation v1.5.0</title>
       <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=d111a655" />
-    <link rel="stylesheet" type="text/css" href="../_static/styles/furo.css?v=580074bf" />
-    <link rel="stylesheet" type="text/css" href="../_static/mystnb.8ecb98da25f57f5357bf6f572d296f466b2cfe2517ffebfabe82451661e28f02.css" />
+    <link rel="stylesheet" type="text/css" href="../_static/styles/furo.css?v=7bdb33bb" />
+    <link rel="stylesheet" type="text/css" href="../_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
     <link rel="stylesheet" type="text/css" href="../_static/copybutton.css?v=76b2166b" />
     <link rel="stylesheet" type="text/css" href="../_static/tabs.css?v=4c969af8" />
     <link rel="stylesheet" type="text/css" href="../_static/styles/furo-extensions.css?v=8dab3a3b" />
@@ -165,7 +165,7 @@
       </label>
     </div>
     <div class="header-center">
-      <a href="../index.html"><div class="brand">Global Fishing Watch API Client documentation v1.4.0</div></a>
+      <a href="../index.html"><div class="brand">Global Fishing Watch API Client documentation v1.5.0</div></a>
     </div>
     <div class="header-right">
       <div class="theme-toggle-container theme-toggle-header">
@@ -456,17 +456,20 @@
 </li>
 </ul>
 </li>
+<li class="toctree-l1"><a class="reference external" href="https://github.com/GlobalFishingWatch/gfw-api-python-client/releases">Releases</a></li>
+<li class="toctree-l1"><a class="reference external" href="https://pypi.org/project/gfw-api-python-client/">PyPI</a></li>
+<li class="toctree-l1"><a class="reference external" href="https://anaconda.org/conda-forge/gfw-api-python-client">Conda</a></li>
 <li class="toctree-l1"><a class="reference external" href="https://github.com/GlobalFishingWatch/gfw-api-python-client">GitHub</a></li>
 </ul>
 <p class="caption" role="heading"><span class="caption-text">Useful Links</span></p>
 <ul>
 <li class="toctree-l1"><a class="reference external" href="https://globalfishingwatch.org/">Website</a></li>
 <li class="toctree-l1"><a class="reference external" href="https://globalfishingwatch.org/our-apis/">Our APIs</a></li>
-<li class="toctree-l1"><a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation#api-dataset">Datasets</a></li>
-<li class="toctree-l1"><a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation#data-caveat">Data Caveats</a></li>
-<li class="toctree-l1"><a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation#terms-of-use">Terms of Use</a></li>
+<li class="toctree-l1"><a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/key-concepts#api-dataset">Datasets</a></li>
+<li class="toctree-l1"><a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/data-caveats">Data Caveats</a></li>
+<li class="toctree-l1"><a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/docs/license-rate-limits#terms-of-use">Terms of Use</a></li>
 <li class="toctree-l1"><a class="reference external" href="https://globalfishingwatch.org/help-faqs/">FAQs</a></li>
-<li class="toctree-l1"><a class="reference external" href="https://globalfishingwatch.github.io/gfwr/">R package</a></li>
+<li class="toctree-l1"><a class="reference external" href="https://github.com/GlobalFishingWatch/gfwr">R package</a></li>
 </ul>
 
 </div>
@@ -508,10 +511,18 @@
           <section class="tex2jax_ignore mathjax_ignore" id="vessels-api">
 <h1>Vessels API<a class="headerlink" href="#vessels-api" title="Link to this heading">¶</a></h1>
 <p><a href="https://colab.research.google.com/github/GlobalFishingWatch/gfw-api-python-client/blob/develop/notebooks/usage-guides/vessels-api.ipynb" target="_parent"><img alt="Open In Colab" src="https://colab.research.google.com/assets/colab-badge.svg" /></a></p>
-<p>This guide provides detailed instructions on how to use the <a class="reference external" href="https://github.com/GlobalFishingWatch/gfw-api-python-client">gfw-api-python-client</a> to access information about vessels. The <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation#vessels-api">Vessels API</a> allows you to search for vessels, retrieve lists of vessels by their IDs, and get detailed information for a specific vessel, drawing from various datasets like identity, authorizations, and ownership. Here is a <a class="reference external" href="https://github.com/GlobalFishingWatch/gfw-api-python-client/blob/develop/notebooks/usage-guides/vessels-api.ipynb">Jupyter Notebook</a> version of this guide with more usage examples.</p>
+<p>This guide provides detailed instructions on how to use the <a class="reference external" href="https://github.com/GlobalFishingWatch/gfw-api-python-client">gfw-api-python-client</a> to access information about vessels. The <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/docs/v3/vessels">Vessels API</a> allows you to search for vessels, retrieve lists of vessels by their IDs, and get detailed information for a specific vessel, drawing from various datasets like identity, authorizations, and ownership. Here is a <a class="reference external" href="https://github.com/GlobalFishingWatch/gfw-api-python-client/blob/develop/notebooks/usage-guides/vessels-api.ipynb">Jupyter Notebook</a> version of this guide with more usage examples.</p>
 <blockquote>
-<div><p><strong>Note:</strong> See the <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation#api-dataset">Datasets</a>, <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation#vessel-api-vessel-identity-information">Vessel Data Caveats</a>, and <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation#terms-of-use">Terms of Use</a> pages in the <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation#introduction">GFW API documentation</a> for details on GFW data, API licenses, and rate limits.</p>
+<div><p><strong>Note:</strong> See the <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/key-concepts#api-dataset">Datasets</a>, <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/data-caveats#vessel-api---vessel-identity-information">Vessel Data Caveats</a>, and <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/docs/license-rate-limits#terms-of-use">Terms of Use</a> pages in the <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/">GFW API documentation</a> for details on GFW data, API licenses, and rate limits.</p>
 </div></blockquote>
+<blockquote>
+<p><strong>Important – Supported datasets and versions</strong></p>
+<ul class="simple">
+<li><p><strong>Recommended (default):</strong> <code class="docutils literal notranslate"><span class="pre">public-global-vessel-identity:latest</span></code></p></li>
+<li><p><strong>Specific versions:</strong> <code class="docutils literal notranslate"><span class="pre">public-global-vessel-identity:v5.0</span></code>, <code class="docutils literal notranslate"><span class="pre">public-global-vessel-identity:v4.0</span></code>, <code class="docutils literal notranslate"><span class="pre">public-global-vessel-identity:v3.0</span></code></p></li>
+</ul>
+<p>If no <code class="docutils literal notranslate"><span class="pre">datasets</span></code> are specified on <code class="docutils literal notranslate"><span class="pre">datasets</span></code> parameter, the <a class="reference external" href="https://github.com/GlobalFishingWatch/gfw-api-python-client">gfw-api-python-client</a> uses the <code class="docutils literal notranslate"><span class="pre">latest</span></code> alias by default. We recommend using <code class="docutils literal notranslate"><span class="pre">latest</span></code> to automatically access the most recent data improvements. Specific versions support reproducibility but may be deprecated and eventually retired. See the <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/key-concepts#api-dataset">Datasets</a> page in the <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/">GFW API documentation</a> for details on supported GFW datasets and versioning.</p>
+</blockquote>
 <section id="prerequisites">
 <h2>Prerequisites<a class="headerlink" href="#prerequisites" title="Link to this heading">¶</a></h2>
 <ul class="simple">
@@ -538,6 +549,9 @@
 </div>
 <p>The <code class="docutils literal notranslate"><span class="pre">gfw_client.vessels</span></code> object provides methods to search for and retrieve vessel information. Each of these methods returns a <code class="docutils literal notranslate"><span class="pre">result</span></code> object, which offers convenient ways to access the data as Pydantic models using <code class="docutils literal notranslate"><span class="pre">.data()</span></code> or as pandas DataFrames using <code class="docutils literal notranslate"><span class="pre">.df()</span></code>.</p>
 <blockquote>
+<div><p><strong>Note:</strong> It is recommended to prioritize vessels that include both <code class="docutils literal notranslate"><span class="pre">registry_info</span></code> and <code class="docutils literal notranslate"><span class="pre">self_reported_info</span></code> (AIS), as this indicates a successful match between registry data and AIS information. See how the <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/docs/v3/vessels">Vessels API</a> is used in the <a class="reference external" href="https://globalfishingwatch.org/map/">Vessel Viewer</a> <a class="reference external" href="https://globalfishingwatch.org/our-apis/assets/2024_Vessel_Viewer_and_APIs_behind_It.pdf">here</a>. Use the <code class="docutils literal notranslate"><span class="pre">vessel_ids</span></code> property of the <code class="docutils literal notranslate"><span class="pre">result</span></code> object returned by <code class="docutils literal notranslate"><span class="pre">gfw_client.vessels</span></code> methods as a shortcut to obtain the <code class="docutils literal notranslate"><span class="pre">matched</span> <span class="pre">vessel</span> <span class="pre">IDs</span></code>, which can then be passed directly to the <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/docs/v3/insights">Insights API</a> and <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/docs/v3/events">Events API</a> methods.</p>
+</div></blockquote>
+<blockquote>
 <div><p><strong>Tip:</strong> Use <a class="reference external" href="https://ipython.readthedocs.io/en/stable/">IPython</a> or Python 3.11+ with <code class="docutils literal notranslate"><span class="pre">python</span> <span class="pre">-m</span> <span class="pre">asyncio</span></code> to run <code class="docutils literal notranslate"><span class="pre">gfw-api-python-client</span></code> code interactively, as these environments support executing <code class="docutils literal notranslate"><span class="pre">async</span></code> / <code class="docutils literal notranslate"><span class="pre">await</span></code> expressions directly in the console.</p>
 </div></blockquote>
 </section>
@@ -545,11 +559,26 @@
 <h2>Searching for Vessels (<code class="docutils literal notranslate"><span class="pre">search_vessels</span></code>)<a class="headerlink" href="#searching-for-vessels-search-vessels" title="Link to this heading">¶</a></h2>
 <p>The <code class="docutils literal notranslate"><span class="pre">search_vessels()</span></code> method allows you to find vessels based on a query and various filters within specified datasets.</p>
 <div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">vessel_search_result</span> <span class="o">=</span> <span class="k">await</span> <span class="n">gfw_client</span><span class="o">.</span><span class="n">vessels</span><span class="o">.</span><span class="n">search_vessels</span><span class="p">(</span>
-    <span class="n">where</span><span class="o">=</span><span class="s2">&quot;ssvid=&#39;775998121&#39; AND shipname=&#39;DON TITO&#39;&quot;</span><span class="p">,</span>
+    <span class="n">where</span><span class="o">=</span><span class="s2">&quot;ssvid=&#39;412331038&#39; AND imo=&#39;8775637&#39;&quot;</span><span class="p">,</span>
     <span class="n">includes</span><span class="o">=</span><span class="p">[</span><span class="s2">&quot;MATCH_CRITERIA&quot;</span><span class="p">,</span> <span class="s2">&quot;OWNERSHIP&quot;</span><span class="p">],</span>
 <span class="p">)</span>
 </pre></div>
 </div>
+<section id="get-list-of-matched-vessel-ids">
+<h3>Get List of Matched Vessel IDs<a class="headerlink" href="#get-list-of-matched-vessel-ids" title="Link to this heading">¶</a></h3>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="nb">print</span><span class="p">(</span><span class="n">vessel_search_result</span><span class="o">.</span><span class="n">vessel_ids</span><span class="p">)</span>
+</pre></div>
+</div>
+<p><strong>Output:</strong></p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="p">[</span><span class="s1">&#39;da2b09b31-127e-27e0-fe5f-d6d87e96de6a&#39;</span><span class="p">,</span>
+ <span class="s1">&#39;755a48dd4-4bee-4bcf-7b5f-9baea058fc7b&#39;</span><span class="p">,</span>
+ <span class="s1">&#39;3dad49b0b-b2e0-9347-0c4c-e39fea560f9f&#39;</span><span class="p">]</span>
+</pre></div>
+</div>
+<blockquote>
+<div><p><strong>Note:</strong> Use the <code class="docutils literal notranslate"><span class="pre">vessel_search_result.vessel_ids</span></code> as a shortcut to obtain the <code class="docutils literal notranslate"><span class="pre">matched</span> <span class="pre">vessel</span> <span class="pre">IDs</span></code>, which can then be passed directly to the <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/docs/v3/insights">Insights API</a> and <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/docs/v3/events">Events API</a> methods.</p>
+</div></blockquote>
+</section>
 <section id="access-the-list-of-vessel-as-pydantic-models">
 <h3>Access the list of vessel as Pydantic models<a class="headerlink" href="#access-the-list-of-vessel-as-pydantic-models" title="Link to this heading">¶</a></h3>
 <div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">vessel_search_data</span> <span class="o">=</span> <span class="n">vessel_search_result</span><span class="o">.</span><span class="n">data</span><span class="p">()</span>
@@ -595,15 +624,30 @@ memory usage: 260.0+ bytes
 <p>The <code class="docutils literal notranslate"><span class="pre">get_vessels_by_ids()</span></code> method retrieves information for a list of vessels given their GFW Vessel IDs.</p>
 <div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">vessels_result</span> <span class="o">=</span> <span class="k">await</span> <span class="n">gfw_client</span><span class="o">.</span><span class="n">vessels</span><span class="o">.</span><span class="n">get_vessels_by_ids</span><span class="p">(</span>
     <span class="n">ids</span><span class="o">=</span><span class="p">[</span>
-        <span class="s2">&quot;8c7304226-6c71-edbe-0b63-c246734b3c01&quot;</span><span class="p">,</span>
-        <span class="s2">&quot;6583c51e3-3626-5638-866a-f47c3bc7ef7c&quot;</span><span class="p">,</span>
-        <span class="s2">&quot;71e7da672-2451-17da-b239-857831602eca&quot;</span><span class="p">,</span>
-    <span class="p">],</span>
+        <span class="s2">&quot;da2b09b31-127e-27e0-fe5f-d6d87e96de6a&quot;</span><span class="p">,</span>
+        <span class="s2">&quot;755a48dd4-4bee-4bcf-7b5f-9baea058fc7b&quot;</span><span class="p">,</span>
+        <span class="s2">&quot;3dad49b0b-b2e0-9347-0c4c-e39fea560f9f&quot;</span><span class="p">,</span>
+    <span class="p">]</span>
 <span class="p">)</span>
 </pre></div>
 </div>
 <section id="id1">
-<h3>Access the list of vessel as Pydantic models<a class="headerlink" href="#id1" title="Link to this heading">¶</a></h3>
+<h3>Get List of Matched Vessel IDs<a class="headerlink" href="#id1" title="Link to this heading">¶</a></h3>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="nb">print</span><span class="p">(</span><span class="n">vessels_result</span><span class="o">.</span><span class="n">vessel_ids</span><span class="p">)</span>
+</pre></div>
+</div>
+<p><strong>Output:</strong></p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="p">[</span><span class="s1">&#39;da2b09b31-127e-27e0-fe5f-d6d87e96de6a&#39;</span><span class="p">,</span>
+ <span class="s1">&#39;755a48dd4-4bee-4bcf-7b5f-9baea058fc7b&#39;</span><span class="p">,</span>
+ <span class="s1">&#39;3dad49b0b-b2e0-9347-0c4c-e39fea560f9f&#39;</span><span class="p">]</span>
+</pre></div>
+</div>
+<blockquote>
+<div><p><strong>Note:</strong> Use the <code class="docutils literal notranslate"><span class="pre">vessels_result.vessel_ids</span></code> as a shortcut to obtain the <code class="docutils literal notranslate"><span class="pre">matched</span> <span class="pre">vessel</span> <span class="pre">IDs</span></code>, which can then be passed directly to the <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/docs/v3/insights">Insights API</a> and <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/docs/v3/events">Events API</a> methods.</p>
+</div></blockquote>
+</section>
+<section id="id2">
+<h3>Access the list of vessel as Pydantic models<a class="headerlink" href="#id2" title="Link to this heading">¶</a></h3>
 <div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">vessels_data</span> <span class="o">=</span> <span class="n">vessels_result</span><span class="o">.</span><span class="n">data</span><span class="p">()</span>
 <span class="n">vessel</span> <span class="o">=</span> <span class="n">vessels_data</span><span class="p">[</span><span class="o">-</span><span class="mi">1</span><span class="p">]</span>
 <span class="nb">print</span><span class="p">((</span><span class="n">vessel</span><span class="o">.</span><span class="n">dataset</span><span class="p">,</span> <span class="n">vessel</span><span class="o">.</span><span class="n">self_reported_info</span><span class="p">[</span><span class="o">-</span><span class="mi">1</span><span class="p">]</span><span class="o">.</span><span class="n">id</span><span class="p">))</span>
@@ -615,8 +659,8 @@ memory usage: 260.0+ bytes
 </pre></div>
 </div>
 </section>
-<section id="id2">
-<h3>Access the vessels as a DataFrame<a class="headerlink" href="#id2" title="Link to this heading">¶</a></h3>
+<section id="id3">
+<h3>Access the vessels as a DataFrame<a class="headerlink" href="#id3" title="Link to this heading">¶</a></h3>
 <div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">vessel_search_df</span> <span class="o">=</span> <span class="n">vessels_result</span><span class="o">.</span><span class="n">df</span><span class="p">()</span>
 <span class="nb">print</span><span class="p">(</span><span class="n">vessel_search_df</span><span class="o">.</span><span class="n">info</span><span class="p">())</span>
 <span class="nb">print</span><span class="p">(</span><span class="n">vessel_search_df</span><span class="o">.</span><span class="n">head</span><span class="p">())</span>
@@ -645,10 +689,25 @@ memory usage: 300.0+ bytes
 <h2>Getting a Vessel by ID (<code class="docutils literal notranslate"><span class="pre">get_vessel_by_id</span></code>)<a class="headerlink" href="#getting-a-vessel-by-id-get-vessel-by-id" title="Link to this heading">¶</a></h2>
 <p>The <code class="docutils literal notranslate"><span class="pre">get_vessel_by_id()</span></code> method retrieves detailed information for a specific vessel using its GFW Vessel ID.</p>
 <div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">vessel_result</span> <span class="o">=</span> <span class="k">await</span> <span class="n">gfw_client</span><span class="o">.</span><span class="n">vessels</span><span class="o">.</span><span class="n">get_vessel_by_id</span><span class="p">(</span>
-    <span class="nb">id</span><span class="o">=</span><span class="s2">&quot;c54923e64-46f3-9338-9dcb-ff09724077a3&quot;</span><span class="p">,</span>
+    <span class="nb">id</span><span class="o">=</span><span class="s2">&quot;da2b09b31-127e-27e0-fe5f-d6d87e96de6a&quot;</span><span class="p">,</span>
 <span class="p">)</span>
 </pre></div>
 </div>
+<section id="id4">
+<h3>Get List of Matched Vessel IDs<a class="headerlink" href="#id4" title="Link to this heading">¶</a></h3>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="nb">print</span><span class="p">()</span>
+</pre></div>
+</div>
+<p><strong>Output:</strong></p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="p">[</span><span class="s1">&#39;da2b09b31-127e-27e0-fe5f-d6d87e96de6a&#39;</span><span class="p">,</span>
+ <span class="s1">&#39;755a48dd4-4bee-4bcf-7b5f-9baea058fc7b&#39;</span><span class="p">,</span>
+ <span class="s1">&#39;3dad49b0b-b2e0-9347-0c4c-e39fea560f9f&#39;</span><span class="p">]</span>
+</pre></div>
+</div>
+<blockquote>
+<div><p><strong>Note:</strong> Use the <code class="docutils literal notranslate"><span class="pre">vessel_result.vessel_ids</span></code> as a shortcut to obtain the <code class="docutils literal notranslate"><span class="pre">matched</span> <span class="pre">vessel</span> <span class="pre">IDs</span></code>, which can then be passed directly to the <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/docs/v3/insights">Insights API</a> and <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/docs/v3/events">Events API</a> methods.</p>
+</div></blockquote>
+</section>
 <section id="access-the-vessel-as-pydantic-model">
 <h3>Access the vessel as Pydantic model<a class="headerlink" href="#access-the-vessel-as-pydantic-model" title="Link to this heading">¶</a></h3>
 <div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">vessel</span> <span class="o">=</span> <span class="n">vessel_result</span><span class="o">.</span><span class="n">data</span><span class="p">()</span>
@@ -760,16 +819,19 @@ memory usage: 188.0+ bytes
 <li><a class="reference internal" href="#prerequisites">Prerequisites</a></li>
 <li><a class="reference internal" href="#getting-started">Getting Started</a></li>
 <li><a class="reference internal" href="#searching-for-vessels-search-vessels">Searching for Vessels (<code class="docutils literal notranslate"><span class="pre">search_vessels</span></code>)</a><ul>
+<li><a class="reference internal" href="#get-list-of-matched-vessel-ids">Get List of Matched Vessel IDs</a></li>
 <li><a class="reference internal" href="#access-the-list-of-vessel-as-pydantic-models">Access the list of vessel as Pydantic models</a></li>
 <li><a class="reference internal" href="#access-the-vessels-as-a-dataframe">Access the vessels as a DataFrame</a></li>
 </ul>
 </li>
 <li><a class="reference internal" href="#getting-a-list-of-vessels-by-ids-get-vessels-by-ids">Getting a List of Vessels by IDs (<code class="docutils literal notranslate"><span class="pre">get_vessels_by_ids</span></code>)</a><ul>
-<li><a class="reference internal" href="#id1">Access the list of vessel as Pydantic models</a></li>
-<li><a class="reference internal" href="#id2">Access the vessels as a DataFrame</a></li>
+<li><a class="reference internal" href="#id1">Get List of Matched Vessel IDs</a></li>
+<li><a class="reference internal" href="#id2">Access the list of vessel as Pydantic models</a></li>
+<li><a class="reference internal" href="#id3">Access the vessels as a DataFrame</a></li>
 </ul>
 </li>
 <li><a class="reference internal" href="#getting-a-vessel-by-id-get-vessel-by-id">Getting a Vessel by ID (<code class="docutils literal notranslate"><span class="pre">get_vessel_by_id</span></code>)</a><ul>
+<li><a class="reference internal" href="#id4">Get List of Matched Vessel IDs</a></li>
 <li><a class="reference internal" href="#access-the-vessel-as-pydantic-model">Access the vessel as Pydantic model</a></li>
 <li><a class="reference internal" href="#access-the-vessel-as-a-dataframe">Access the vessel as a DataFrame</a></li>
 </ul>
@@ -786,9 +848,9 @@ memory usage: 188.0+ bytes
       
     </aside>
   </div>
-</div><script src="../_static/documentation_options.js?v=9172181d"></script>
-    <script src="../_static/doctools.js?v=9bcbadda"></script>
-    <script src="../_static/sphinx_highlight.js?v=dc90522c"></script>
+</div><script src="../_static/documentation_options.js?v=e0a75244"></script>
+    <script src="../_static/doctools.js?v=fd6eb6e6"></script>
+    <script src="../_static/sphinx_highlight.js?v=6ffebe34"></script>
     <script src="../_static/scripts/furo.js?v=46bd48cc"></script>
     <script src="../_static/clipboard.min.js?v=a7894cd8"></script>
     <script src="../_static/copybutton.js?v=f281be69"></script>

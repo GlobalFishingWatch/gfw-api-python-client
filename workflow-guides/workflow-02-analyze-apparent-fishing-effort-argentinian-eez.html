@@ -6,11 +6,11 @@
 <link rel="index" title="Index" href="../genindex.html"><link rel="search" title="Search" href="../search.html"><link rel="next" title="Analyze a fleet in Ghanaian EEZ" href="workflow-03-analyze-fleet-in-ghanaian-eez.html"><link rel="prev" title="Analyze apparent fishing effort in Senegalese EEZ" href="workflow-01-analyze-apparent-fishing-effort-senegalese-eez.html">
         <link rel="prefetch" href="../_static/logo-primary.png" as="image">
 
-    <link rel="shortcut icon" href="../_static/favicon.ico"><!-- Generated with Sphinx 8.2.3 and Furo 2025.09.25 -->
-        <title>Analyze apparent fishing effort in Argentinian EEZ - Global Fishing Watch API Client documentation v1.4.0</title>
+    <link rel="shortcut icon" href="../_static/favicon.ico"><!-- Generated with Sphinx 9.0.4 and Furo 2025.12.19 -->
+        <title>Analyze apparent fishing effort in Argentinian EEZ - Global Fishing Watch API Client documentation v1.5.0</title>
       <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=d111a655" />
-    <link rel="stylesheet" type="text/css" href="../_static/styles/furo.css?v=580074bf" />
-    <link rel="stylesheet" type="text/css" href="../_static/mystnb.8ecb98da25f57f5357bf6f572d296f466b2cfe2517ffebfabe82451661e28f02.css" />
+    <link rel="stylesheet" type="text/css" href="../_static/styles/furo.css?v=7bdb33bb" />
+    <link rel="stylesheet" type="text/css" href="../_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
     <link rel="stylesheet" type="text/css" href="../_static/copybutton.css?v=76b2166b" />
     <link rel="stylesheet" type="text/css" href="../_static/tabs.css?v=4c969af8" />
     <link rel="stylesheet" type="text/css" href="../_static/styles/furo-extensions.css?v=8dab3a3b" />
@@ -165,7 +165,7 @@
       </label>
     </div>
     <div class="header-center">
-      <a href="../index.html"><div class="brand">Global Fishing Watch API Client documentation v1.4.0</div></a>
+      <a href="../index.html"><div class="brand">Global Fishing Watch API Client documentation v1.5.0</div></a>
     </div>
     <div class="header-right">
       <div class="theme-toggle-container theme-toggle-header">
@@ -456,17 +456,20 @@
 </li>
 </ul>
 </li>
+<li class="toctree-l1"><a class="reference external" href="https://github.com/GlobalFishingWatch/gfw-api-python-client/releases">Releases</a></li>
+<li class="toctree-l1"><a class="reference external" href="https://pypi.org/project/gfw-api-python-client/">PyPI</a></li>
+<li class="toctree-l1"><a class="reference external" href="https://anaconda.org/conda-forge/gfw-api-python-client">Conda</a></li>
 <li class="toctree-l1"><a class="reference external" href="https://github.com/GlobalFishingWatch/gfw-api-python-client">GitHub</a></li>
 </ul>
 <p class="caption" role="heading"><span class="caption-text">Useful Links</span></p>
 <ul>
 <li class="toctree-l1"><a class="reference external" href="https://globalfishingwatch.org/">Website</a></li>
 <li class="toctree-l1"><a class="reference external" href="https://globalfishingwatch.org/our-apis/">Our APIs</a></li>
-<li class="toctree-l1"><a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation#api-dataset">Datasets</a></li>
-<li class="toctree-l1"><a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation#data-caveat">Data Caveats</a></li>
-<li class="toctree-l1"><a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation#terms-of-use">Terms of Use</a></li>
+<li class="toctree-l1"><a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/key-concepts#api-dataset">Datasets</a></li>
+<li class="toctree-l1"><a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/data-caveats">Data Caveats</a></li>
+<li class="toctree-l1"><a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/docs/license-rate-limits#terms-of-use">Terms of Use</a></li>
 <li class="toctree-l1"><a class="reference external" href="https://globalfishingwatch.org/help-faqs/">FAQs</a></li>
-<li class="toctree-l1"><a class="reference external" href="https://globalfishingwatch.github.io/gfwr/">R package</a></li>
+<li class="toctree-l1"><a class="reference external" href="https://github.com/GlobalFishingWatch/gfwr">R package</a></li>
 </ul>
 
 </div>
@@ -508,7 +511,7 @@
           <p><a href="https://colab.research.google.com/github/GlobalFishingWatch/gfw-api-python-client/blob/develop/notebooks/workflow-guides/workflow-02-analyze-apparent-fishing-effort-argentinian-eez.ipynb" target="_parent"><img alt="Open In Colab" src="https://colab.research.google.com/assets/colab-badge.svg" /></a></p>
 <section class="tex2jax_ignore mathjax_ignore" id="analyze-apparent-fishing-effort-in-argentinian-eez">
 <h1>Analyze apparent fishing effort in Argentinian EEZ<a class="headerlink" href="#analyze-apparent-fishing-effort-in-argentinian-eez" title="Link to this heading">¶</a></h1>
-<p>This guide provides detailed instructions to on how to use the <a class="reference external" href="https://github.com/GlobalFishingWatch/gfw-api-python-client">gfw-api-python-client</a> to <strong>Analyze apparent fishing effort in <a class="reference external" href="https://www.marineregions.org/gazetteer.php?p=details&amp;amp;id=8466">Argentinian EEZ</a> region and monitor industrial trawlers</strong> using <strong><a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation#map-visualization-4wings-api">4Wings API</a></strong>, <strong><a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation#vessels-api">Vessels API</a></strong>, and <strong><a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation#events-api">Events API</a></strong>.</p>
+<p>This guide provides detailed instructions to on how to use the <a class="reference external" href="https://github.com/GlobalFishingWatch/gfw-api-python-client">gfw-api-python-client</a> to <strong>Analyze apparent fishing effort in <a class="reference external" href="https://www.marineregions.org/gazetteer.php?p=details&amp;id=8466">Argentinian EEZ</a> region and monitor industrial trawlers</strong> using <strong><a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation#map-visualization-4wings-api">4Wings API</a></strong>, <strong><a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation#vessels-api">Vessels API</a></strong>, and <strong><a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation#events-api">Events API</a></strong>.</p>
 <p><strong>Note:</strong> See the <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation#api-dataset">Datasets</a>, <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation#data-caveat">Data Caveats</a>, and <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation#terms-of-use">Terms of Use</a> pages in the <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation#introduction">GFW API documentation</a> for details on GFW data, API licenses, and rate limits.</p>
 <section id="prerequisites">
 <h2>Prerequisites<a class="headerlink" href="#prerequisites" title="Link to this heading">¶</a></h2>
@@ -566,7 +569,7 @@
 <section id="introduction">
 <h2>Introduction<a class="headerlink" href="#introduction" title="Link to this heading">¶</a></h2>
 <p><strong>Use Case: A Fisheries Enforcement Officer Monitoring Industrial Trawlers</strong></p>
-<p>Maria, a fisheries enforcement officer in Argentina, monitors industrial trawlers operating within <strong><a class="reference external" href="https://www.marineregions.org/gazetteer.php?p=details&amp;amp;id=8466">Argentinian Exclusive Economic Zone (EEZ)</a></strong>. His goal is to:</p>
+<p>Maria, a fisheries enforcement officer in Argentina, monitors industrial trawlers operating within <strong><a class="reference external" href="https://www.marineregions.org/gazetteer.php?p=details&amp;id=8466">Argentinian Exclusive Economic Zone (EEZ)</a></strong>. His goal is to:</p>
 <ol class="arabic simple">
 <li><p>Analyzing apparent fishing effort for <strong>trawlers</strong> operating in Argentinian EEZ.</p></li>
 <li><p>Identifying vessels involved in <strong>apparent trawling activity</strong> and determining their reported <strong>flag states</strong>.</p></li>
@@ -603,11 +606,11 @@
 <li><p><strong>Using Region ID</strong> - Each EEZ has a unique ID in the <strong><a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation#regions">public-eez-areas</a></strong> dataset.</p></li>
 <li><p><strong>Custom Geometries</strong> - Users can define a custom area using GeoJSON.</p></li>
 </ol>
-<p>For <strong><a class="reference external" href="https://www.marineregions.org/gazetteer.php?p=details&amp;amp;id=8466">Argentinian EEZ, the region ID is 8466</a></strong> (public-eez-areas dataset).</p>
+<p>For <strong><a class="reference external" href="https://www.marineregions.org/gazetteer.php?p=details&amp;id=8466">Argentinian EEZ, the region ID is 8466</a></strong> (public-eez-areas dataset).</p>
 </section>
 <section id="step-1-retrieve-apparent-fishing-effort-in-argentinian-eez">
 <h2>Step 1: Retrieve Apparent Fishing Effort in Argentinian EEZ<a class="headerlink" href="#step-1-retrieve-apparent-fishing-effort-in-argentinian-eez" title="Link to this heading">¶</a></h2>
-<p>Maria <strong>first queries</strong> the <strong><a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation#map-visualization-4wings-api">4Wings API</a></strong> to get <strong>apparent fishing effort for all vessels</strong>, grouping them by <strong>gear type</strong> in <strong><a class="reference external" href="https://www.marineregions.org/gazetteer.php?p=details&amp;amp;id=8466">Argentinian EEZ</a></strong>. Please <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation#ais-apparent-fishing-effort">learn more about apparent fishing effort here</a> and <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation#apparent-fishing-effort">check its data caveats here</a>.</p>
+<p>Maria <strong>first queries</strong> the <strong><a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation#map-visualization-4wings-api">4Wings API</a></strong> to get <strong>apparent fishing effort for all vessels</strong>, grouping them by <strong>gear type</strong> in <strong><a class="reference external" href="https://www.marineregions.org/gazetteer.php?p=details&amp;id=8466">Argentinian EEZ</a></strong>. Please <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation#ais-apparent-fishing-effort">learn more about apparent fishing effort here</a> and <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation#apparent-fishing-effort">check its data caveats here</a>.</p>
 <p><strong>Filters Used:</strong></p>
 <ol class="arabic simple">
 <li><p><strong><a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation#regions">Region ID</a></strong> - 8466 Argentinian EEZ</p></li>
@@ -715,33 +718,33 @@ memory usage: 6.4+ KB
   <tbody>
     <tr>
       <th>0</th>
+      <td>pots_and_traps</td>
+      <td>92.029722</td>
+      <td>3</td>
+    </tr>
+    <tr>
+      <th>1</th>
       <td>inconclusive</td>
       <td>215.623889</td>
       <td>2</td>
     </tr>
     <tr>
-      <th>1</th>
+      <th>2</th>
       <td>inconclusive</td>
       <td>98.155833</td>
       <td>2</td>
     </tr>
     <tr>
-      <th>2</th>
-      <td>other_purse_seines</td>
-      <td>57.377500</td>
+      <th>3</th>
+      <td>set_longlines</td>
+      <td>17.925833</td>
       <td>1</td>
     </tr>
     <tr>
-      <th>3</th>
-      <td>set_longlines</td>
-      <td>153.960278</td>
-      <td>3</td>
-    </tr>
-    <tr>
       <th>4</th>
-      <td>pots_and_traps</td>
-      <td>92.029722</td>
-      <td>3</td>
+      <td>other_purse_seines</td>
+      <td>57.377500</td>
+      <td>1</td>
     </tr>
   </tbody>
 </table>
@@ -833,16 +836,17 @@ memory usage: 6.4+ KB
 </section>
 <section id="step-2-retrieve-vessel-ids-for-trawlers">
 <h2>Step 2: Retrieve Vessel IDs for Trawlers<a class="headerlink" href="#step-2-retrieve-vessel-ids-for-trawlers" title="Link to this heading">¶</a></h2>
-<p>Maria refines her <strong><a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation#map-visualization-4wings-api">4Wings API</a></strong> request to group by <strong>vessel ID</strong>, and filtering only for <strong>trawlers</strong> in <strong><a class="reference external" href="https://www.marineregions.org/gazetteer.php?p=details&amp;amp;id=8466">Argentinian EEZ</a></strong>. Please <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation#ais-apparent-fishing-effort">learn more about apparent fishing effort here</a> and <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation#apparent-fishing-effort">check its data caveats here</a>.</p>
+<p>Maria refines her <strong><a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation#map-visualization-4wings-api">4Wings API</a></strong> request to group by <strong>vessel ID</strong>, and filtering only for <strong>trawlers</strong> in <strong><a class="reference external" href="https://www.marineregions.org/gazetteer.php?p=details&amp;id=8466">Argentinian EEZ</a></strong>. Please <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation#ais-apparent-fishing-effort">learn more about apparent fishing effort here</a> and <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation#apparent-fishing-effort">check its data caveats here</a>.</p>
 <p><strong>Filters Used:</strong></p>
 <ol class="arabic simple">
-<li><p><strong><a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation#regions">Region ID</a></strong> - <a class="reference external" href="https://www.marineregions.org/gazetteer.php?p=details&amp;amp;id=8466">8466 Argentinian EEZ</a></p></li>
+<li><p><strong><a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation#regions">Region ID</a></strong> - <a class="reference external" href="https://www.marineregions.org/gazetteer.php?p=details&amp;id=8466">8466 Argentinian EEZ</a></p></li>
 <li><p><strong><a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation#report-url-parameters-for-both-post-and-get-requests">Date Range</a></strong> - Last 6 Months</p></li>
 <li><p><strong><a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation#report-url-parameters-for-both-post-and-get-requests">Grouped By</a></strong> - Vessel ID</p></li>
 <li><p><strong><a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation#gear-types-supported">Gear Type</a></strong> - Trawlers</p></li>
 </ol>
 <p><strong>Why Use group-by=VESSEL_ID?</strong></p>
 <p>Grouping by <strong>VESSEL_ID</strong> allows <strong>individual vessel identification</strong> in the response. This is crucial for <strong>tracking vessel activity</strong> and, more importantly, linking each detected vessel to the <strong><a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation#vessels-api">Vessels API</a></strong> in the next step. By structuring the query this way, we can fetch vessel details such as <strong>flag, name, and ownership records</strong> in <strong>Step 3 below</strong>.</p>
+<p><strong>Note:</strong> for the AIS apparent fishing activity and presence datasets, <code class="docutils literal notranslate"><span class="pre">group_by=&quot;VESSEL_ID&quot;</span></code> (and <code class="docutils literal notranslate"><span class="pre">&quot;MMSI&quot;</span></code>) is only available together with <code class="docutils literal notranslate"><span class="pre">spatial_aggregation=True</span></code>, as in the call below. Requests with <code class="docutils literal notranslate"><span class="pre">spatial_aggregation=False</span></code> (the default) are not accepted for these datasets at the moment.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">step_2_report_result</span> <span class="o">=</span> <span class="k">await</span> <span class="n">gfw_client</span><span class="o">.</span><span class="n">fourwings</span><span class="o">.</span><span class="n">create_fishing_effort_report</span><span class="p">(</span>
@@ -944,17 +948,17 @@ memory usage: 60.3+ KB
       <th>0</th>
       <td>ARG</td>
       <td>TRAWLERS</td>
-      <td>295.007500</td>
-      <td>701000820</td>
-      <td>CORAJE</td>
+      <td>714.842500</td>
+      <td>701000882</td>
+      <td>FELIX AUGUSTO</td>
     </tr>
     <tr>
       <th>1</th>
       <td>ARG</td>
       <td>TRAWLERS</td>
-      <td>9.595000</td>
-      <td>701000758</td>
-      <td>DESEADO</td>
+      <td>641.522222</td>
+      <td>701000932</td>
+      <td>ANTONIO ALVAREZ</td>
     </tr>
     <tr>
       <th>2</th>
@@ -976,9 +980,9 @@ memory usage: 60.3+ KB
       <th>4</th>
       <td>ARG</td>
       <td>TRAWLERS</td>
-      <td>583.789444</td>
-      <td>701000714</td>
-      <td>EL MARISCO I</td>
+      <td>295.007500</td>
+      <td>701000820</td>
+      <td>CORAJE</td>
     </tr>
   </tbody>
 </table>
@@ -1664,36 +1668,36 @@ memory usage: 30.6+ KB
       <th>0</th>
       <td>ATLANTIC SURF III</td>
       <td>701024000</td>
-      <td>4.415666</td>
-      <td>4.191667</td>
+      <td>222.721610</td>
+      <td>4.098386</td>
     </tr>
     <tr>
       <th>1</th>
       <td>ATLANTIC SURF III</td>
       <td>701024000</td>
-      <td>7.336581</td>
-      <td>4.080952</td>
+      <td>7.905335</td>
+      <td>4.590909</td>
     </tr>
     <tr>
       <th>2</th>
       <td>ATLANTIC SURF III</td>
       <td>701024000</td>
-      <td>5.437935</td>
-      <td>3.864516</td>
+      <td>2.794681</td>
+      <td>4.655555</td>
     </tr>
     <tr>
       <th>3</th>
       <td>ATLANTIC SURF III</td>
       <td>701024000</td>
-      <td>3.894385</td>
-      <td>4.300000</td>
+      <td>2.012392</td>
+      <td>2.953846</td>
     </tr>
     <tr>
       <th>4</th>
       <td>ATLANTIC SURF III</td>
       <td>701024000</td>
-      <td>9.340183</td>
-      <td>4.369444</td>
+      <td>3.260040</td>
+      <td>3.705556</td>
     </tr>
     <tr>
       <th>...</th>
@@ -1706,36 +1710,36 @@ memory usage: 30.6+ KB
       <th>346</th>
       <td>CAPESANTE</td>
       <td>701006605</td>
-      <td>30.093297</td>
-      <td>4.687097</td>
-    </tr>
-    <tr>
-      <th>347</th>
-      <td>CAPESANTE</td>
-      <td>701006605</td>
       <td>25.568796</td>
       <td>4.074561</td>
     </tr>
     <tr>
-      <th>348</th>
+      <th>347</th>
       <td>CAPESANTE</td>
       <td>701006605</td>
       <td>45.830980</td>
       <td>3.771852</td>
     </tr>
     <tr>
+      <th>348</th>
+      <td>CAPESANTE</td>
+      <td>701006605</td>
+      <td>74.611830</td>
+      <td>4.087912</td>
+    </tr>
+    <tr>
       <th>349</th>
       <td>CAPESANTE</td>
       <td>701006605</td>
-      <td>90.293572</td>
-      <td>4.181170</td>
+      <td>82.607525</td>
+      <td>3.788187</td>
     </tr>
     <tr>
       <th>350</th>
-      <td>ATLANTIC SURF III</td>
-      <td>701024000</td>
-      <td>256.908842</td>
-      <td>4.186333</td>
+      <td>CAPESANTE</td>
+      <td>701006605</td>
+      <td>205.826282</td>
+      <td>4.136848</td>
     </tr>
   </tbody>
 </table>
@@ -1916,24 +1920,15 @@ memory usage: 2.3+ KB
     </tr>
     <tr>
       <th>4</th>
-      <td>CAPESANTE</td>
-      <td>701006605</td>
+      <td>ATLANTIC SURF III</td>
+      <td>701024000</td>
       <td>4</td>
-      <td>USHUAIA</td>
-      <td>USHUAIA</td>
-      <td>USHUAIA</td>
+      <td>MAR DEL PLATA</td>
+      <td>MAR DEL PLATA</td>
+      <td>MAR DEL PLATA</td>
     </tr>
     <tr>
       <th>5</th>
-      <td>ATLANTIC SURF III</td>
-      <td>701024000</td>
-      <td>4</td>
-      <td>MAR DEL PLATA</td>
-      <td>MAR DEL PLATA</td>
-      <td>MAR DEL PLATA</td>
-    </tr>
-    <tr>
-      <th>6</th>
       <td>CAPESANTE</td>
       <td>701006605</td>
       <td>4</td>
@@ -1942,13 +1937,22 @@ memory usage: 2.3+ KB
       <td>USHUAIA</td>
     </tr>
     <tr>
-      <th>7</th>
+      <th>6</th>
       <td>ATLANTIC SURF III</td>
       <td>701024000</td>
       <td>4</td>
       <td>MAR DEL PLATA</td>
       <td>MAR DEL PLATA</td>
       <td>MAR DEL PLATA</td>
+    </tr>
+    <tr>
+      <th>7</th>
+      <td>CAPESANTE</td>
+      <td>701006605</td>
+      <td>4</td>
+      <td>USHUAIA</td>
+      <td>USHUAIA</td>
+      <td>USHUAIA</td>
     </tr>
   </tbody>
 </table>
@@ -2101,9 +2105,9 @@ Name: count, dtype: int64
       
     </aside>
   </div>
-</div><script src="../_static/documentation_options.js?v=9172181d"></script>
-    <script src="../_static/doctools.js?v=9bcbadda"></script>
-    <script src="../_static/sphinx_highlight.js?v=dc90522c"></script>
+</div><script src="../_static/documentation_options.js?v=e0a75244"></script>
+    <script src="../_static/doctools.js?v=fd6eb6e6"></script>
+    <script src="../_static/sphinx_highlight.js?v=6ffebe34"></script>
     <script src="../_static/scripts/furo.js?v=46bd48cc"></script>
     <script src="../_static/clipboard.min.js?v=a7894cd8"></script>
     <script src="../_static/copybutton.js?v=f281be69"></script>

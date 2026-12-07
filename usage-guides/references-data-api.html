@@ -6,11 +6,11 @@
 <link rel="index" title="Index" href="../genindex.html"><link rel="search" title="Search" href="../search.html"><link rel="next" title="Workflow Guides" href="../workflow-guides/index.html"><link rel="prev" title="Bulk Download API" href="bulk-downloads-api.html">
         <link rel="prefetch" href="../_static/logo-primary.png" as="image">
 
-    <link rel="shortcut icon" href="../_static/favicon.ico"><!-- Generated with Sphinx 8.2.3 and Furo 2025.09.25 -->
-        <title>Reference Data API - Global Fishing Watch API Client documentation v1.4.0</title>
+    <link rel="shortcut icon" href="../_static/favicon.ico"><!-- Generated with Sphinx 9.0.4 and Furo 2025.12.19 -->
+        <title>Reference Data API - Global Fishing Watch API Client documentation v1.5.0</title>
       <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=d111a655" />
-    <link rel="stylesheet" type="text/css" href="../_static/styles/furo.css?v=580074bf" />
-    <link rel="stylesheet" type="text/css" href="../_static/mystnb.8ecb98da25f57f5357bf6f572d296f466b2cfe2517ffebfabe82451661e28f02.css" />
+    <link rel="stylesheet" type="text/css" href="../_static/styles/furo.css?v=7bdb33bb" />
+    <link rel="stylesheet" type="text/css" href="../_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
     <link rel="stylesheet" type="text/css" href="../_static/copybutton.css?v=76b2166b" />
     <link rel="stylesheet" type="text/css" href="../_static/tabs.css?v=4c969af8" />
     <link rel="stylesheet" type="text/css" href="../_static/styles/furo-extensions.css?v=8dab3a3b" />
@@ -165,7 +165,7 @@
       </label>
     </div>
     <div class="header-center">
-      <a href="../index.html"><div class="brand">Global Fishing Watch API Client documentation v1.4.0</div></a>
+      <a href="../index.html"><div class="brand">Global Fishing Watch API Client documentation v1.5.0</div></a>
     </div>
     <div class="header-right">
       <div class="theme-toggle-container theme-toggle-header">
@@ -456,17 +456,20 @@
 </li>
 </ul>
 </li>
+<li class="toctree-l1"><a class="reference external" href="https://github.com/GlobalFishingWatch/gfw-api-python-client/releases">Releases</a></li>
+<li class="toctree-l1"><a class="reference external" href="https://pypi.org/project/gfw-api-python-client/">PyPI</a></li>
+<li class="toctree-l1"><a class="reference external" href="https://anaconda.org/conda-forge/gfw-api-python-client">Conda</a></li>
 <li class="toctree-l1"><a class="reference external" href="https://github.com/GlobalFishingWatch/gfw-api-python-client">GitHub</a></li>
 </ul>
 <p class="caption" role="heading"><span class="caption-text">Useful Links</span></p>
 <ul>
 <li class="toctree-l1"><a class="reference external" href="https://globalfishingwatch.org/">Website</a></li>
 <li class="toctree-l1"><a class="reference external" href="https://globalfishingwatch.org/our-apis/">Our APIs</a></li>
-<li class="toctree-l1"><a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation#api-dataset">Datasets</a></li>
-<li class="toctree-l1"><a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation#data-caveat">Data Caveats</a></li>
-<li class="toctree-l1"><a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation#terms-of-use">Terms of Use</a></li>
+<li class="toctree-l1"><a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/key-concepts#api-dataset">Datasets</a></li>
+<li class="toctree-l1"><a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/data-caveats">Data Caveats</a></li>
+<li class="toctree-l1"><a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/docs/license-rate-limits#terms-of-use">Terms of Use</a></li>
 <li class="toctree-l1"><a class="reference external" href="https://globalfishingwatch.org/help-faqs/">FAQs</a></li>
-<li class="toctree-l1"><a class="reference external" href="https://globalfishingwatch.github.io/gfwr/">R package</a></li>
+<li class="toctree-l1"><a class="reference external" href="https://github.com/GlobalFishingWatch/gfwr">R package</a></li>
 </ul>
 
 </div>
@@ -508,9 +511,9 @@
           <section class="tex2jax_ignore mathjax_ignore" id="reference-data-api">
 <h1>Reference Data API<a class="headerlink" href="#reference-data-api" title="Link to this heading">¶</a></h1>
 <p><a href="https://colab.research.google.com/github/GlobalFishingWatch/gfw-api-python-client/blob/develop/notebooks/usage-guides/references-data-api.ipynb" target="_parent"><img alt="Open In Colab" src="https://colab.research.google.com/assets/colab-badge.svg" /></a></p>
-<p>This guide provides detailed instructions on how to use the <a class="reference external" href="https://github.com/GlobalFishingWatch/gfw-api-python-client">gfw-api-python-client</a> to access reference data, specifically geographic regions. The <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation#regions">Reference Data API</a> offers access to static datasets, currently focusing on Exclusive Economic Zones (EEZs), Marine Protected Areas (MPAs), and Regional Fisheries Management Organizations (RFMOs). Here is a <a class="reference external" href="https://github.com/GlobalFishingWatch/gfw-api-python-client/blob/develop/notebooks/usage-guides/references-data-api.ipynb">Jupyter Notebook</a> version of this guide with more usage examples.</p>
+<p>This guide provides detailed instructions on how to use the <a class="reference external" href="https://github.com/GlobalFishingWatch/gfw-api-python-client">gfw-api-python-client</a> to access reference data, specifically geographic regions. The <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/reference-data#regions">Reference Data API</a> offers access to static datasets, currently focusing on Exclusive Economic Zones (EEZs), Marine Protected Areas (MPAs), and Regional Fisheries Management Organizations (RFMOs). Here is a <a class="reference external" href="https://github.com/GlobalFishingWatch/gfw-api-python-client/blob/develop/notebooks/usage-guides/references-data-api.ipynb">Jupyter Notebook</a> version of this guide with more usage examples.</p>
 <blockquote>
-<div><p><strong>Note:</strong> See the <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation#api-dataset">Datasets</a>, <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation#reference-data">Reference Data Caveats</a>, and <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation#terms-of-use">Terms of Use</a> pages in the <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation#introduction">GFW API documentation</a> for details on GFW data, API licenses, and rate limits.</p>
+<div><p><strong>Note:</strong> See the <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/key-concepts#api-dataset">Datasets</a>, <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/data-caveats">Reference Data Caveats</a>, and <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/docs/license-rate-limits#terms-of-use">Terms of Use</a> pages in the <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/">GFW API documentation</a> for details on GFW data, API licenses, and rate limits.</p>
 </div></blockquote>
 <section id="prerequisites">
 <h2>Prerequisites<a class="headerlink" href="#prerequisites" title="Link to this heading">¶</a></h2>
@@ -537,6 +540,7 @@
 </pre></div>
 </div>
 <p>The <code class="docutils literal notranslate"><span class="pre">gfw_client.references</span></code> object provides methods to retrieve different types of geographic regions. Each of these methods returns a <code class="docutils literal notranslate"><span class="pre">result</span></code> object, which offers convenient ways to access the data as Pydantic models using <code class="docutils literal notranslate"><span class="pre">.data()</span></code> or as pandas DataFrames using <code class="docutils literal notranslate"><span class="pre">.df()</span></code>.</p>
+<p><strong>Note:</strong> Use <code class="docutils literal notranslate"><span class="pre">gfw_client.references</span></code> methods to obtain the <strong>Region of Interest (ROI)</strong>, i.e., <code class="docutils literal notranslate"><span class="pre">region</span></code>, which can then be passed directly to the <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/docs/v3/4wings">4Wings API</a>, <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/docs/v3/bulk-download">Bulk Download API</a>, <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/docs/v3/insights">Insights API</a>, and <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/docs/v3/events">Events API</a> methods.</p>
 <blockquote>
 <div><p><strong>Tip:</strong> Use <a class="reference external" href="https://ipython.readthedocs.io/en/stable/">IPython</a> or Python 3.11+ with <code class="docutils literal notranslate"><span class="pre">python</span> <span class="pre">-m</span> <span class="pre">asyncio</span></code> to run <code class="docutils literal notranslate"><span class="pre">gfw-api-python-client</span></code> code interactively, as these environments support executing <code class="docutils literal notranslate"><span class="pre">async</span></code> / <code class="docutils literal notranslate"><span class="pre">await</span></code> expressions directly in the console.</p>
 </div></blockquote>
@@ -551,13 +555,11 @@
 <h3>Access the list of EEZ region as Pydantic models<a class="headerlink" href="#access-the-list-of-eez-region-as-pydantic-models" title="Link to this heading">¶</a></h3>
 <div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">eez_regions_data</span> <span class="o">=</span> <span class="n">eez_regions_result</span><span class="o">.</span><span class="n">data</span><span class="p">()</span>
 <span class="n">eez_region</span> <span class="o">=</span> <span class="n">eez_regions_data</span><span class="p">[</span><span class="o">-</span><span class="mi">1</span><span class="p">]</span>
-<span class="nb">print</span><span class="p">((</span><span class="n">eez_region</span><span class="o">.</span><span class="n">id</span><span class="p">,</span> <span class="n">eez_region</span><span class="o">.</span><span class="n">dataset</span><span class="p">))</span>
-<span class="nb">print</span><span class="p">(</span><span class="n">eez_region</span><span class="o">.</span><span class="n">model_dump</span><span class="p">())</span>
+<span class="nb">print</span><span class="p">((</span><span class="n">eez_region</span><span class="o">.</span><span class="n">id</span><span class="p">,</span> <span class="n">eez_region</span><span class="o">.</span><span class="n">dataset</span><span class="p">,</span> <span class="n">eez_region</span><span class="o">.</span><span class="n">label</span><span class="p">,</span> <span class="n">eez_region</span><span class="o">.</span><span class="n">iso3</span><span class="p">))</span>
 </pre></div>
 </div>
 <p><strong>Output:</strong></p>
-<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="p">(</span><span class="mi">48999</span><span class="p">,</span> <span class="s1">&#39;public-eez-areas&#39;</span><span class="p">)</span>
-<span class="p">{</span><span class="s1">&#39;id&#39;</span><span class="p">:</span> <span class="mi">48999</span><span class="p">,</span> <span class="s1">&#39;label&#39;</span><span class="p">:</span> <span class="s1">&#39;Overlapping claim Peñón de Vélez de la Gomera: Spain / Morocco&#39;</span><span class="p">,</span> <span class="s1">&#39;iso3&#39;</span><span class="p">:</span> <span class="kc">None</span><span class="p">,</span> <span class="s1">&#39;dataset&#39;</span><span class="p">:</span> <span class="s1">&#39;public-eez-areas&#39;</span><span class="p">}</span>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="p">(</span><span class="s1">&#39;8489&#39;</span><span class="p">,</span> <span class="s1">&#39;public-eez-areas&#39;</span><span class="p">,</span> <span class="s1">&#39;Antartic 200NM zone beyond the coastline&#39;</span><span class="p">,</span> <span class="s1">&#39;ATA&#39;</span><span class="p">)</span>
 </pre></div>
 </div>
 </section>
@@ -565,23 +567,43 @@
 <h3>Access the EEZ regions as a DataFrame<a class="headerlink" href="#access-the-eez-regions-as-a-dataframe" title="Link to this heading">¶</a></h3>
 <div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">eez_regions_df</span> <span class="o">=</span> <span class="n">eez_regions_result</span><span class="o">.</span><span class="n">df</span><span class="p">()</span>
 <span class="nb">print</span><span class="p">(</span><span class="n">eez_regions_df</span><span class="o">.</span><span class="n">info</span><span class="p">())</span>
-<span class="nb">print</span><span class="p">(</span><span class="n">eez_regions_df</span><span class="p">[[</span><span class="s2">&quot;id&quot;</span><span class="p">,</span> <span class="s2">&quot;dataset&quot;</span><span class="p">]]</span><span class="o">.</span><span class="n">head</span><span class="p">())</span>
 </pre></div>
 </div>
 <p><strong>Output:</strong></p>
-<div class="highlight-default notranslate"><div class="highlight"><pre><span></span>&lt;class &#39;pandas.core.frame.DataFrame&#39;&gt;
-RangeIndex: 285 entries, 0 to 284
-Data columns (total 4 columns):
- #   Column      Non-Null Count  Dtype
----  ------      --------------  -----
- 0   id          285 non-null    int64
- 1   label       285 non-null    object
- 2   iso3        234 non-null    object
- 3   dataset     285 non-null    object
-dtypes: int64(1), object(3)
-memory usage: 17.9+ KB
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span>&lt;class &#39;pandas.DataFrame&#39;&gt;
+RangeIndex: 286 entries, 0 to 285
+Data columns (total 8 columns):
+ #   Column       Non-Null Count  Dtype
+---  ------       --------------  -----
+ 0   dataset      286 non-null    str
+ 1   id           286 non-null    str
+ 2   label        286 non-null    str
+ 3   iso3         235 non-null    str
+ 4   iso_sov_1    285 non-null    str
+ 5   iso_sov_2    56 non-null     str
+ 6   iso_sov_3    6 non-null      str
+ 7   territory_1  285 non-null    str
+dtypes: str(8)
+memory usage: 18.0 KB
 </pre></div>
 </div>
+</section>
+<section id="filter-the-list-of-eez-regions-to-obtain-the-region-of-interest-roi">
+<h3>Filter the list of EEZ regions to Obtain the Region of Interest (ROI)<a class="headerlink" href="#filter-the-list-of-eez-regions-to-obtain-the-region-of-interest-roi" title="Link to this heading">¶</a></h3>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">eez_rois_result</span> <span class="o">=</span> <span class="k">await</span> <span class="n">gfw_client</span><span class="o">.</span><span class="n">references</span><span class="o">.</span><span class="n">get_eez_regions</span><span class="p">(</span><span class="n">iso3</span><span class="o">=</span><span class="s2">&quot;SEN&quot;</span><span class="p">)</span>
+
+<span class="n">eez_roi</span> <span class="o">=</span> <span class="n">eez_rois_result</span><span class="o">.</span><span class="n">data</span><span class="p">()[</span><span class="mi">0</span><span class="p">]</span>
+
+<span class="nb">print</span><span class="p">((</span><span class="n">eez_roi</span><span class="o">.</span><span class="n">id</span><span class="p">,</span> <span class="n">eez_roi</span><span class="o">.</span><span class="n">dataset</span><span class="p">,</span> <span class="n">eez_roi</span><span class="o">.</span><span class="n">label</span><span class="p">,</span> <span class="n">eez_roi</span><span class="o">.</span><span class="n">iso3</span><span class="p">))</span>
+</pre></div>
+</div>
+<p><strong>Output:</strong></p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="p">(</span><span class="s1">&#39;8371&#39;</span><span class="p">,</span> <span class="s1">&#39;public-eez-areas&#39;</span><span class="p">,</span> <span class="s1">&#39;Senegalese Exclusive Economic Zone&#39;</span><span class="p">,</span> <span class="s1">&#39;SEN&#39;</span><span class="p">)</span>
+</pre></div>
+</div>
+<blockquote>
+<div><p><strong>Note:</strong> Pass <code class="docutils literal notranslate"><span class="pre">eez_roi</span></code> directly to <code class="docutils literal notranslate"><span class="pre">region</span></code> parameter of the <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/docs/v3/4wings">4Wings API</a>, <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/docs/v3/bulk-download">Bulk Download API</a>, <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/docs/v3/insights">Insights API</a>, and <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/docs/v3/events">Events API</a> methods.</p>
+</div></blockquote>
 </section>
 </section>
 <section id="retrieving-marine-protected-areas-mpas">
@@ -594,13 +616,13 @@ memory usage: 17.9+ KB
 <h3>Access the list of MPA region as Pydantic models<a class="headerlink" href="#access-the-list-of-mpa-region-as-pydantic-models" title="Link to this heading">¶</a></h3>
 <div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">mpa_regions_data</span> <span class="o">=</span> <span class="n">mpa_regions_result</span><span class="o">.</span><span class="n">data</span><span class="p">()</span>
 <span class="n">mpa_region</span> <span class="o">=</span> <span class="n">mpa_regions_data</span><span class="p">[</span><span class="o">-</span><span class="mi">1</span><span class="p">]</span>
-<span class="nb">print</span><span class="p">((</span><span class="n">mpa_region</span><span class="o">.</span><span class="n">id</span><span class="p">,</span> <span class="n">mpa_region</span><span class="o">.</span><span class="n">dataset</span><span class="p">))</span>
-<span class="nb">print</span><span class="p">(</span><span class="n">mpa_region</span><span class="o">.</span><span class="n">model_dump</span><span class="p">())</span>
+<span class="nb">print</span><span class="p">((</span><span class="n">mpa_region</span><span class="o">.</span><span class="n">id</span><span class="p">,</span> <span class="n">mpa_region</span><span class="o">.</span><span class="n">dataset</span><span class="p">,</span> <span class="n">mpa_region</span><span class="o">.</span><span class="n">label</span><span class="p">))</span>
 </pre></div>
 </div>
 <p><strong>Output:</strong></p>
-<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="p">(</span><span class="s1">&#39;555799979&#39;</span><span class="p">,</span> <span class="s1">&#39;public-mpa-all&#39;</span><span class="p">)</span>
-<span class="p">{</span><span class="s1">&#39;id&#39;</span><span class="p">:</span> <span class="s1">&#39;555799979&#39;</span><span class="p">,</span> <span class="s1">&#39;label&#39;</span><span class="p">:</span> <span class="s1">&#39;NAF Marine Protected Area - Marine Protected Area&#39;</span><span class="p">,</span> <span class="s1">&#39;name&#39;</span><span class="p">:</span> <span class="kc">None</span><span class="p">,</span> <span class="s1">&#39;dataset&#39;</span><span class="p">:</span> <span class="s1">&#39;public-mpa-all&#39;</span><span class="p">}</span>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="p">(</span><span class="s1">&#39;555882474&#39;</span><span class="p">,</span>
+ <span class="s1">&#39;public-mpa-all&#39;</span><span class="p">,</span>
+ <span class="s1">&#39;Humedal Tubul Raqui - Santuario de la Naturaleza&#39;</span><span class="p">)</span>
 </pre></div>
 </div>
 </section>
@@ -608,23 +630,38 @@ memory usage: 17.9+ KB
 <h3>Access the MPA regions as a DataFrame<a class="headerlink" href="#access-the-mpa-regions-as-a-dataframe" title="Link to this heading">¶</a></h3>
 <div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">mpa_regions_df</span> <span class="o">=</span> <span class="n">mpa_regions_result</span><span class="o">.</span><span class="n">df</span><span class="p">()</span>
 <span class="nb">print</span><span class="p">(</span><span class="n">mpa_regions_df</span><span class="o">.</span><span class="n">info</span><span class="p">())</span>
-<span class="nb">print</span><span class="p">(</span><span class="n">mpa_regions_df</span><span class="p">[[</span><span class="s2">&quot;id&quot;</span><span class="p">,</span> <span class="s2">&quot;dataset&quot;</span><span class="p">]]</span><span class="o">.</span><span class="n">head</span><span class="p">())</span>
 </pre></div>
 </div>
 <p><strong>Output:</strong></p>
-<div class="highlight-default notranslate"><div class="highlight"><pre><span></span>&lt;class &#39;pandas.core.frame.DataFrame&#39;&gt;
-RangeIndex: 16591 entries, 0 to 16590
-Data columns (total 4 columns):
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span>&lt;class &#39;pandas.DataFrame&#39;&gt;
+RangeIndex: 17172 entries, 0 to 17171
+Data columns (total 3 columns):
  #   Column   Non-Null Count  Dtype
 ---  ------   --------------  -----
- 0   id       16591 non-null  object
- 1   label    16591 non-null  object
- 2   name     0 non-null      object
- 3   dataset  16591 non-null  object
-dtypes: object(4)
-memory usage: 518.6+ KB
+ 0   dataset  17172 non-null  str
+ 1   id       17172 non-null  str
+ 2   label    17172 non-null  str
+dtypes: str(3)
+memory usage: 402.6 KB
 </pre></div>
 </div>
+</section>
+<section id="filter-the-list-of-mpa-regions-to-obtain-the-region-of-interest-roi">
+<h3>Filter the list of MPA regions to Obtain the Region of Interest (ROI)<a class="headerlink" href="#filter-the-list-of-mpa-regions-to-obtain-the-region-of-interest-roi" title="Link to this heading">¶</a></h3>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">mpa_rois_result</span> <span class="o">=</span> <span class="k">await</span> <span class="n">gfw_client</span><span class="o">.</span><span class="n">references</span><span class="o">.</span><span class="n">get_mpa_regions</span><span class="p">(</span><span class="nb">id</span><span class="o">=</span><span class="s2">&quot;555745302&quot;</span><span class="p">)</span>
+
+<span class="n">mpa_roi</span> <span class="o">=</span> <span class="n">mpa_rois_result</span><span class="o">.</span><span class="n">data</span><span class="p">()[</span><span class="mi">0</span><span class="p">]</span>
+
+<span class="nb">print</span><span class="p">((</span><span class="n">mpa_roi</span><span class="o">.</span><span class="n">id</span><span class="p">,</span> <span class="n">mpa_roi</span><span class="o">.</span><span class="n">dataset</span><span class="p">,</span> <span class="n">mpa_roi</span><span class="o">.</span><span class="n">label</span><span class="p">))</span>
+</pre></div>
+</div>
+<p><strong>Output:</strong></p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="p">(</span><span class="s1">&#39;555745302&#39;</span><span class="p">,</span> <span class="s1">&#39;public-mpa-all&#39;</span><span class="p">,</span> <span class="s1">&#39;Dorsal de Nasca - Reserva Nacional&#39;</span><span class="p">)</span>
+</pre></div>
+</div>
+<blockquote>
+<div><p><strong>Note:</strong> Pass <code class="docutils literal notranslate"><span class="pre">mpa_roi</span></code> directly to <code class="docutils literal notranslate"><span class="pre">region</span></code> parameter of the <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/docs/v3/4wings">4Wings API</a>, <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/docs/v3/bulk-download">Bulk Download API</a>, <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/docs/v3/insights">Insights API</a>, and <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/docs/v3/events">Events API</a> methods.</p>
+</div></blockquote>
 </section>
 </section>
 <section id="retrieving-regional-fisheries-management-organizations-rfmos">
@@ -637,14 +674,11 @@ memory usage: 518.6+ KB
 <h3>Access the list of RFMO region as Pydantic models<a class="headerlink" href="#access-the-list-of-rfmo-region-as-pydantic-models" title="Link to this heading">¶</a></h3>
 <div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">rfmo_regions_data</span> <span class="o">=</span> <span class="n">rfmo_regions_result</span><span class="o">.</span><span class="n">data</span><span class="p">()</span>
 <span class="n">rfmo_region</span> <span class="o">=</span> <span class="n">rfmo_regions_data</span><span class="p">[</span><span class="o">-</span><span class="mi">1</span><span class="p">]</span>
-<span class="nb">print</span><span class="p">((</span><span class="n">rfmo_region</span><span class="o">.</span><span class="n">id</span><span class="p">,</span> <span class="n">rfmo_region</span><span class="o">.</span><span class="n">dataset</span><span class="p">))</span>
-<span class="nb">print</span><span class="p">(</span><span class="n">rfmo_region</span><span class="o">.</span><span class="n">model_dump</span><span class="p">())</span>
+<span class="nb">print</span><span class="p">((</span><span class="n">rfmo_region</span><span class="o">.</span><span class="n">id</span><span class="p">,</span> <span class="n">rfmo_region</span><span class="o">.</span><span class="n">dataset</span><span class="p">,</span> <span class="n">rfmo_region</span><span class="o">.</span><span class="n">label</span><span class="p">))</span>
 </pre></div>
 </div>
 <p><strong>Output:</strong></p>
-<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="p">(</span><span class="s1">&#39;BOBP-IGO&#39;</span><span class="p">,</span> <span class="s1">&#39;public-rfmo&#39;</span><span class="p">)</span>
-<span class="p">{</span><span class="s1">&#39;id&#39;</span><span class="p">:</span> <span class="s1">&#39;WCPFC&#39;</span><span class="p">,</span> <span class="s1">&#39;label&#39;</span><span class="p">:</span> <span class="s1">&#39;WCPFC&#39;</span><span class="p">,</span> <span class="s1">&#39;rfb&#39;</span><span class="p">:</span> <span class="kc">None</span><span class="p">,</span> <span class="s1">&#39;dataset&#39;</span><span class="p">:</span> <span class="s1">&#39;public-rfmo&#39;</span><span class="p">}</span>
-<span class="p">{</span><span class="s1">&#39;id&#39;</span><span class="p">:</span> <span class="s1">&#39;BOBP-IGO&#39;</span><span class="p">,</span> <span class="s1">&#39;label&#39;</span><span class="p">:</span> <span class="s1">&#39;BOBP-IGO&#39;</span><span class="p">,</span> <span class="s1">&#39;rfb&#39;</span><span class="p">:</span> <span class="kc">None</span><span class="p">,</span> <span class="s1">&#39;dataset&#39;</span><span class="p">:</span> <span class="s1">&#39;public-rfmo&#39;</span><span class="p">,</span> <span class="s1">&#39;ID&#39;</span><span class="p">:</span> <span class="s1">&#39;BOBP-IGO&#39;</span><span class="p">}</span>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="p">(</span><span class="s1">&#39;BOBP-IGO&#39;</span><span class="p">,</span> <span class="s1">&#39;public-rfmo&#39;</span><span class="p">,</span> <span class="s1">&#39;BOBP-IGO&#39;</span><span class="p">)</span>
 </pre></div>
 </div>
 </section>
@@ -652,24 +686,39 @@ memory usage: 518.6+ KB
 <h3>Access the RFMO regions as a DataFrame<a class="headerlink" href="#access-the-rfmo-regions-as-a-dataframe" title="Link to this heading">¶</a></h3>
 <div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">rfmo_regions_df</span> <span class="o">=</span> <span class="n">rfmo_regions_result</span><span class="o">.</span><span class="n">df</span><span class="p">()</span>
 <span class="nb">print</span><span class="p">(</span><span class="n">rfmo_regions_df</span><span class="o">.</span><span class="n">info</span><span class="p">())</span>
-<span class="nb">print</span><span class="p">(</span><span class="n">rfmo_regions_df</span><span class="p">[[</span><span class="s2">&quot;id&quot;</span><span class="p">,</span> <span class="s2">&quot;dataset&quot;</span><span class="p">]]</span><span class="o">.</span><span class="n">head</span><span class="p">())</span>
 </pre></div>
 </div>
 <p><strong>Output:</strong></p>
-<div class="highlight-default notranslate"><div class="highlight"><pre><span></span>&lt;class &#39;pandas.core.frame.DataFrame&#39;&gt;
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span>&lt;class &#39;pandas.DataFrame&#39;&gt;
 RangeIndex: 42 entries, 0 to 41
-Data columns (total 5 columns):
+Data columns (total 4 columns):
  #   Column   Non-Null Count  Dtype
 ---  ------   --------------  -----
- 0   id       42 non-null     object
- 1   label    42 non-null     object
- 2   rfb      0 non-null      object
- 3   dataset  42 non-null     object
- 4   ID       42 non-null     object
-dtypes: object(5)
-memory usage: 1.8+ KB
+ 0   dataset  42 non-null     str
+ 1   id       42 non-null     str
+ 2   label    42 non-null     str
+ 3   id_      42 non-null     str
+dtypes: str(4)
+memory usage: 1.4 KB
 </pre></div>
 </div>
+</section>
+<section id="filter-the-list-of-rfmo-regions-to-obtain-the-region-of-interest-roi">
+<h3>Filter the list of RFMO regions to Obtain the Region of Interest (ROI)<a class="headerlink" href="#filter-the-list-of-rfmo-regions-to-obtain-the-region-of-interest-roi" title="Link to this heading">¶</a></h3>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">rfmo_rois_result</span> <span class="o">=</span> <span class="k">await</span> <span class="n">gfw_client</span><span class="o">.</span><span class="n">references</span><span class="o">.</span><span class="n">get_rfmo_regions</span><span class="p">(</span><span class="nb">id</span><span class="o">=</span><span class="s2">&quot;WCPFC&quot;</span><span class="p">)</span>
+
+<span class="n">rfmo_roi</span> <span class="o">=</span> <span class="n">rfmo_rois_result</span><span class="o">.</span><span class="n">data</span><span class="p">()[</span><span class="mi">0</span><span class="p">]</span>
+
+<span class="nb">print</span><span class="p">((</span><span class="n">rfmo_roi</span><span class="o">.</span><span class="n">id</span><span class="p">,</span> <span class="n">rfmo_roi</span><span class="o">.</span><span class="n">dataset</span><span class="p">,</span> <span class="n">rfmo_roi</span><span class="o">.</span><span class="n">label</span><span class="p">))</span>
+</pre></div>
+</div>
+<p><strong>Output:</strong></p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="p">(</span><span class="s1">&#39;WCPFC&#39;</span><span class="p">,</span> <span class="s1">&#39;public-rfmo&#39;</span><span class="p">,</span> <span class="s1">&#39;WCPFC&#39;</span><span class="p">)</span>
+</pre></div>
+</div>
+<blockquote>
+<div><p><strong>Note:</strong> Pass <code class="docutils literal notranslate"><span class="pre">rfmo_roi</span></code> directly to <code class="docutils literal notranslate"><span class="pre">region</span></code> parameter of the <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/docs/v3/4wings">4Wings API</a>, <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/docs/v3/bulk-download">Bulk Download API</a>, <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/docs/v3/insights">Insights API</a>, and <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/docs/v3/events">Events API</a> methods.</p>
+</div></blockquote>
 </section>
 </section>
 <section id="next-steps">
@@ -747,16 +796,19 @@ memory usage: 1.8+ KB
 <li><a class="reference internal" href="#retrieving-exclusive-economic-zones-eezs">Retrieving Exclusive Economic Zones (EEZs)</a><ul>
 <li><a class="reference internal" href="#access-the-list-of-eez-region-as-pydantic-models">Access the list of EEZ region as Pydantic models</a></li>
 <li><a class="reference internal" href="#access-the-eez-regions-as-a-dataframe">Access the EEZ regions as a DataFrame</a></li>
+<li><a class="reference internal" href="#filter-the-list-of-eez-regions-to-obtain-the-region-of-interest-roi">Filter the list of EEZ regions to Obtain the Region of Interest (ROI)</a></li>
 </ul>
 </li>
 <li><a class="reference internal" href="#retrieving-marine-protected-areas-mpas">Retrieving Marine Protected Areas (MPAs)</a><ul>
 <li><a class="reference internal" href="#access-the-list-of-mpa-region-as-pydantic-models">Access the list of MPA region as Pydantic models</a></li>
 <li><a class="reference internal" href="#access-the-mpa-regions-as-a-dataframe">Access the MPA regions as a DataFrame</a></li>
+<li><a class="reference internal" href="#filter-the-list-of-mpa-regions-to-obtain-the-region-of-interest-roi">Filter the list of MPA regions to Obtain the Region of Interest (ROI)</a></li>
 </ul>
 </li>
 <li><a class="reference internal" href="#retrieving-regional-fisheries-management-organizations-rfmos">Retrieving Regional Fisheries Management Organizations (RFMOs)</a><ul>
 <li><a class="reference internal" href="#access-the-list-of-rfmo-region-as-pydantic-models">Access the list of RFMO region as Pydantic models</a></li>
 <li><a class="reference internal" href="#access-the-rfmo-regions-as-a-dataframe">Access the RFMO regions as a DataFrame</a></li>
+<li><a class="reference internal" href="#filter-the-list-of-rfmo-regions-to-obtain-the-region-of-interest-roi">Filter the list of RFMO regions to Obtain the Region of Interest (ROI)</a></li>
 </ul>
 </li>
 <li><a class="reference internal" href="#next-steps">Next Steps</a></li>
@@ -771,9 +823,9 @@ memory usage: 1.8+ KB
       
     </aside>
   </div>
-</div><script src="../_static/documentation_options.js?v=9172181d"></script>
-    <script src="../_static/doctools.js?v=9bcbadda"></script>
-    <script src="../_static/sphinx_highlight.js?v=dc90522c"></script>
+</div><script src="../_static/documentation_options.js?v=e0a75244"></script>
+    <script src="../_static/doctools.js?v=fd6eb6e6"></script>
+    <script src="../_static/sphinx_highlight.js?v=6ffebe34"></script>
     <script src="../_static/scripts/furo.js?v=46bd48cc"></script>
     <script src="../_static/clipboard.min.js?v=a7894cd8"></script>
     <script src="../_static/copybutton.js?v=f281be69"></script>

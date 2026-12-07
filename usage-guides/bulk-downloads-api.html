@@ -6,11 +6,11 @@
 <link rel="index" title="Index" href="../genindex.html"><link rel="search" title="Search" href="../search.html"><link rel="next" title="Reference Data API" href="references-data-api.html"><link rel="prev" title="Datasets API" href="datasets-api.html">
         <link rel="prefetch" href="../_static/logo-primary.png" as="image">
 
-    <link rel="shortcut icon" href="../_static/favicon.ico"><!-- Generated with Sphinx 8.2.3 and Furo 2025.09.25 -->
-        <title>Bulk Download API - Global Fishing Watch API Client documentation v1.4.0</title>
+    <link rel="shortcut icon" href="../_static/favicon.ico"><!-- Generated with Sphinx 9.0.4 and Furo 2025.12.19 -->
+        <title>Bulk Download API - Global Fishing Watch API Client documentation v1.5.0</title>
       <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=d111a655" />
-    <link rel="stylesheet" type="text/css" href="../_static/styles/furo.css?v=580074bf" />
-    <link rel="stylesheet" type="text/css" href="../_static/mystnb.8ecb98da25f57f5357bf6f572d296f466b2cfe2517ffebfabe82451661e28f02.css" />
+    <link rel="stylesheet" type="text/css" href="../_static/styles/furo.css?v=7bdb33bb" />
+    <link rel="stylesheet" type="text/css" href="../_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
     <link rel="stylesheet" type="text/css" href="../_static/copybutton.css?v=76b2166b" />
     <link rel="stylesheet" type="text/css" href="../_static/tabs.css?v=4c969af8" />
     <link rel="stylesheet" type="text/css" href="../_static/styles/furo-extensions.css?v=8dab3a3b" />
@@ -165,7 +165,7 @@
       </label>
     </div>
     <div class="header-center">
-      <a href="../index.html"><div class="brand">Global Fishing Watch API Client documentation v1.4.0</div></a>
+      <a href="../index.html"><div class="brand">Global Fishing Watch API Client documentation v1.5.0</div></a>
     </div>
     <div class="header-right">
       <div class="theme-toggle-container theme-toggle-header">
@@ -456,17 +456,20 @@
 </li>
 </ul>
 </li>
+<li class="toctree-l1"><a class="reference external" href="https://github.com/GlobalFishingWatch/gfw-api-python-client/releases">Releases</a></li>
+<li class="toctree-l1"><a class="reference external" href="https://pypi.org/project/gfw-api-python-client/">PyPI</a></li>
+<li class="toctree-l1"><a class="reference external" href="https://anaconda.org/conda-forge/gfw-api-python-client">Conda</a></li>
 <li class="toctree-l1"><a class="reference external" href="https://github.com/GlobalFishingWatch/gfw-api-python-client">GitHub</a></li>
 </ul>
 <p class="caption" role="heading"><span class="caption-text">Useful Links</span></p>
 <ul>
 <li class="toctree-l1"><a class="reference external" href="https://globalfishingwatch.org/">Website</a></li>
 <li class="toctree-l1"><a class="reference external" href="https://globalfishingwatch.org/our-apis/">Our APIs</a></li>
-<li class="toctree-l1"><a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation#api-dataset">Datasets</a></li>
-<li class="toctree-l1"><a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation#data-caveat">Data Caveats</a></li>
-<li class="toctree-l1"><a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation#terms-of-use">Terms of Use</a></li>
+<li class="toctree-l1"><a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/key-concepts#api-dataset">Datasets</a></li>
+<li class="toctree-l1"><a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/data-caveats">Data Caveats</a></li>
+<li class="toctree-l1"><a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/docs/license-rate-limits#terms-of-use">Terms of Use</a></li>
 <li class="toctree-l1"><a class="reference external" href="https://globalfishingwatch.org/help-faqs/">FAQs</a></li>
-<li class="toctree-l1"><a class="reference external" href="https://globalfishingwatch.github.io/gfwr/">R package</a></li>
+<li class="toctree-l1"><a class="reference external" href="https://github.com/GlobalFishingWatch/gfwr">R package</a></li>
 </ul>
 
 </div>
@@ -508,10 +511,18 @@
           <section class="tex2jax_ignore mathjax_ignore" id="bulk-download-api">
 <h1>Bulk Download API<a class="headerlink" href="#bulk-download-api" title="Link to this heading">¶</a></h1>
 <p><a href="https://colab.research.google.com/github/GlobalFishingWatch/gfw-api-python-client/blob/develop/notebooks/usage-guides/bulk-downloads-api.ipynb" target="_parent"><img alt="Open In Colab" src="https://colab.research.google.com/assets/colab-badge.svg" /></a></p>
-<p>This guide provides detailed instructions on how to use the <a class="reference external" href="https://github.com/GlobalFishingWatch/gfw-api-python-client">gfw-api-python-client</a> to access the <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation#bulk-download-api">Bulk Download API</a>, which is designed to support workflows that require bulk access to data, including integration with platforms and tools used by data engineers and researchers. Here is a <a class="reference external" href="https://github.com/GlobalFishingWatch/gfw-api-python-client/blob/develop/notebooks/usage-guides/bulk-downloads-api.ipynb">Jupyter Notebook</a> version of this guide with more usage examples.</p>
+<p>This guide provides detailed instructions on how to use the <a class="reference external" href="https://github.com/GlobalFishingWatch/gfw-api-python-client">gfw-api-python-client</a> to access the <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/docs/v3/bulk-download">Bulk Download API</a>, which is designed to support workflows that require bulk access to data, including integration with platforms and tools used by data engineers and researchers. Here is a <a class="reference external" href="https://github.com/GlobalFishingWatch/gfw-api-python-client/blob/develop/notebooks/usage-guides/bulk-downloads-api.ipynb">Jupyter Notebook</a> version of this guide with more usage examples.</p>
 <blockquote>
-<div><p><strong>Note:</strong> See the <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation#api-dataset">Datasets</a>, <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation#data-caveat">Data Caveats</a>, <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation#sar-fixed-infrastructure-data-caveats">SAR (Synthetic-Aperture Radar) Data Caveats</a>, and <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation#terms-of-use">Terms of Use</a> pages in the <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation#introduction">GFW API documentation</a> for details on GFW data, API licenses, and rate limits.</p>
+<div><p><strong>Note:</strong> See the <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/key-concepts#api-dataset">Datasets</a>, <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/data-caveats">Data Caveats</a>, <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/data-caveats#sar-fixed-infrastructure-data-caveats">SAR (Synthetic-Aperture Radar) Data Caveats</a>, and <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/docs/license-rate-limits#terms-of-use">Terms of Use</a> pages in the <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/">GFW API documentation</a> for details on GFW data, API licenses, and rate limits.</p>
 </div></blockquote>
+<blockquote>
+<p><strong>Important – Supported datasets and versions</strong></p>
+<ul class="simple">
+<li><p><strong>Recommended (default):</strong> <code class="docutils literal notranslate"><span class="pre">public-fixed-infrastructure-data:latest</span></code></p></li>
+<li><p><strong>Specific version:</strong> <code class="docutils literal notranslate"><span class="pre">public-fixed-infrastructure-data:v1.1</span></code></p></li>
+</ul>
+<p>If no <code class="docutils literal notranslate"><span class="pre">dataset</span></code> is specified on <code class="docutils literal notranslate"><span class="pre">dataset</span></code> parameter, the <a class="reference external" href="https://github.com/GlobalFishingWatch/gfw-api-python-client">gfw-api-python-client</a> uses the <code class="docutils literal notranslate"><span class="pre">latest</span></code> alias by default. We recommend using <code class="docutils literal notranslate"><span class="pre">latest</span></code> to automatically access the most recent data improvements. Specific versions support reproducibility but may be deprecated and eventually retired. See the <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/key-concepts#api-dataset">Datasets</a> page in the <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/">GFW API documentation</a> for details on supported GFW datasets and versioning.</p>
+</blockquote>
 <section id="prerequisites">
 <h2>Prerequisites<a class="headerlink" href="#prerequisites" title="Link to this heading">¶</a></h2>
 <ul class="simple">
@@ -521,8 +532,10 @@
 <section id="getting-started">
 <h2>Getting Started<a class="headerlink" href="#getting-started" title="Link to this heading">¶</a></h2>
 <p>To interact with the Bulk Download endpoints, you first need to instantiate the <code class="docutils literal notranslate"><span class="pre">gfw.Client</span></code> and then access the <code class="docutils literal notranslate"><span class="pre">bulk_downloads</span></code> resource:</p>
-<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">time</span>
-<span class="kn">import</span><span class="w"> </span><span class="nn">os</span>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">os</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">time</span>
+
+<span class="kn">import</span><span class="w"> </span><span class="nn">geopandas</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">gpd</span>
 
 <span class="kn">import</span><span class="w"> </span><span class="nn">gfwapiclient</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">gfw</span>
 
@@ -550,85 +563,191 @@ region geometry (in GeoJSON format) files.</p></li>
 <div><p><strong>Tip:</strong> Use <a class="reference external" href="https://ipython.readthedocs.io/en/stable/">IPython</a> or Python 3.11+ with <code class="docutils literal notranslate"><span class="pre">python</span> <span class="pre">-m</span> <span class="pre">asyncio</span></code> to run <code class="docutils literal notranslate"><span class="pre">gfw-api-python-client</span></code> code interactively, as these environments support executing <code class="docutils literal notranslate"><span class="pre">async</span></code> / <code class="docutils literal notranslate"><span class="pre">await</span></code> expressions directly in the console.</p>
 </div></blockquote>
 </section>
-<section id="create-a-bulk-report-create-bulk-report">
-<h2>Create a Bulk Report (<code class="docutils literal notranslate"><span class="pre">create_bulk_report</span></code>)<a class="headerlink" href="#create-a-bulk-report-create-bulk-report" title="Link to this heading">¶</a></h2>
-<p>The <code class="docutils literal notranslate"><span class="pre">create_bulk_report()</span></code> method allows you create a bulk report based on specified filters and spatial parameters. The <code class="docutils literal notranslate"><span class="pre">name</span></code> parameter is mandatory. Please <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation#create-a-bulk-report">learn more about create a bulk report here</a> and <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation#data-caveat">check its data caveats here</a> and <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation#sar-fixed-infrastructure-data-caveats">here</a>.</p>
+<section id="create-a-bulk-report-from-predefined-region-create-bulk-report">
+<h2>Create a Bulk Report from Predefined Region (<code class="docutils literal notranslate"><span class="pre">create_bulk_report</span></code>)<a class="headerlink" href="#create-a-bulk-report-from-predefined-region-create-bulk-report" title="Link to this heading">¶</a></h2>
+<p>The <code class="docutils literal notranslate"><span class="pre">create_bulk_report()</span></code> method allows you <strong>create</strong> a bulk report based on specified filters and spatial parameters. The <code class="docutils literal notranslate"><span class="pre">name</span></code> parameter is mandatory. Please <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/docs/v3/bulk-download/create-bulk-report">learn more about create a bulk report here</a> and <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/data-caveats">check its data caveats here</a> and <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/data-caveats#sar-fixed-infrastructure-data-caveats">here</a>.</p>
+<blockquote>
+<div><p><strong>Note:</strong> See how to use the <a class="reference external" href="https://globalfishingwatch.github.io/gfw-api-python-client/usage-guides/references-data-api.html">Reference Data API - Usage Guides</a> to obtain and filter predefined <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/reference-data#regions"><strong>Regions of Interest (ROIs)</strong></a>, such as Exclusive Economic Zones (<strong>EEZs</strong>), Marine Protected Areas (<strong>MPAs</strong>), and Regional Fisheries Management Organizations (<strong>RFMOs</strong>).</p>
+</div></blockquote>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">eez_rois_result</span> <span class="o">=</span> <span class="k">await</span> <span class="n">gfw_client</span><span class="o">.</span><span class="n">references</span><span class="o">.</span><span class="n">get_eez_regions</span><span class="p">(</span><span class="n">iso3</span><span class="o">=</span><span class="s2">&quot;ARG&quot;</span><span class="p">)</span>
+<span class="n">arg_eez_roi</span> <span class="o">=</span> <span class="n">eez_rois_result</span><span class="o">.</span><span class="n">data</span><span class="p">()[</span><span class="mi">0</span><span class="p">]</span>
+
+<span class="nb">print</span><span class="p">((</span><span class="n">arg_eez_roi</span><span class="o">.</span><span class="n">id</span><span class="p">,</span> <span class="n">arg_eez_roi</span><span class="o">.</span><span class="n">dataset</span><span class="p">,</span> <span class="n">arg_eez_roi</span><span class="o">.</span><span class="n">label</span><span class="p">,</span> <span class="n">arg_eez_roi</span><span class="o">.</span><span class="n">iso3</span><span class="p">))</span>
+</pre></div>
+</div>
+<p><strong>Output:</strong></p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="p">(</span><span class="s1">&#39;8466&#39;</span><span class="p">,</span> <span class="s1">&#39;public-eez-areas&#39;</span><span class="p">,</span> <span class="s1">&#39;Argentinian Exclusive Economic Zone&#39;</span><span class="p">,</span> <span class="s1">&#39;ARG&#39;</span><span class="p">)</span>
+</pre></div>
+</div>
 <div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">timestamp</span> <span class="o">=</span> <span class="nb">int</span><span class="p">(</span><span class="n">time</span><span class="o">.</span><span class="n">time</span><span class="p">()</span> <span class="o">*</span> <span class="mi">1000</span><span class="p">)</span>
 <span class="n">dataset</span> <span class="o">=</span> <span class="s2">&quot;public-fixed-infrastructure-data:latest&quot;</span>
-<span class="n">region_dataset</span> <span class="o">=</span> <span class="s2">&quot;public-eez-areas&quot;</span>
-<span class="n">region_id</span> <span class="o">=</span> <span class="s2">&quot;8466&quot;</span>  <span class="c1"># Argentinian Exclusive Economic Zone</span>
-<span class="n">name</span> <span class="o">=</span> <span class="sa">f</span><span class="s2">&quot;</span><span class="si">{</span><span class="n">dataset</span><span class="o">.</span><span class="n">split</span><span class="p">(</span><span class="s1">&#39;:&#39;</span><span class="p">)[</span><span class="mi">0</span><span class="p">]</span><span class="si">}</span><span class="s2">_</span><span class="si">{</span><span class="n">region_dataset</span><span class="si">}</span><span class="s2">__</span><span class="si">{</span><span class="n">region_id</span><span class="si">}</span><span class="s2">_</span><span class="si">{</span><span class="n">timestamp</span><span class="si">}</span><span class="s2">&quot;</span>
+<span class="n">name</span> <span class="o">=</span> <span class="sa">f</span><span class="s2">&quot;</span><span class="si">{</span><span class="n">dataset</span><span class="o">.</span><span class="n">split</span><span class="p">(</span><span class="s1">&#39;:&#39;</span><span class="p">)[</span><span class="mi">0</span><span class="p">]</span><span class="si">}</span><span class="s2">-python-package-example-</span><span class="si">{</span><span class="n">timestamp</span><span class="si">}</span><span class="s2">-predefined_region&quot;</span>
 
-<span class="n">create_bulk_report_result</span> <span class="o">=</span> <span class="k">await</span> <span class="n">gfw_client</span><span class="o">.</span><span class="n">bulk_downloads</span><span class="o">.</span><span class="n">create_bulk_report</span><span class="p">(</span>
-    <span class="n">name</span><span class="o">=</span><span class="n">name</span><span class="p">,</span>
-    <span class="n">dataset</span><span class="o">=</span><span class="n">dataset</span><span class="p">,</span>
-    <span class="n">region</span><span class="o">=</span><span class="p">{</span>
-        <span class="s2">&quot;dataset&quot;</span><span class="p">:</span> <span class="n">region_dataset</span><span class="p">,</span>
-        <span class="s2">&quot;id&quot;</span><span class="p">:</span> <span class="n">region_id</span><span class="p">,</span>
-    <span class="p">},</span>
-    <span class="n">filters</span><span class="o">=</span><span class="p">[</span><span class="s2">&quot;label = &#39;oil&#39;&quot;</span><span class="p">,</span> <span class="s2">&quot;label_confidence = &#39;high&#39;&quot;</span><span class="p">],</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">name</span><span class="p">)</span>
+</pre></div>
+</div>
+<p><strong>Output:</strong></p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="s1">&#39;public-fixed-infrastructure-data-python-package-example-1782384022398-predefined_region&#39;</span>
+</pre></div>
+</div>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">create_predefined_bulk_report_result</span> <span class="o">=</span> <span class="p">(</span>
+    <span class="k">await</span> <span class="n">gfw_client</span><span class="o">.</span><span class="n">bulk_downloads</span><span class="o">.</span><span class="n">create_bulk_report</span><span class="p">(</span>
+        <span class="n">name</span><span class="o">=</span><span class="n">name</span><span class="p">,</span>
+        <span class="n">dataset</span><span class="o">=</span><span class="n">dataset</span><span class="p">,</span>
+        <span class="n">region</span><span class="o">=</span><span class="n">arg_eez_roi</span><span class="p">,</span>
+        <span class="n">filters</span><span class="o">=</span><span class="p">[</span>
+            <span class="s2">&quot;label = &#39;oil&#39;&quot;</span><span class="p">,</span>
+            <span class="s2">&quot;label_confidence = &#39;high&#39;&quot;</span><span class="p">,</span>
+            <span class="s2">&quot;structure_start_date between &#39;2020-01-01&#39; and &#39;2025-01-01&#39;&quot;</span><span class="p">,</span>
+        <span class="p">],</span>
+    <span class="p">)</span>
 <span class="p">)</span>
 </pre></div>
 </div>
 <section id="access-create-a-bulk-report-result-as-pydantic-models">
 <h3>Access Create a Bulk Report Result as Pydantic models<a class="headerlink" href="#access-create-a-bulk-report-result-as-pydantic-models" title="Link to this heading">¶</a></h3>
-<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">create_bulk_report_data</span> <span class="o">=</span> <span class="n">create_bulk_report_result</span><span class="o">.</span><span class="n">data</span><span class="p">()</span>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">create_predefined_bulk_report_data</span> <span class="o">=</span> <span class="n">create_predefined_bulk_report_result</span><span class="o">.</span><span class="n">data</span><span class="p">()</span>
 <span class="nb">print</span><span class="p">((</span>
-    <span class="n">create_bulk_report_data</span><span class="o">.</span><span class="n">id</span><span class="p">,</span>
-    <span class="n">create_bulk_report_data</span><span class="o">.</span><span class="n">name</span><span class="p">,</span>
-    <span class="n">create_bulk_report_data</span><span class="o">.</span><span class="n">status</span><span class="p">,</span>
-    <span class="n">create_bulk_report_data</span><span class="o">.</span><span class="n">created_at</span><span class="p">,</span>
+    <span class="n">create_predefined_bulk_report_data</span><span class="o">.</span><span class="n">id</span><span class="p">,</span>
+    <span class="n">create_predefined_bulk_report_data</span><span class="o">.</span><span class="n">name</span><span class="p">,</span>
+    <span class="n">create_predefined_bulk_report_data</span><span class="o">.</span><span class="n">status</span><span class="p">,</span>
+    <span class="n">create_predefined_bulk_report_data</span><span class="o">.</span><span class="n">created_at</span><span class="p">,</span>
 <span class="p">))</span>
 </pre></div>
 </div>
 <p><strong>Output:</strong></p>
-<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="p">(</span><span class="s1">&#39;c5e32895-4374-41d2-8b2e-ac414ed6757f&#39;</span><span class="p">,</span>
- <span class="s1">&#39;public-fixed-infrastructure-data_public-eez-areas__8466_1768085547174&#39;</span><span class="p">,</span>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="p">(</span><span class="s1">&#39;ea21f550-780b-4fa6-aa8e-158f85289492&#39;</span><span class="p">,</span>
+ <span class="s1">&#39;public-fixed-infrastructure-data-python-package-example-1782384022398-predefined_region&#39;</span><span class="p">,</span>
  <span class="s1">&#39;pending&#39;</span><span class="p">,</span>
- <span class="n">datetime</span><span class="o">.</span><span class="n">datetime</span><span class="p">(</span><span class="mi">2026</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">10</span><span class="p">,</span> <span class="mi">22</span><span class="p">,</span> <span class="mi">52</span><span class="p">,</span> <span class="mi">30</span><span class="p">,</span> <span class="mi">9000</span><span class="p">,</span> <span class="n">tzinfo</span><span class="o">=</span><span class="n">TzInfo</span><span class="p">(</span><span class="mi">0</span><span class="p">)))</span>
+ <span class="n">datetime</span><span class="o">.</span><span class="n">datetime</span><span class="p">(</span><span class="mi">2026</span><span class="p">,</span> <span class="mi">6</span><span class="p">,</span> <span class="mi">25</span><span class="p">,</span> <span class="mi">10</span><span class="p">,</span> <span class="mi">40</span><span class="p">,</span> <span class="mi">25</span><span class="p">,</span> <span class="mi">113000</span><span class="p">,</span> <span class="n">tzinfo</span><span class="o">=</span><span class="n">TzInfo</span><span class="p">(</span><span class="mi">0</span><span class="p">)))</span>
 </pre></div>
 </div>
 </section>
 <section id="access-create-a-bulk-report-result-as-a-dataframe">
 <h3>Access Create a Bulk Report Result as a DataFrame<a class="headerlink" href="#access-create-a-bulk-report-result-as-a-dataframe" title="Link to this heading">¶</a></h3>
-<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">create_bulk_report_df</span> <span class="o">=</span> <span class="n">create_bulk_report_result</span><span class="o">.</span><span class="n">df</span><span class="p">()</span>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">create_predefined_bulk_report_df</span> <span class="o">=</span> <span class="n">create_predefined_bulk_report_result</span><span class="o">.</span><span class="n">df</span><span class="p">()</span>
 
-<span class="nb">print</span><span class="p">(</span><span class="n">create_bulk_report_df</span><span class="o">.</span><span class="n">info</span><span class="p">())</span>
-<span class="nb">print</span><span class="p">(</span><span class="n">create_bulk_report_df</span><span class="o">.</span><span class="n">head</span><span class="p">())</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">create_predefined_bulk_report_df</span><span class="o">.</span><span class="n">info</span><span class="p">())</span>
 </pre></div>
 </div>
 <p><strong>Output:</strong></p>
-<div class="highlight-default notranslate"><div class="highlight"><pre><span></span>&lt;class &#39;pandas.core.frame.DataFrame&#39;&gt;
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span>&lt;class &#39;pandas.DataFrame&#39;&gt;
 RangeIndex: 1 entries, 0 to 0
-Data columns (total 12 columns):
+Data columns (total 13 columns):
  #   Column      Non-Null Count  Dtype
 ---  ------      --------------  -----
- 0   id          1 non-null      object
- 1   name        1 non-null      object
- 2   file_path   1 non-null      object
- 3   format      1 non-null      object
- 4   filters     1 non-null      object
- 5   geom        1 non-null      object
- 6   status      1 non-null      object
- 7   owner_id    1 non-null      int64
- 8   owner_type  1 non-null      object
- 9   created_at  1 non-null      datetime64[ns, UTC]
- 10  updated_at  1 non-null      datetime64[ns, UTC]
- 11  file_size   0 non-null      object
-dtypes: datetime64[ns, UTC](2), int64(1), object(9)
-memory usage: 228.0+ bytes
+ 0   id          1 non-null      str
+ 1   dataset     1 non-null      str
+ 2   name        1 non-null      str
+ 3   file_path   1 non-null      str
+ 4   format      1 non-null      str
+ 5   filters     1 non-null      object
+ 6   geom        1 non-null      object
+ 7   status      1 non-null      str
+ 8   owner_id    1 non-null      int64
+ 9   owner_type  1 non-null      str
+ 10  created_at  1 non-null      datetime64[us, UTC]
+ 11  updated_at  1 non-null      datetime64[us, UTC]
+ 12  file_size   0 non-null      object
+dtypes: datetime64[us, UTC](2), int64(1), object(3), str(7)
+memory usage: 236.0+ bytes
+</pre></div>
+</div>
+</section>
+</section>
+<section id="create-a-bulk-report-from-custom-region-create-bulk-report">
+<h2>Create a Bulk Report from Custom Region (<code class="docutils literal notranslate"><span class="pre">create_bulk_report</span></code>)<a class="headerlink" href="#create-a-bulk-report-from-custom-region-create-bulk-report" title="Link to this heading">¶</a></h2>
+<p>The <code class="docutils literal notranslate"><span class="pre">create_bulk_report()</span></code> method allows you <strong>create</strong> a bulk report based on specified filters and spatial parameters. The <code class="docutils literal notranslate"><span class="pre">name</span></code> parameter is mandatory. Please <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/docs/v3/bulk-download/create-bulk-report">learn more about create a bulk report here</a> and <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/data-caveats">check its data caveats here</a> and <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/data-caveats#sar-fixed-infrastructure-data-caveats">here</a>.</p>
+<blockquote>
+<div><p><strong>Note:</strong> Custom region can either a path to a spatial file (e.g., GeoJSON, Shapefile, etc.), GeoJSON-like object (e.g., JSON string, dictionary, <code class="docutils literal notranslate"><span class="pre">geopandas.GeoDataFrame</span></code>, <code class="docutils literal notranslate"><span class="pre">shapely</span></code>, an object implementing <code class="docutils literal notranslate"><span class="pre">__geo_interface__</span></code> etc.) or <code class="docutils literal notranslate"><span class="pre">GeoJson</span></code> model instance. Spatial files are loaded using <a class="reference external" href="https://geopandas.org/en/stable/docs/reference/api/geopandas.read_file.html">geopandas.read_file</a> and supported formats depend on a properly configured <a class="reference external" href="https://geopandas.org/en/stable/getting_started/install.html#installing-with-pip">geopandas/GDAL installation</a>.</p>
+</div></blockquote>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">filename</span> <span class="o">=</span> <span class="s2">&quot;https://raw.githubusercontent.com/GlobalFishingWatch/gfw-api-python-client/refs/heads/develop/tests/fixtures/bulk_downloads/geojson/geojson.shp&quot;</span>
+
+<span class="n">custom_roi_gdf</span> <span class="o">=</span> <span class="n">gpd</span><span class="o">.</span><span class="n">read_file</span><span class="p">(</span><span class="n">filename</span><span class="p">)</span>
+</pre></div>
+</div>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">timestamp</span> <span class="o">=</span> <span class="nb">int</span><span class="p">(</span><span class="n">time</span><span class="o">.</span><span class="n">time</span><span class="p">()</span> <span class="o">*</span> <span class="mi">1000</span><span class="p">)</span>
+<span class="n">dataset</span> <span class="o">=</span> <span class="s2">&quot;public-fixed-infrastructure-data:latest&quot;</span>
+<span class="n">name</span> <span class="o">=</span> <span class="sa">f</span><span class="s2">&quot;</span><span class="si">{</span><span class="n">dataset</span><span class="o">.</span><span class="n">split</span><span class="p">(</span><span class="s1">&#39;:&#39;</span><span class="p">)[</span><span class="mi">0</span><span class="p">]</span><span class="si">}</span><span class="s2">-python-package-example-</span><span class="si">{</span><span class="n">timestamp</span><span class="si">}</span><span class="s2">-custom_region&quot;</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="n">name</span><span class="p">)</span>
+</pre></div>
+</div>
+<p><strong>Output:</strong></p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="s1">&#39;public-fixed-infrastructure-data-python-package-example-1782384029540-custom_region&#39;</span>
+</pre></div>
+</div>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">create_custom_bulk_report_result</span> <span class="o">=</span> <span class="k">await</span> <span class="n">gfw_client</span><span class="o">.</span><span class="n">bulk_downloads</span><span class="o">.</span><span class="n">create_bulk_report</span><span class="p">(</span>
+    <span class="n">name</span><span class="o">=</span><span class="n">name</span><span class="p">,</span>
+    <span class="n">dataset</span><span class="o">=</span><span class="n">dataset</span><span class="p">,</span>
+    <span class="n">geojson</span><span class="o">=</span><span class="n">custom_roi_gdf</span><span class="p">,</span>
+    <span class="n">filters</span><span class="o">=</span><span class="p">[</span>
+        <span class="s2">&quot;label = &#39;oil&#39;&quot;</span><span class="p">,</span>
+        <span class="s2">&quot;label_confidence = &#39;high&#39;&quot;</span><span class="p">,</span>
+        <span class="s2">&quot;structure_start_date between &#39;2020-01-01&#39; and &#39;2025-01-01&#39;&quot;</span>
+    <span class="p">],</span>
+<span class="p">)</span>
+</pre></div>
+</div>
+<section id="id1">
+<h3>Access Create a Bulk Report Result as Pydantic models<a class="headerlink" href="#id1" title="Link to this heading">¶</a></h3>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">create_custom_bulk_report_data</span> <span class="o">=</span> <span class="n">create_custom_bulk_report_result</span><span class="o">.</span><span class="n">data</span><span class="p">()</span>
+<span class="nb">print</span><span class="p">((</span>
+    <span class="n">create_custom_bulk_report_data</span><span class="o">.</span><span class="n">id</span><span class="p">,</span>
+    <span class="n">create_custom_bulk_report_data</span><span class="o">.</span><span class="n">name</span><span class="p">,</span>
+    <span class="n">create_custom_bulk_report_data</span><span class="o">.</span><span class="n">status</span><span class="p">,</span>
+    <span class="n">create_custom_bulk_report_data</span><span class="o">.</span><span class="n">created_at</span><span class="p">,</span>
+<span class="p">))</span>
+</pre></div>
+</div>
+<p><strong>Output:</strong></p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="p">(</span><span class="s1">&#39;f0a39c14-1756-4f75-9150-0ada6b29eadf&#39;</span><span class="p">,</span>
+ <span class="s1">&#39;public-fixed-infrastructure-data-python-package-example-1782384029540-custom_region&#39;</span><span class="p">,</span>
+ <span class="s1">&#39;pending&#39;</span><span class="p">,</span>
+ <span class="n">datetime</span><span class="o">.</span><span class="n">datetime</span><span class="p">(</span><span class="mi">2026</span><span class="p">,</span> <span class="mi">6</span><span class="p">,</span> <span class="mi">25</span><span class="p">,</span> <span class="mi">10</span><span class="p">,</span> <span class="mi">40</span><span class="p">,</span> <span class="mi">30</span><span class="p">,</span> <span class="mi">740000</span><span class="p">,</span> <span class="n">tzinfo</span><span class="o">=</span><span class="n">TzInfo</span><span class="p">(</span><span class="mi">0</span><span class="p">)))</span>
+</pre></div>
+</div>
+</section>
+<section id="id2">
+<h3>Access Create a Bulk Report Result as a DataFrame<a class="headerlink" href="#id2" title="Link to this heading">¶</a></h3>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">create_custom_bulk_report_df</span> <span class="o">=</span> <span class="n">create_custom_bulk_report_result</span><span class="o">.</span><span class="n">df</span><span class="p">()</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="n">create_custom_bulk_report_df</span><span class="o">.</span><span class="n">info</span><span class="p">())</span>
+</pre></div>
+</div>
+<p><strong>Output:</strong></p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span>&lt;class &#39;pandas.DataFrame&#39;&gt;
+RangeIndex: 1 entries, 0 to 0
+Data columns (total 13 columns):
+ #   Column      Non-Null Count  Dtype
+---  ------      --------------  -----
+ 0   id          1 non-null      str
+ 1   dataset     1 non-null      str
+ 2   name        1 non-null      str
+ 3   file_path   1 non-null      str
+ 4   format      1 non-null      str
+ 5   filters     1 non-null      object
+ 6   geom        1 non-null      object
+ 7   status      1 non-null      str
+ 8   owner_id    1 non-null      int64
+ 9   owner_type  1 non-null      str
+ 10  created_at  1 non-null      datetime64[us, UTC]
+ 11  updated_at  1 non-null      datetime64[us, UTC]
+ 12  file_size   0 non-null      object
+dtypes: datetime64[us, UTC](2), int64(1), object(3), str(7)
+memory usage: 236.0+ bytes
 </pre></div>
 </div>
 </section>
 </section>
 <section id="get-bulk-report-by-id-get-bulk-report-by-id">
 <h2>Get Bulk Report by ID (<code class="docutils literal notranslate"><span class="pre">get_bulk_report_by_id</span></code>)<a class="headerlink" href="#get-bulk-report-by-id-get-bulk-report-by-id" title="Link to this heading">¶</a></h2>
-<p>The <code class="docutils literal notranslate"><span class="pre">get_bulk_report_by_id()</span></code> method allows you retrieves metadata and status of the previously created bulk report based on the provided bulk report ID. The <code class="docutils literal notranslate"><span class="pre">id</span></code> parameter is mandatory. Please <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation#get-bulk-report-by-id">learn more about get bulk report by id report here</a> and <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation#data-caveat">check its data caveats here</a> and <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation#sar-fixed-infrastructure-data-caveats">here</a>.</p>
+<p>The <code class="docutils literal notranslate"><span class="pre">get_bulk_report_by_id()</span></code> method allows you retrieves <strong>metadata and status</strong> of the previously created bulk report based on the provided bulk report ID. The <code class="docutils literal notranslate"><span class="pre">id</span></code> parameter is mandatory. Please <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/docs/v3/bulk-download/get-bulk-report-id">learn more about get bulk report by id report here</a> and <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/data-caveats">check its data caveats here</a> and <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/data-caveats#sar-fixed-infrastructure-data-caveats">here</a>.</p>
 <blockquote>
 <div><p><strong>Important:</strong> We recommend to use this method to poll the status of previously created bulk report, if it takes <strong>several minutes or hours</strong> to generate until it status is <code class="docutils literal notranslate"><span class="pre">done</span></code> or <code class="docutils literal notranslate"><span class="pre">failed</span></code>.</p>
 </div></blockquote>
 <div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">bulk_report_result</span> <span class="o">=</span> <span class="k">await</span> <span class="n">gfw_client</span><span class="o">.</span><span class="n">bulk_downloads</span><span class="o">.</span><span class="n">get_bulk_report_by_id</span><span class="p">(</span>
-    <span class="nb">id</span><span class="o">=</span><span class="n">create_bulk_report_data</span><span class="o">.</span><span class="n">id</span>
+    <span class="nb">id</span><span class="o">=</span><span class="n">create_predefined_bulk_report_data</span><span class="o">.</span><span class="n">id</span>
 <span class="p">)</span>
 </pre></div>
 </div>
@@ -637,18 +756,18 @@ memory usage: 228.0+ bytes
 <div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">bulk_report_data</span> <span class="o">=</span> <span class="n">bulk_report_result</span><span class="o">.</span><span class="n">data</span><span class="p">()</span>
 
 <span class="nb">print</span><span class="p">((</span>
-    <span class="n">create_bulk_report_data</span><span class="o">.</span><span class="n">id</span><span class="p">,</span>
-    <span class="n">create_bulk_report_data</span><span class="o">.</span><span class="n">name</span><span class="p">,</span>
-    <span class="n">create_bulk_report_data</span><span class="o">.</span><span class="n">status</span><span class="p">,</span>
-    <span class="n">create_bulk_report_data</span><span class="o">.</span><span class="n">created_at</span><span class="p">,</span>
+    <span class="n">bulk_report_data</span><span class="o">.</span><span class="n">id</span><span class="p">,</span>
+    <span class="n">bulk_report_data</span><span class="o">.</span><span class="n">name</span><span class="p">,</span>
+    <span class="n">bulk_report_data</span><span class="o">.</span><span class="n">status</span><span class="p">,</span>
+    <span class="n">bulk_report_data</span><span class="o">.</span><span class="n">created_at</span><span class="p">,</span>
 <span class="p">))</span>
 </pre></div>
 </div>
 <p><strong>Output:</strong></p>
-<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="p">(</span><span class="s1">&#39;c5e32895-4374-41d2-8b2e-ac414ed6757f&#39;</span><span class="p">,</span>
- <span class="s1">&#39;public-fixed-infrastructure-data_public-eez-areas__8466_1768085547174&#39;</span><span class="p">,</span>
- <span class="s1">&#39;pending&#39;</span><span class="p">,</span>
- <span class="n">datetime</span><span class="o">.</span><span class="n">datetime</span><span class="p">(</span><span class="mi">2026</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">10</span><span class="p">,</span> <span class="mi">22</span><span class="p">,</span> <span class="mi">52</span><span class="p">,</span> <span class="mi">30</span><span class="p">,</span> <span class="mi">9000</span><span class="p">,</span> <span class="n">tzinfo</span><span class="o">=</span><span class="n">TzInfo</span><span class="p">(</span><span class="mi">0</span><span class="p">)))</span>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="p">(</span><span class="s1">&#39;ea21f550-780b-4fa6-aa8e-158f85289492&#39;</span><span class="p">,</span>
+ <span class="s1">&#39;public-fixed-infrastructure-data-python-package-example-1782384022398-predefined_region&#39;</span><span class="p">,</span>
+ <span class="s1">&#39;done&#39;</span><span class="p">,</span>
+ <span class="n">datetime</span><span class="o">.</span><span class="n">datetime</span><span class="p">(</span><span class="mi">2026</span><span class="p">,</span> <span class="mi">6</span><span class="p">,</span> <span class="mi">25</span><span class="p">,</span> <span class="mi">10</span><span class="p">,</span> <span class="mi">40</span><span class="p">,</span> <span class="mi">25</span><span class="p">,</span> <span class="mi">113000</span><span class="p">,</span> <span class="n">tzinfo</span><span class="o">=</span><span class="n">TzInfo</span><span class="p">(</span><span class="mi">0</span><span class="p">)))</span>
 </pre></div>
 </div>
 </section>
@@ -686,9 +805,10 @@ memory usage: 228.0+ bytes
 </section>
 <section id="get-all-bulk-reports-created-by-user-or-application-get-all-bulk-reports">
 <h2>Get All Bulk Reports Created by User or Application (<code class="docutils literal notranslate"><span class="pre">get_all_bulk_reports</span></code>)<a class="headerlink" href="#get-all-bulk-reports-created-by-user-or-application-get-all-bulk-reports" title="Link to this heading">¶</a></h2>
-<p>The <code class="docutils literal notranslate"><span class="pre">get_all_bulk_reports()</span></code> method allows you retrieves a list of <strong>metadata and status</strong> of the previously created bulk reports based on specified pagination, sorting, and filtering criteria. Please <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation#get-all-bulk-reports-by-user">learn more about get all bulk reports created by user or application here</a> and <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation#data-caveat">check its data caveats here</a> and <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation#sar-fixed-infrastructure-data-caveats">here</a>.</p>
+<p>The <code class="docutils literal notranslate"><span class="pre">get_all_bulk_reports()</span></code> method allows you retrieves a list of <strong>metadata and status</strong> of the previously created bulk reports based on specified pagination, sorting, and filtering criteria. Please <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/docs/v3/bulk-download/get-bulk-report-users">learn more about get all bulk reports created by user or application here</a> and <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/data-caveats">check its data caveats here</a> and <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/data-caveats#sar-fixed-infrastructure-data-caveats">here</a>.</p>
 <div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">bulk_reports_result</span> <span class="o">=</span> <span class="k">await</span> <span class="n">gfw_client</span><span class="o">.</span><span class="n">bulk_downloads</span><span class="o">.</span><span class="n">get_all_bulk_reports</span><span class="p">(</span>
     <span class="n">status</span><span class="o">=</span><span class="s2">&quot;done&quot;</span><span class="p">,</span>
+    <span class="n">dataset</span><span class="o">=</span><span class="n">dataset</span><span class="p">,</span>
 <span class="p">)</span>
 </pre></div>
 </div>
@@ -747,7 +867,7 @@ memory usage: 804.0+ bytes
 </section>
 <section id="get-bulk-report-file-download-url-get-bulk-report-file-download-url">
 <h2>Get Bulk Report File Download URL (<code class="docutils literal notranslate"><span class="pre">get_bulk_report_file_download_url</span></code>)<a class="headerlink" href="#get-bulk-report-file-download-url-get-bulk-report-file-download-url" title="Link to this heading">¶</a></h2>
-<p>The <code class="docutils literal notranslate"><span class="pre">get_bulk_report_file_download_url()</span></code> method allows you retrieves <strong>signed URL</strong> that points to a <strong>downloadable file</strong> hosted on Global Fishing Watch’s cloud infrastructure to <strong>download file(s)</strong> (i.e., <code class="docutils literal notranslate"><span class="pre">&quot;DATA&quot;</span></code>, <code class="docutils literal notranslate"><span class="pre">&quot;README&quot;</span></code>, or <code class="docutils literal notranslate"><span class="pre">&quot;GEOM&quot;</span></code>) of the previously created bulk report. The <code class="docutils literal notranslate"><span class="pre">id</span></code> parameter is mandatory. Please <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation#download-bulk-report-url-file">learn more about get bulk report file download url here</a> and <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation#data-caveat">check its data caveats here</a> and <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation#sar-fixed-infrastructure-data-caveats">here</a>.</p>
+<p>The <code class="docutils literal notranslate"><span class="pre">get_bulk_report_file_download_url()</span></code> method allows you retrieves <strong>signed URL</strong> that points to a <strong>downloadable file</strong> hosted on Global Fishing Watch’s cloud infrastructure to <strong>download file(s)</strong> (i.e., <code class="docutils literal notranslate"><span class="pre">&quot;DATA&quot;</span></code>, <code class="docutils literal notranslate"><span class="pre">&quot;README&quot;</span></code>, or <code class="docutils literal notranslate"><span class="pre">&quot;GEOM&quot;</span></code>) of the previously created bulk report. The <code class="docutils literal notranslate"><span class="pre">id</span></code> parameter is mandatory. Please <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/docs/v3/bulk-download/download-file">learn more about get bulk report file download url here</a> and <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/data-caveats">check its data caveats here</a> and <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/data-caveats#sar-fixed-infrastructure-data-caveats">here</a>.</p>
 <div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">bulk_report_file_download_url_result</span> <span class="o">=</span> <span class="p">(</span>
     <span class="k">await</span> <span class="n">gfw_client</span><span class="o">.</span><span class="n">bulk_downloads</span><span class="o">.</span><span class="n">get_bulk_report_file_download_url</span><span class="p">(</span>
         <span class="nb">id</span><span class="o">=</span><span class="n">bulk_reports_data</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="o">.</span><span class="n">id</span><span class="p">,</span> <span class="n">file</span><span class="o">=</span><span class="s2">&quot;DATA&quot;</span>
@@ -790,10 +910,11 @@ memory usage: 140.0+ bytes
 </section>
 <section id="query-bulk-fixed-infrastructure-data-report-query-bulk-fixed-infrastructure-data-report">
 <h2>Query Bulk Fixed Infrastructure Data Report (<code class="docutils literal notranslate"><span class="pre">query_bulk_fixed_infrastructure_data_report</span></code>)<a class="headerlink" href="#query-bulk-fixed-infrastructure-data-report-query-bulk-fixed-infrastructure-data-report" title="Link to this heading">¶</a></h2>
-<p>The <code class="docutils literal notranslate"><span class="pre">query_bulk_fixed_infrastructure_data_report()</span></code> method allows you retrieves <strong>data records</strong> of a previously created <strong>fixed infrastructure data</strong> (i.e., <code class="docutils literal notranslate"><span class="pre">public-fixed-infrastructure-data:latest</span></code> dataset) bulk report data in JSON format based on specified pagination, sorting, and including criteria. The <code class="docutils literal notranslate"><span class="pre">id</span></code> parameter is mandatory. Please <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation#get-data-in-json-format">learn more about query bulk fixed infrastructure data report in JSON format here</a> and <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation#data-caveat">check its data caveats here</a> and <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation#sar-fixed-infrastructure-data-caveats">here</a>.</p>
+<p>The <code class="docutils literal notranslate"><span class="pre">query_bulk_fixed_infrastructure_data_report()</span></code> method allows you retrieves <strong>data records</strong> of a previously created <strong>fixed infrastructure data</strong> (i.e., <code class="docutils literal notranslate"><span class="pre">public-fixed-infrastructure-data:latest</span></code> dataset) bulk report data in JSON format based on specified pagination, sorting, and including criteria. The <code class="docutils literal notranslate"><span class="pre">id</span></code> parameter is mandatory. Please <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/docs/v3/bulk-download/query-bulk-report">learn more about query bulk fixed infrastructure data report in JSON format here</a> and <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/data-caveats">check its data caveats here</a> and <a class="reference external" href="https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/data-caveats#sar-fixed-infrastructure-data-caveats">here</a>.</p>
 <div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">bulk_fixed_infrastructure_data_report_result</span> <span class="o">=</span> <span class="p">(</span>
     <span class="k">await</span> <span class="n">gfw_client</span><span class="o">.</span><span class="n">bulk_downloads</span><span class="o">.</span><span class="n">query_bulk_fixed_infrastructure_data_report</span><span class="p">(</span>
-        <span class="nb">id</span><span class="o">=</span><span class="n">bulk_reports_data</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="o">.</span><span class="n">id</span>
+        <span class="nb">id</span><span class="o">=</span><span class="n">bulk_reports_data</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="o">.</span><span class="n">id</span><span class="p">,</span>
+        <span class="n">sort</span><span class="o">=</span><span class="s2">&quot;-structure_start_date&quot;</span><span class="p">,</span>
     <span class="p">)</span>
 <span class="p">)</span>
 </pre></div>
@@ -925,9 +1046,14 @@ memory usage: 87.2+ KB
 <li><a class="reference internal" href="#">Bulk Download API</a><ul>
 <li><a class="reference internal" href="#prerequisites">Prerequisites</a></li>
 <li><a class="reference internal" href="#getting-started">Getting Started</a></li>
-<li><a class="reference internal" href="#create-a-bulk-report-create-bulk-report">Create a Bulk Report (<code class="docutils literal notranslate"><span class="pre">create_bulk_report</span></code>)</a><ul>
+<li><a class="reference internal" href="#create-a-bulk-report-from-predefined-region-create-bulk-report">Create a Bulk Report from Predefined Region (<code class="docutils literal notranslate"><span class="pre">create_bulk_report</span></code>)</a><ul>
 <li><a class="reference internal" href="#access-create-a-bulk-report-result-as-pydantic-models">Access Create a Bulk Report Result as Pydantic models</a></li>
 <li><a class="reference internal" href="#access-create-a-bulk-report-result-as-a-dataframe">Access Create a Bulk Report Result as a DataFrame</a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#create-a-bulk-report-from-custom-region-create-bulk-report">Create a Bulk Report from Custom Region (<code class="docutils literal notranslate"><span class="pre">create_bulk_report</span></code>)</a><ul>
+<li><a class="reference internal" href="#id1">Access Create a Bulk Report Result as Pydantic models</a></li>
+<li><a class="reference internal" href="#id2">Access Create a Bulk Report Result as a DataFrame</a></li>
 </ul>
 </li>
 <li><a class="reference internal" href="#get-bulk-report-by-id-get-bulk-report-by-id">Get Bulk Report by ID (<code class="docutils literal notranslate"><span class="pre">get_bulk_report_by_id</span></code>)</a><ul>
@@ -962,9 +1088,9 @@ memory usage: 87.2+ KB
       
     </aside>
   </div>
-</div><script src="../_static/documentation_options.js?v=9172181d"></script>
-    <script src="../_static/doctools.js?v=9bcbadda"></script>
-    <script src="../_static/sphinx_highlight.js?v=dc90522c"></script>
+</div><script src="../_static/documentation_options.js?v=e0a75244"></script>
+    <script src="../_static/doctools.js?v=fd6eb6e6"></script>
+    <script src="../_static/sphinx_highlight.js?v=6ffebe34"></script>
     <script src="../_static/scripts/furo.js?v=46bd48cc"></script>
     <script src="../_static/clipboard.min.js?v=a7894cd8"></script>
     <script src="../_static/copybutton.js?v=f281be69"></script>

@@ -320,11 +320,23 @@ API
 
       .. autodoc2-docstring:: gfwapiclient.resources.events.base.models.request.EventDataset.ENCOUNTERS_EVENTS_LATEST
 
-   .. py:attribute:: FISHING_EVENTS_LATEST
-      :canonical: gfwapiclient.resources.events.base.models.request.EventDataset.FISHING_EVENTS_LATEST
-      :value: 'public-global-fishing-events:latest'
+   .. py:attribute:: ENCOUNTERS_EVENTS_V5_0
+      :canonical: gfwapiclient.resources.events.base.models.request.EventDataset.ENCOUNTERS_EVENTS_V5_0
+      :value: 'public-global-encounters-events:v5.0'
 
-      .. autodoc2-docstring:: gfwapiclient.resources.events.base.models.request.EventDataset.FISHING_EVENTS_LATEST
+      .. autodoc2-docstring:: gfwapiclient.resources.events.base.models.request.EventDataset.ENCOUNTERS_EVENTS_V5_0
+
+   .. py:attribute:: ENCOUNTERS_EVENTS_V4_0
+      :canonical: gfwapiclient.resources.events.base.models.request.EventDataset.ENCOUNTERS_EVENTS_V4_0
+      :value: 'public-global-encounters-events:v4.0'
+
+      .. autodoc2-docstring:: gfwapiclient.resources.events.base.models.request.EventDataset.ENCOUNTERS_EVENTS_V4_0
+
+   .. py:attribute:: ENCOUNTERS_EVENTS_V3_0
+      :canonical: gfwapiclient.resources.events.base.models.request.EventDataset.ENCOUNTERS_EVENTS_V3_0
+      :value: 'public-global-encounters-events:v3.0'
+
+      .. autodoc2-docstring:: gfwapiclient.resources.events.base.models.request.EventDataset.ENCOUNTERS_EVENTS_V3_0
 
    .. py:attribute:: GAPS_EVENTS_LATEST
       :canonical: gfwapiclient.resources.events.base.models.request.EventDataset.GAPS_EVENTS_LATEST
@@ -332,11 +344,71 @@ API
 
       .. autodoc2-docstring:: gfwapiclient.resources.events.base.models.request.EventDataset.GAPS_EVENTS_LATEST
 
+   .. py:attribute:: GAPS_EVENTS_V5_0
+      :canonical: gfwapiclient.resources.events.base.models.request.EventDataset.GAPS_EVENTS_V5_0
+      :value: 'public-global-gaps-events:v5.0'
+
+      .. autodoc2-docstring:: gfwapiclient.resources.events.base.models.request.EventDataset.GAPS_EVENTS_V5_0
+
+   .. py:attribute:: GAPS_EVENTS_V4_0
+      :canonical: gfwapiclient.resources.events.base.models.request.EventDataset.GAPS_EVENTS_V4_0
+      :value: 'public-global-gaps-events:v4.0'
+
+      .. autodoc2-docstring:: gfwapiclient.resources.events.base.models.request.EventDataset.GAPS_EVENTS_V4_0
+
+   .. py:attribute:: GAPS_EVENTS_V3_0
+      :canonical: gfwapiclient.resources.events.base.models.request.EventDataset.GAPS_EVENTS_V3_0
+      :value: 'public-global-gaps-events:v3.0'
+
+      .. autodoc2-docstring:: gfwapiclient.resources.events.base.models.request.EventDataset.GAPS_EVENTS_V3_0
+
+   .. py:attribute:: FISHING_EVENTS_LATEST
+      :canonical: gfwapiclient.resources.events.base.models.request.EventDataset.FISHING_EVENTS_LATEST
+      :value: 'public-global-fishing-events:latest'
+
+      .. autodoc2-docstring:: gfwapiclient.resources.events.base.models.request.EventDataset.FISHING_EVENTS_LATEST
+
+   .. py:attribute:: FISHING_EVENTS_V5_0
+      :canonical: gfwapiclient.resources.events.base.models.request.EventDataset.FISHING_EVENTS_V5_0
+      :value: 'public-global-fishing-events:v5.0'
+
+      .. autodoc2-docstring:: gfwapiclient.resources.events.base.models.request.EventDataset.FISHING_EVENTS_V5_0
+
+   .. py:attribute:: FISHING_EVENTS_V4_0
+      :canonical: gfwapiclient.resources.events.base.models.request.EventDataset.FISHING_EVENTS_V4_0
+      :value: 'public-global-fishing-events:v4.0'
+
+      .. autodoc2-docstring:: gfwapiclient.resources.events.base.models.request.EventDataset.FISHING_EVENTS_V4_0
+
+   .. py:attribute:: FISHING_EVENTS_V3_0
+      :canonical: gfwapiclient.resources.events.base.models.request.EventDataset.FISHING_EVENTS_V3_0
+      :value: 'public-global-fishing-events:v3.0'
+
+      .. autodoc2-docstring:: gfwapiclient.resources.events.base.models.request.EventDataset.FISHING_EVENTS_V3_0
+
    .. py:attribute:: LOITERING_EVENTS_LATEST
       :canonical: gfwapiclient.resources.events.base.models.request.EventDataset.LOITERING_EVENTS_LATEST
       :value: 'public-global-loitering-events:latest'
 
       .. autodoc2-docstring:: gfwapiclient.resources.events.base.models.request.EventDataset.LOITERING_EVENTS_LATEST
+
+   .. py:attribute:: LOITERING_EVENTS_V5_0
+      :canonical: gfwapiclient.resources.events.base.models.request.EventDataset.LOITERING_EVENTS_V5_0
+      :value: 'public-global-loitering-events:v5.0'
+
+      .. autodoc2-docstring:: gfwapiclient.resources.events.base.models.request.EventDataset.LOITERING_EVENTS_V5_0
+
+   .. py:attribute:: LOITERING_EVENTS_V4_0
+      :canonical: gfwapiclient.resources.events.base.models.request.EventDataset.LOITERING_EVENTS_V4_0
+      :value: 'public-global-loitering-events:v4.0'
+
+      .. autodoc2-docstring:: gfwapiclient.resources.events.base.models.request.EventDataset.LOITERING_EVENTS_V4_0
+
+   .. py:attribute:: LOITERING_EVENTS_V3_0
+      :canonical: gfwapiclient.resources.events.base.models.request.EventDataset.LOITERING_EVENTS_V3_0
+      :value: 'public-global-loitering-events:v3.0'
+
+      .. autodoc2-docstring:: gfwapiclient.resources.events.base.models.request.EventDataset.LOITERING_EVENTS_V3_0
 
    .. py:attribute:: PORT_VISITS_EVENTS_LATEST
       :canonical: gfwapiclient.resources.events.base.models.request.EventDataset.PORT_VISITS_EVENTS_LATEST
@@ -344,55 +416,41 @@ API
 
       .. autodoc2-docstring:: gfwapiclient.resources.events.base.models.request.EventDataset.PORT_VISITS_EVENTS_LATEST
 
-.. py:class:: EventGeometry(/, **data: typing.Any)
+   .. py:attribute:: PORT_VISITS_EVENTS_V5_0
+      :canonical: gfwapiclient.resources.events.base.models.request.EventDataset.PORT_VISITS_EVENTS_V5_0
+      :value: 'public-global-port-visits-events:v5.0'
+
+      .. autodoc2-docstring:: gfwapiclient.resources.events.base.models.request.EventDataset.PORT_VISITS_EVENTS_V5_0
+
+   .. py:attribute:: PORT_VISITS_EVENTS_V4_0
+      :canonical: gfwapiclient.resources.events.base.models.request.EventDataset.PORT_VISITS_EVENTS_V4_0
+      :value: 'public-global-port-visits-events:v4.0'
+
+      .. autodoc2-docstring:: gfwapiclient.resources.events.base.models.request.EventDataset.PORT_VISITS_EVENTS_V4_0
+
+   .. py:attribute:: PORT_VISITS_EVENTS_V3_1
+      :canonical: gfwapiclient.resources.events.base.models.request.EventDataset.PORT_VISITS_EVENTS_V3_1
+      :value: 'public-global-port-visits-events:v3.1'
+
+      .. autodoc2-docstring:: gfwapiclient.resources.events.base.models.request.EventDataset.PORT_VISITS_EVENTS_V3_1
+
+.. py:class:: EventGeometry
    :canonical: gfwapiclient.resources.events.base.models.request.EventGeometry
 
-   Bases: :py:obj:`gfwapiclient.base.models.BaseModel`
+   Bases: :py:obj:`gfwapiclient.base.models.GeoJson`
 
    .. autodoc2-docstring:: gfwapiclient.resources.events.base.models.request.EventGeometry
-
-   .. rubric:: Initialization
-
-   .. autodoc2-docstring:: gfwapiclient.resources.events.base.models.request.EventGeometry.__init__
-
-   .. py:attribute:: type
-      :canonical: gfwapiclient.resources.events.base.models.request.EventGeometry.type
-      :type: str
-      :value: 'Field(...)'
-
-      .. autodoc2-docstring:: gfwapiclient.resources.events.base.models.request.EventGeometry.type
-
-   .. py:attribute:: coordinates
-      :canonical: gfwapiclient.resources.events.base.models.request.EventGeometry.coordinates
-      :type: typing.Any
-      :value: 'Field(...)'
-
-      .. autodoc2-docstring:: gfwapiclient.resources.events.base.models.request.EventGeometry.coordinates
 
 .. py:class:: EventRegion(/, **data: typing.Any)
    :canonical: gfwapiclient.resources.events.base.models.request.EventRegion
 
-   Bases: :py:obj:`gfwapiclient.base.models.BaseModel`
+   Bases: :py:obj:`gfwapiclient.base.models.Region`
 
    .. autodoc2-docstring:: gfwapiclient.resources.events.base.models.request.EventRegion
 
    .. rubric:: Initialization
 
    .. autodoc2-docstring:: gfwapiclient.resources.events.base.models.request.EventRegion.__init__
-
-   .. py:attribute:: dataset
-      :canonical: gfwapiclient.resources.events.base.models.request.EventRegion.dataset
-      :type: str
-      :value: 'Field(...)'
-
-      .. autodoc2-docstring:: gfwapiclient.resources.events.base.models.request.EventRegion.dataset
-
-   .. py:attribute:: id
-      :canonical: gfwapiclient.resources.events.base.models.request.EventRegion.id
-      :type: str
-      :value: 'Field(...)'
-
-      .. autodoc2-docstring:: gfwapiclient.resources.events.base.models.request.EventRegion.id
 
 .. py:class:: EventBaseBody(/, **data: typing.Any)
    :canonical: gfwapiclient.resources.events.base.models.request.EventBaseBody
@@ -477,7 +535,7 @@ API
 
    .. py:attribute:: geometry
       :canonical: gfwapiclient.resources.events.base.models.request.EventBaseBody.geometry
-      :type: typing.Optional[gfwapiclient.resources.events.base.models.request.EventGeometry]
+      :type: typing.Optional[gfwapiclient.base.models.Geometry]
       :value: 'Field(...)'
 
       .. autodoc2-docstring:: gfwapiclient.resources.events.base.models.request.EventBaseBody.geometry

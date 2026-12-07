@@ -69,6 +69,12 @@ API
 
       .. autodoc2-docstring:: gfwapiclient.resources.bulk_downloads.base.models.request.BulkReportDataset.FIXED_INFRASTRUCTURE_DATA_LATEST
 
+   .. py:attribute:: FIXED_INFRASTRUCTURE_DATA_V1_1
+      :canonical: gfwapiclient.resources.bulk_downloads.base.models.request.BulkReportDataset.FIXED_INFRASTRUCTURE_DATA_V1_1
+      :value: 'public-fixed-infrastructure-data:v1.1'
+
+      .. autodoc2-docstring:: gfwapiclient.resources.bulk_downloads.base.models.request.BulkReportDataset.FIXED_INFRASTRUCTURE_DATA_V1_1
+
 .. py:class:: BulkReportFormat()
    :canonical: gfwapiclient.resources.bulk_downloads.base.models.request.BulkReportFormat
 
@@ -92,55 +98,23 @@ API
 
       .. autodoc2-docstring:: gfwapiclient.resources.bulk_downloads.base.models.request.BulkReportFormat.JSON
 
-.. py:class:: BulkReportGeometry(/, **data: typing.Any)
+.. py:class:: BulkReportGeometry
    :canonical: gfwapiclient.resources.bulk_downloads.base.models.request.BulkReportGeometry
 
-   Bases: :py:obj:`gfwapiclient.base.models.BaseModel`
+   Bases: :py:obj:`gfwapiclient.base.models.GeoJson`
 
    .. autodoc2-docstring:: gfwapiclient.resources.bulk_downloads.base.models.request.BulkReportGeometry
-
-   .. rubric:: Initialization
-
-   .. autodoc2-docstring:: gfwapiclient.resources.bulk_downloads.base.models.request.BulkReportGeometry.__init__
-
-   .. py:attribute:: type
-      :canonical: gfwapiclient.resources.bulk_downloads.base.models.request.BulkReportGeometry.type
-      :type: str
-      :value: 'Field(...)'
-
-      .. autodoc2-docstring:: gfwapiclient.resources.bulk_downloads.base.models.request.BulkReportGeometry.type
-
-   .. py:attribute:: coordinates
-      :canonical: gfwapiclient.resources.bulk_downloads.base.models.request.BulkReportGeometry.coordinates
-      :type: typing.Any
-      :value: 'Field(...)'
-
-      .. autodoc2-docstring:: gfwapiclient.resources.bulk_downloads.base.models.request.BulkReportGeometry.coordinates
 
 .. py:class:: BulkReportRegion(/, **data: typing.Any)
    :canonical: gfwapiclient.resources.bulk_downloads.base.models.request.BulkReportRegion
 
-   Bases: :py:obj:`gfwapiclient.base.models.BaseModel`
+   Bases: :py:obj:`gfwapiclient.base.models.Region`
 
    .. autodoc2-docstring:: gfwapiclient.resources.bulk_downloads.base.models.request.BulkReportRegion
 
    .. rubric:: Initialization
 
    .. autodoc2-docstring:: gfwapiclient.resources.bulk_downloads.base.models.request.BulkReportRegion.__init__
-
-   .. py:attribute:: dataset
-      :canonical: gfwapiclient.resources.bulk_downloads.base.models.request.BulkReportRegion.dataset
-      :type: typing.Optional[str]
-      :value: 'Field(...)'
-
-      .. autodoc2-docstring:: gfwapiclient.resources.bulk_downloads.base.models.request.BulkReportRegion.dataset
-
-   .. py:attribute:: id
-      :canonical: gfwapiclient.resources.bulk_downloads.base.models.request.BulkReportRegion.id
-      :type: typing.Optional[typing.Union[str, int]]
-      :value: 'Field(...)'
-
-      .. autodoc2-docstring:: gfwapiclient.resources.bulk_downloads.base.models.request.BulkReportRegion.id
 
 .. py:class:: BulkReportFileType()
    :canonical: gfwapiclient.resources.bulk_downloads.base.models.request.BulkReportFileType
