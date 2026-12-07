@@ -23,6 +23,10 @@ from gfwapiclient.resources.events.base.models.request import (
             "public-global-encounters-events:v4.0",
         ),
         (
+            EventDataset.ENCOUNTERS_EVENTS_V3_0,
+            "public-global-encounters-events:v3.0",
+        ),
+        (
             EventDataset.GAPS_EVENTS_LATEST,
             "public-global-gaps-events:latest",
         ),
@@ -33,6 +37,10 @@ from gfwapiclient.resources.events.base.models.request import (
         (
             EventDataset.GAPS_EVENTS_V4_0,
             "public-global-gaps-events:v4.0",
+        ),
+        (
+            EventDataset.GAPS_EVENTS_V3_0,
+            "public-global-gaps-events:v3.0",
         ),
         (
             EventDataset.FISHING_EVENTS_LATEST,
@@ -47,6 +55,10 @@ from gfwapiclient.resources.events.base.models.request import (
             "public-global-fishing-events:v4.0",
         ),
         (
+            EventDataset.FISHING_EVENTS_V3_0,
+            "public-global-fishing-events:v3.0",
+        ),
+        (
             EventDataset.LOITERING_EVENTS_LATEST,
             "public-global-loitering-events:latest",
         ),
@@ -59,6 +71,10 @@ from gfwapiclient.resources.events.base.models.request import (
             "public-global-loitering-events:v4.0",
         ),
         (
+            EventDataset.LOITERING_EVENTS_V3_0,
+            "public-global-loitering-events:v3.0",
+        ),
+        (
             EventDataset.PORT_VISITS_EVENTS_LATEST,
             "public-global-port-visits-events:latest",
         ),
@@ -69,6 +85,10 @@ from gfwapiclient.resources.events.base.models.request import (
         (
             EventDataset.PORT_VISITS_EVENTS_V4_0,
             "public-global-port-visits-events:v4.0",
+        ),
+        (
+            EventDataset.PORT_VISITS_EVENTS_V3_1,
+            "public-global-port-visits-events:v3.1",
         ),
     ],
 )

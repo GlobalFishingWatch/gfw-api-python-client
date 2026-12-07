@@ -119,11 +119,16 @@ class EventResource(BaseResource):
                 to the latest data improvements.
 
                 Allowed specific version (alias) values:
-                - Encounters events: `"public-global-encounters-events:v5.0"`, `"public-global-encounters-events:v4.0"`.
-                - Fishing events: `"public-global-fishing-events:v5.0"`, `"public-global-fishing-events:v4.0"`.
-                - Gaps events: `"public-global-gaps-events:v5.0"`, `"public-global-gaps-events:v4.0"`.
-                - Loitering events: `"public-global-loitering-events:v5.0"`, `"public-global-loitering-events:v4.0"`.
-                - Port visits events: `"public-global-port-visits-events:v5.0"`, `"public-global-port-visits-events:v4.0"`.
+                - Encounters events: `"public-global-encounters-events:v5.0"`, `"public-global-encounters-events:v4.0"`,
+                `"public-global-encounters-events:v3.0"`.
+                - Fishing events: `"public-global-fishing-events:v5.0"`, `"public-global-fishing-events:v4.0"`,
+                `"public-global-fishing-events:v3.0"`.
+                - Gaps events: `"public-global-gaps-events:v5.0"`, `"public-global-gaps-events:v4.0"`,
+                `"public-global-gaps-events:v3.0"`.
+                - Loitering events: `"public-global-loitering-events:v5.0"`, `"public-global-loitering-events:v4.0"`,
+                `"public-global-loitering-events:v3.0"`.
+                - Port visits events: `"public-global-port-visits-events:v5.0"`, `"public-global-port-visits-events:v4.0"`,
+                `"public-global-port-visits-events:v3.1"`.
 
             vessels (Optional[List[str]], default=None):
                 List of vessel IDs to filter events. Defaults to `None`.
@@ -283,11 +288,16 @@ class EventResource(BaseResource):
                 to the latest data improvements.
 
                 Allowed specific version (alias) values:
-                - Encounters events: `"public-global-encounters-events:v5.0"`, `"public-global-encounters-events:v4.0"`.
-                - Fishing events: `"public-global-fishing-events:v5.0"`, `"public-global-fishing-events:v4.0"`.
-                - Gaps events: `"public-global-gaps-events:v5.0"`, `"public-global-gaps-events:v4.0"`.
-                - Loitering events: `"public-global-loitering-events:v5.0"`, `"public-global-loitering-events:v4.0"`.
-                - Port visits events: `"public-global-port-visits-events:v5.0"`, `"public-global-port-visits-events:v4.0"`.
+                - Encounters events: `"public-global-encounters-events:v5.0"`, `"public-global-encounters-events:v4.0"`,
+                `"public-global-encounters-events:v3.0"`.
+                - Fishing events: `"public-global-fishing-events:v5.0"`, `"public-global-fishing-events:v4.0"`,
+                `"public-global-fishing-events:v3.0"`.
+                - Gaps events: `"public-global-gaps-events:v5.0"`, `"public-global-gaps-events:v4.0"`,
+                `"public-global-gaps-events:v3.0"`.
+                - Loitering events: `"public-global-loitering-events:v5.0"`, `"public-global-loitering-events:v4.0"`,
+                `"public-global-loitering-events:v3.0"`.
+                - Port visits events: `"public-global-port-visits-events:v5.0"`, `"public-global-port-visits-events:v4.0"`,
+                `"public-global-port-visits-events:v3.1"`.
 
             **kwargs (Dict[str, Any]):
                 Additional keyword arguments.
@@ -357,11 +367,16 @@ class EventResource(BaseResource):
                 to the latest data improvements.
 
                 Allowed specific version (alias) values:
-                - Encounters events: `"public-global-encounters-events:v5.0"`, `"public-global-encounters-events:v4.0"`.
-                - Fishing events: `"public-global-fishing-events:v5.0"`, `"public-global-fishing-events:v4.0"`.
-                - Gaps events: `"public-global-gaps-events:v5.0"`, `"public-global-gaps-events:v4.0"`.
-                - Loitering events: `"public-global-loitering-events:v5.0"`, `"public-global-loitering-events:v4.0"`.
-                - Port visits events: `"public-global-port-visits-events:v5.0"`, `"public-global-port-visits-events:v4.0"`.
+                - Encounters events: `"public-global-encounters-events:v5.0"`, `"public-global-encounters-events:v4.0"`,
+                `"public-global-encounters-events:v3.0"`.
+                - Fishing events: `"public-global-fishing-events:v5.0"`, `"public-global-fishing-events:v4.0"`,
+                `"public-global-fishing-events:v3.0"`.
+                - Gaps events: `"public-global-gaps-events:v5.0"`, `"public-global-gaps-events:v4.0"`,
+                `"public-global-gaps-events:v3.0"`.
+                - Loitering events: `"public-global-loitering-events:v5.0"`, `"public-global-loitering-events:v4.0"`,
+                `"public-global-loitering-events:v3.0"`.
+                - Port visits events: `"public-global-port-visits-events:v5.0"`, `"public-global-port-visits-events:v4.0"`,
+                `"public-global-port-visits-events:v3.1"`.
 
             timeseries_interval (Union[EventStatsTimeSeriesInterval, str]):
                 Time series granularity for statistics.

@@ -16,7 +16,7 @@ This guide provides detailed instructions on how to use the [gfw-api-python-clie
     - `public-global-fishing-events:latest`
     - `public-global-loitering-events:latest`
     - `public-global-port-visits-events:latest`
-- **Specific versions:** Each dataset also supports `v5.0` and `v4.0`.
+- **Specific versions:** Each dataset also supports `v5.0`, `v4.0`, and `v3.0`.
 
 If no `datasets` are specified on `datasets` parameter, the [gfw-api-python-client](https://github.com/GlobalFishingWatch/gfw-api-python-client) uses the `latest` alias by default. We recommend using `latest` to automatically access the most recent data improvements. Specific versions support reproducibility but may be deprecated and eventually retired. See the [Datasets](https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/key-concepts#api-dataset) page in the [GFW API documentation](https://globalfishingwatch.org/our-apis/documentation/) for details on supported GFW datasets and versioning.
 

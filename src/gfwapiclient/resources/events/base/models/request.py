@@ -114,6 +114,10 @@ class EventDataset(str, Enum):
             Version 4.0 of the public global encounters events dataset.
             See data caveats: https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/data-caveats#encounter-event
 
+        ENCOUNTERS_EVENTS_V3_0 (str):
+            Version 3.0 of the public global encounters events dataset.
+            See data caveats: https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/data-caveats#encounter-event
+
         GAPS_EVENTS_LATEST (str):
             The latest version of the public global gaps events dataset.
             See data caveats: https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/data-caveats#ais-off-event-aka-gap
@@ -124,6 +128,10 @@ class EventDataset(str, Enum):
 
         GAPS_EVENTS_V4_0 (str):
             Version 4.0 of the public global gaps events dataset.
+            See data caveats: https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/data-caveats#ais-off-event-aka-gap
+
+        GAPS_EVENTS_V3_0 (str):
+            Version 3.0 of the public global gaps events dataset.
             See data caveats: https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/data-caveats#ais-off-event-aka-gap
 
         FISHING_EVENTS_LATEST (str):
@@ -138,6 +146,10 @@ class EventDataset(str, Enum):
             Version 4.0 of the public global fishing events dataset.
             See data caveats: https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/data-caveats#apparent-fishing-events
 
+        FISHING_EVENTS_V3_0 (str):
+            Version 3.0 of the public global fishing events dataset.
+            See data caveats: https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/data-caveats#apparent-fishing-events
+
         LOITERING_EVENTS_LATEST (str):
             The latest version of the public global loitering events dataset.
             See data caveats: https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/data-caveats#loitering-event
@@ -147,6 +159,10 @@ class EventDataset(str, Enum):
             See data caveats: https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/data-caveats#loitering-event
 
         LOITERING_EVENTS_V4_0 (str):
+            Version 4.0 of the public global loitering events dataset.
+            See data caveats: https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/data-caveats#loitering-event
+
+        LOITERING_EVENTS_V3_0 (str):
             Version 4.0 of the public global loitering events dataset.
             See data caveats: https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/data-caveats#loitering-event
 
@@ -161,27 +177,36 @@ class EventDataset(str, Enum):
         PORT_VISITS_EVENTS_V4_0 (str):
             Version 4.0 of the public global port visits events dataset.
             See data caveats: https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/data-caveats#port-visit-events
+
+        PORT_VISITS_EVENTS_V3_1 (str):
+            Version 3.1 of the public global port visits events dataset.
+            See data caveats: https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/data-caveats#port-visit-events
     """
 
     ENCOUNTERS_EVENTS_LATEST = "public-global-encounters-events:latest"
     ENCOUNTERS_EVENTS_V5_0 = "public-global-encounters-events:v5.0"
     ENCOUNTERS_EVENTS_V4_0 = "public-global-encounters-events:v4.0"
+    ENCOUNTERS_EVENTS_V3_0 = "public-global-encounters-events:v3.0"
 
     GAPS_EVENTS_LATEST = "public-global-gaps-events:latest"
     GAPS_EVENTS_V5_0 = "public-global-gaps-events:v5.0"
     GAPS_EVENTS_V4_0 = "public-global-gaps-events:v4.0"
+    GAPS_EVENTS_V3_0 = "public-global-gaps-events:v3.0"
 
     FISHING_EVENTS_LATEST = "public-global-fishing-events:latest"
     FISHING_EVENTS_V5_0 = "public-global-fishing-events:v5.0"
     FISHING_EVENTS_V4_0 = "public-global-fishing-events:v4.0"
+    FISHING_EVENTS_V3_0 = "public-global-fishing-events:v3.0"
 
     LOITERING_EVENTS_LATEST = "public-global-loitering-events:latest"
     LOITERING_EVENTS_V5_0 = "public-global-loitering-events:v5.0"
     LOITERING_EVENTS_V4_0 = "public-global-loitering-events:v4.0"
+    LOITERING_EVENTS_V3_0 = "public-global-loitering-events:v3.0"
 
     PORT_VISITS_EVENTS_LATEST = "public-global-port-visits-events:latest"
     PORT_VISITS_EVENTS_V5_0 = "public-global-port-visits-events:v5.0"
     PORT_VISITS_EVENTS_V4_0 = "public-global-port-visits-events:v4.0"
+    PORT_VISITS_EVENTS_V3_1 = "public-global-port-visits-events:v3.1"
 
 
 class EventGeometry(GeoJson):
