@@ -53,6 +53,26 @@ class EventResource(BaseResource):
 
     This resource provides methods for retrieving event data, including lists of
     events, individual events by ID, and event statistics.
+
+    For detailed information about the Events API, please refer to the official
+    Global Fishing Watch API documentation:
+
+    See: https://globalfishingwatch.org/our-apis/documentation/docs/v3/events
+
+    For more details on the Events data caveats, please refer to the official
+    Global Fishing Watch API documentation:
+
+    See: https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/data-caveats#how-are-the-events-estimated
+
+    See: https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/data-caveats#encounter-event
+
+    See: https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/data-caveats#loitering-event
+
+    See: https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/data-caveats#port-visit-events
+
+    See: https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/data-caveats#apparent-fishing-events
+
+    See: https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/data-caveats#ais-off-event-aka-gap
     """
 
     async def get_all_events(
@@ -82,13 +102,33 @@ class EventResource(BaseResource):
 
         Retrieves a list of events based on specified criteria.
 
+        For detailed information about the Get All Events API endpoint, please
+        refer to the official Global Fishing Watch API documentation:
+
+        See: https://globalfishingwatch.org/our-apis/documentation/docs/v3/events/get-all-events
+
         Args:
             datasets (Union[List[EventDataset], List[str]]):
                 Datasets to search for events.
-                Allowed values: `["public-global-encounters-events:latest", "public-global-fishing-events:latest",
-                "public-global-gaps-events:latest", "public-global-loitering-events:latest",
-                "public-global-port-visits-events:latest"]`.
+                Allowed latest values: `"public-global-encounters-events:latest"`, `"public-global-fishing-events:latest"`,
+                `"public-global-gaps-events:latest"`, `"public-global-loitering-events:latest"`,
+                `"public-global-port-visits-events:latest"`.
                 Example: `["public-global-fishing-events:latest", "public-global-encounters-events:latest"]`.
+
+                **Important:** We recommend using the `latest` dataset alias to ensure access
+                to the latest data improvements.
+
+                Allowed specific version (alias) values:
+                - Encounters events: `"public-global-encounters-events:v5.0"`, `"public-global-encounters-events:v4.0"`,
+                `"public-global-encounters-events:v3.0"`.
+                - Fishing events: `"public-global-fishing-events:v5.0"`, `"public-global-fishing-events:v4.0"`,
+                `"public-global-fishing-events:v3.0"`.
+                - Gaps events: `"public-global-gaps-events:v5.0"`, `"public-global-gaps-events:v4.0"`,
+                `"public-global-gaps-events:v3.0"`.
+                - Loitering events: `"public-global-loitering-events:v5.0"`, `"public-global-loitering-events:v4.0"`,
+                `"public-global-loitering-events:v3.0"`.
+                - Port visits events: `"public-global-port-visits-events:v5.0"`, `"public-global-port-visits-events:v4.0"`,
+                `"public-global-port-visits-events:v3.1"`.
 
             vessels (Optional[List[str]], default=None):
                 List of vessel IDs to filter events. Defaults to `None`.
@@ -227,6 +267,11 @@ class EventResource(BaseResource):
 
         Retrieves a single event by its ID.
 
+        For detailed information about the Get One Event By ID API endpoint, please
+        refer to the official Global Fishing Watch API documentation:
+
+        See: https://globalfishingwatch.org/our-apis/documentation/docs/v3/events/get-one-event
+
         Args:
             id (str):
                 The ID of the event to retrieve.
@@ -234,10 +279,25 @@ class EventResource(BaseResource):
 
             dataset (Union[EventDataset, str]):
                 The dataset to search for the event in.
-                Allowed values: `["public-global-encounters-events:latest", "public-global-fishing-events:latest",
-                "public-global-gaps-events:latest", "public-global-loitering-events:latest",
-                "public-global-port-visits-events:latest"]`.
+                Allowed latest values: `"public-global-encounters-events:latest"`, `"public-global-fishing-events:latest"`,
+                `"public-global-gaps-events:latest"`, `"public-global-loitering-events:latest"`,
+                `"public-global-port-visits-events:latest"`.
                 Example: `"public-global-fishing-events:latest"`.
+
+                **Important:** We recommend using the `latest` dataset alias to ensure access
+                to the latest data improvements.
+
+                Allowed specific version (alias) values:
+                - Encounters events: `"public-global-encounters-events:v5.0"`, `"public-global-encounters-events:v4.0"`,
+                `"public-global-encounters-events:v3.0"`.
+                - Fishing events: `"public-global-fishing-events:v5.0"`, `"public-global-fishing-events:v4.0"`,
+                `"public-global-fishing-events:v3.0"`.
+                - Gaps events: `"public-global-gaps-events:v5.0"`, `"public-global-gaps-events:v4.0"`,
+                `"public-global-gaps-events:v3.0"`.
+                - Loitering events: `"public-global-loitering-events:v5.0"`, `"public-global-loitering-events:v4.0"`,
+                `"public-global-loitering-events:v3.0"`.
+                - Port visits events: `"public-global-port-visits-events:v5.0"`, `"public-global-port-visits-events:v4.0"`,
+                `"public-global-port-visits-events:v3.1"`.
 
             **kwargs (Dict[str, Any]):
                 Additional keyword arguments.
@@ -290,13 +350,33 @@ class EventResource(BaseResource):
     ) -> EventStatsResult:
         """Get events statistics worldwide or for a specific region.
 
+        For detailed information about the Get Events Statistics API endpoint, please
+        refer to the official Global Fishing Watch API documentation:
+
+        See: https://globalfishingwatch.org/our-apis/documentation/docs/v3/events/stats
+
         Args:
             datasets (Union[List[EventDataset], List[str]]):
                 Datasets to search for statistics.
-                Allowed values: `["public-global-encounters-events:latest", "public-global-fishing-events:latest",
-                "public-global-gaps-events:latest", "public-global-loitering-events:latest",
-                "public-global-port-visits-events:latest"]`.
+                Allowed latest values: `"public-global-encounters-events:latest"`, `"public-global-fishing-events:latest"`,
+                `"public-global-gaps-events:latest"`, `"public-global-loitering-events:latest"`,
+                `"public-global-port-visits-events:latest"`.
                 Example: `["public-global-fishing-events:latest", "public-global-encounters-events:latest"]`.
+
+                **Important:** We recommend using the `latest` dataset alias to ensure access
+                to the latest data improvements.
+
+                Allowed specific version (alias) values:
+                - Encounters events: `"public-global-encounters-events:v5.0"`, `"public-global-encounters-events:v4.0"`,
+                `"public-global-encounters-events:v3.0"`.
+                - Fishing events: `"public-global-fishing-events:v5.0"`, `"public-global-fishing-events:v4.0"`,
+                `"public-global-fishing-events:v3.0"`.
+                - Gaps events: `"public-global-gaps-events:v5.0"`, `"public-global-gaps-events:v4.0"`,
+                `"public-global-gaps-events:v3.0"`.
+                - Loitering events: `"public-global-loitering-events:v5.0"`, `"public-global-loitering-events:v4.0"`,
+                `"public-global-loitering-events:v3.0"`.
+                - Port visits events: `"public-global-port-visits-events:v5.0"`, `"public-global-port-visits-events:v4.0"`,
+                `"public-global-port-visits-events:v3.1"`.
 
             timeseries_interval (Union[EventStatsTimeSeriesInterval, str]):
                 Time series granularity for statistics.
