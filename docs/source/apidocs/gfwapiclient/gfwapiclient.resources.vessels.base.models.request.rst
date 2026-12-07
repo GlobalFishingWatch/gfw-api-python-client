@@ -72,6 +72,24 @@ API
 
       .. autodoc2-docstring:: gfwapiclient.resources.vessels.base.models.request.VesselDataset.VESSEL_IDENTITY_LATEST
 
+   .. py:attribute:: VESSEL_IDENTITY_V5_0
+      :canonical: gfwapiclient.resources.vessels.base.models.request.VesselDataset.VESSEL_IDENTITY_V5_0
+      :value: 'public-global-vessel-identity:v5.0'
+
+      .. autodoc2-docstring:: gfwapiclient.resources.vessels.base.models.request.VesselDataset.VESSEL_IDENTITY_V5_0
+
+   .. py:attribute:: VESSEL_IDENTITY_V4_0
+      :canonical: gfwapiclient.resources.vessels.base.models.request.VesselDataset.VESSEL_IDENTITY_V4_0
+      :value: 'public-global-vessel-identity:v4.0'
+
+      .. autodoc2-docstring:: gfwapiclient.resources.vessels.base.models.request.VesselDataset.VESSEL_IDENTITY_V4_0
+
+   .. py:attribute:: VESSEL_IDENTITY_V3_0
+      :canonical: gfwapiclient.resources.vessels.base.models.request.VesselDataset.VESSEL_IDENTITY_V3_0
+      :value: 'public-global-vessel-identity:v3.0'
+
+      .. autodoc2-docstring:: gfwapiclient.resources.vessels.base.models.request.VesselDataset.VESSEL_IDENTITY_V3_0
+
 .. py:class:: VesselRegistryInfoData()
    :canonical: gfwapiclient.resources.vessels.base.models.request.VesselRegistryInfoData
 

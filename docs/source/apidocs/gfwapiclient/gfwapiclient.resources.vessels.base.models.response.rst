@@ -43,6 +43,9 @@ Classes
    * - :py:obj:`VesselItem <gfwapiclient.resources.vessels.base.models.response.VesselItem>`
      - .. autodoc2-docstring:: gfwapiclient.resources.vessels.base.models.response.VesselItem
           :summary:
+   * - :py:obj:`VesselResult <gfwapiclient.resources.vessels.base.models.response.VesselResult>`
+     - .. autodoc2-docstring:: gfwapiclient.resources.vessels.base.models.response.VesselResult
+          :summary:
 
 Data
 ~~~~
@@ -54,13 +57,16 @@ Data
    * - :py:obj:`__all__ <gfwapiclient.resources.vessels.base.models.response.__all__>`
      - .. autodoc2-docstring:: gfwapiclient.resources.vessels.base.models.response.__all__
           :summary:
+   * - :py:obj:`_VesselItemT <gfwapiclient.resources.vessels.base.models.response._VesselItemT>`
+     - .. autodoc2-docstring:: gfwapiclient.resources.vessels.base.models.response._VesselItemT
+          :summary:
 
 API
 ~~~
 
 .. py:data:: __all__
    :canonical: gfwapiclient.resources.vessels.base.models.response.__all__
-   :value: ['VesselItem']
+   :value: ['VesselItem', 'VesselResult']
 
    .. autodoc2-docstring:: gfwapiclient.resources.vessels.base.models.response.__all__
 
@@ -610,3 +616,57 @@ API
       :value: 'Field(...)'
 
       .. autodoc2-docstring:: gfwapiclient.resources.vessels.base.models.response.VesselItem.self_reported_info
+
+   .. py:method:: _iter_matched_self_reported_infos() -> typing.Iterator[gfwapiclient.resources.vessels.base.models.response.SelfReportedInfo]
+      :canonical: gfwapiclient.resources.vessels.base.models.response.VesselItem._iter_matched_self_reported_infos
+
+      .. autodoc2-docstring:: gfwapiclient.resources.vessels.base.models.response.VesselItem._iter_matched_self_reported_infos
+
+.. py:data:: _VesselItemT
+   :canonical: gfwapiclient.resources.vessels.base.models.response._VesselItemT
+   :value: 'TypeVar(...)'
+
+   .. autodoc2-docstring:: gfwapiclient.resources.vessels.base.models.response._VesselItemT
+
+.. py:class:: VesselResult(*, data: typing.Union[typing.List[gfwapiclient.resources.vessels.base.models.response._VesselItemT], gfwapiclient.resources.vessels.base.models.response._VesselItemT])
+   :canonical: gfwapiclient.resources.vessels.base.models.response.VesselResult
+
+   Bases: :py:obj:`gfwapiclient.http.models.Result`\ [\ :py:obj:`gfwapiclient.resources.vessels.base.models.response._VesselItemT`\ ]
+
+   .. autodoc2-docstring:: gfwapiclient.resources.vessels.base.models.response.VesselResult
+
+   .. rubric:: Initialization
+
+   .. autodoc2-docstring:: gfwapiclient.resources.vessels.base.models.response.VesselResult.__init__
+
+   .. py:attribute:: _result_item_class
+      :canonical: gfwapiclient.resources.vessels.base.models.response.VesselResult._result_item_class
+      :type: typing.Type[gfwapiclient.resources.vessels.base.models.response._VesselItemT]
+      :value: None
+
+      .. autodoc2-docstring:: gfwapiclient.resources.vessels.base.models.response.VesselResult._result_item_class
+
+   .. py:attribute:: _data
+      :canonical: gfwapiclient.resources.vessels.base.models.response.VesselResult._data
+      :type: typing.Union[typing.List[gfwapiclient.resources.vessels.base.models.response._VesselItemT], gfwapiclient.resources.vessels.base.models.response._VesselItemT]
+      :value: None
+
+      .. autodoc2-docstring:: gfwapiclient.resources.vessels.base.models.response.VesselResult._data
+
+   .. py:property:: vessel_ids
+      :canonical: gfwapiclient.resources.vessels.base.models.response.VesselResult.vessel_ids
+      :type: typing.List[str]
+
+      .. autodoc2-docstring:: gfwapiclient.resources.vessels.base.models.response.VesselResult.vessel_ids
+
+   .. py:property:: transmission_dates_from
+      :canonical: gfwapiclient.resources.vessels.base.models.response.VesselResult.transmission_dates_from
+      :type: typing.List[datetime.date]
+
+      .. autodoc2-docstring:: gfwapiclient.resources.vessels.base.models.response.VesselResult.transmission_dates_from
+
+   .. py:property:: transmission_dates_to
+      :canonical: gfwapiclient.resources.vessels.base.models.response.VesselResult.transmission_dates_to
+      :type: typing.List[datetime.date]
+
+      .. autodoc2-docstring:: gfwapiclient.resources.vessels.base.models.response.VesselResult.transmission_dates_to

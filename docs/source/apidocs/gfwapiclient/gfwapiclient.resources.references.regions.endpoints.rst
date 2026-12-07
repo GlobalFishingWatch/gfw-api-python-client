@@ -49,7 +49,7 @@ API
 .. py:class:: EEZRegionEndPoint(*, http_client: gfwapiclient.http.client.HTTPClient)
    :canonical: gfwapiclient.resources.references.regions.endpoints.EEZRegionEndPoint
 
-   Bases: :py:obj:`gfwapiclient.http.endpoints.GetEndPoint`\ [\ :py:obj:`gfwapiclient.http.models.RequestParams`\ , :py:obj:`gfwapiclient.http.models.RequestBody`\ , :py:obj:`gfwapiclient.resources.references.regions.models.EEZRegionItem`\ , :py:obj:`gfwapiclient.resources.references.regions.models.EEZRegionResult`\ ]
+   Bases: :py:obj:`gfwapiclient.http.endpoints.GetEndPoint`\ [\ :py:obj:`gfwapiclient.http.models.RequestParams`\ , :py:obj:`gfwapiclient.http.models.RequestBody`\ , :py:obj:`gfwapiclient.resources.references.regions.models.response.EEZRegionItem`\ , :py:obj:`gfwapiclient.resources.references.regions.models.response.EEZRegionResult`\ ]
 
    .. autodoc2-docstring:: gfwapiclient.resources.references.regions.endpoints.EEZRegionEndPoint
 
@@ -60,7 +60,7 @@ API
 .. py:class:: MPARegionEndPoint(*, http_client: gfwapiclient.http.client.HTTPClient)
    :canonical: gfwapiclient.resources.references.regions.endpoints.MPARegionEndPoint
 
-   Bases: :py:obj:`gfwapiclient.http.endpoints.GetEndPoint`\ [\ :py:obj:`gfwapiclient.http.models.RequestParams`\ , :py:obj:`gfwapiclient.http.models.RequestBody`\ , :py:obj:`gfwapiclient.resources.references.regions.models.MPARegionItem`\ , :py:obj:`gfwapiclient.resources.references.regions.models.MPARegionResult`\ ]
+   Bases: :py:obj:`gfwapiclient.http.endpoints.GetEndPoint`\ [\ :py:obj:`gfwapiclient.http.models.RequestParams`\ , :py:obj:`gfwapiclient.http.models.RequestBody`\ , :py:obj:`gfwapiclient.resources.references.regions.models.response.MPARegionItem`\ , :py:obj:`gfwapiclient.resources.references.regions.models.response.MPARegionResult`\ ]
 
    .. autodoc2-docstring:: gfwapiclient.resources.references.regions.endpoints.MPARegionEndPoint
 
@@ -71,7 +71,7 @@ API
 .. py:class:: RFMORegionEndPoint(*, http_client: gfwapiclient.http.client.HTTPClient)
    :canonical: gfwapiclient.resources.references.regions.endpoints.RFMORegionEndPoint
 
-   Bases: :py:obj:`gfwapiclient.http.endpoints.GetEndPoint`\ [\ :py:obj:`gfwapiclient.http.models.RequestParams`\ , :py:obj:`gfwapiclient.http.models.RequestBody`\ , :py:obj:`gfwapiclient.resources.references.regions.models.RFMORegionItem`\ , :py:obj:`gfwapiclient.resources.references.regions.models.RFMORegionResult`\ ]
+   Bases: :py:obj:`gfwapiclient.http.endpoints.GetEndPoint`\ [\ :py:obj:`gfwapiclient.http.models.RequestParams`\ , :py:obj:`gfwapiclient.http.models.RequestBody`\ , :py:obj:`gfwapiclient.resources.references.regions.models.response.RFMORegionItem`\ , :py:obj:`gfwapiclient.resources.references.regions.models.response.RFMORegionResult`\ ]
 
    .. autodoc2-docstring:: gfwapiclient.resources.references.regions.endpoints.RFMORegionEndPoint
 

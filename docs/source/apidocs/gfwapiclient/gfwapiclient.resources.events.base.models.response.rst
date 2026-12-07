@@ -52,6 +52,9 @@ Classes
    * - :py:obj:`EventItem <gfwapiclient.resources.events.base.models.response.EventItem>`
      - .. autodoc2-docstring:: gfwapiclient.resources.events.base.models.response.EventItem
           :summary:
+   * - :py:obj:`EventResult <gfwapiclient.resources.events.base.models.response.EventResult>`
+     - .. autodoc2-docstring:: gfwapiclient.resources.events.base.models.response.EventResult
+          :summary:
 
 Data
 ~~~~
@@ -63,13 +66,16 @@ Data
    * - :py:obj:`__all__ <gfwapiclient.resources.events.base.models.response.__all__>`
      - .. autodoc2-docstring:: gfwapiclient.resources.events.base.models.response.__all__
           :summary:
+   * - :py:obj:`_EventItemT <gfwapiclient.resources.events.base.models.response._EventItemT>`
+     - .. autodoc2-docstring:: gfwapiclient.resources.events.base.models.response._EventItemT
+          :summary:
 
 API
 ~~~
 
 .. py:data:: __all__
    :canonical: gfwapiclient.resources.events.base.models.response.__all__
-   :value: ['EventItem']
+   :value: ['EventItem', 'EventResult']
 
    .. autodoc2-docstring:: gfwapiclient.resources.events.base.models.response.__all__
 
@@ -742,3 +748,52 @@ API
       :classmethod:
 
       .. autodoc2-docstring:: gfwapiclient.resources.events.base.models.response.EventItem.empty_datetime_str_to_none
+
+.. py:data:: _EventItemT
+   :canonical: gfwapiclient.resources.events.base.models.response._EventItemT
+   :value: 'TypeVar(...)'
+
+   .. autodoc2-docstring:: gfwapiclient.resources.events.base.models.response._EventItemT
+
+.. py:class:: EventResult(*, data: typing.Union[typing.List[gfwapiclient.resources.events.base.models.response._EventItemT], gfwapiclient.resources.events.base.models.response._EventItemT])
+   :canonical: gfwapiclient.resources.events.base.models.response.EventResult
+
+   Bases: :py:obj:`gfwapiclient.http.models.Result`\ [\ :py:obj:`gfwapiclient.resources.events.base.models.response._EventItemT`\ ]
+
+   .. autodoc2-docstring:: gfwapiclient.resources.events.base.models.response.EventResult
+
+   .. rubric:: Initialization
+
+   .. autodoc2-docstring:: gfwapiclient.resources.events.base.models.response.EventResult.__init__
+
+   .. py:attribute:: _result_item_class
+      :canonical: gfwapiclient.resources.events.base.models.response.EventResult._result_item_class
+      :type: typing.Type[gfwapiclient.resources.events.base.models.response._EventItemT]
+      :value: None
+
+      .. autodoc2-docstring:: gfwapiclient.resources.events.base.models.response.EventResult._result_item_class
+
+   .. py:attribute:: _data
+      :canonical: gfwapiclient.resources.events.base.models.response.EventResult._data
+      :type: typing.Union[typing.List[gfwapiclient.resources.events.base.models.response._EventItemT], gfwapiclient.resources.events.base.models.response._EventItemT]
+      :value: None
+
+      .. autodoc2-docstring:: gfwapiclient.resources.events.base.models.response.EventResult._data
+
+   .. py:property:: vessel_ids
+      :canonical: gfwapiclient.resources.events.base.models.response.EventResult.vessel_ids
+      :type: typing.List[str]
+
+      .. autodoc2-docstring:: gfwapiclient.resources.events.base.models.response.EventResult.vessel_ids
+
+   .. py:property:: start_dates
+      :canonical: gfwapiclient.resources.events.base.models.response.EventResult.start_dates
+      :type: typing.List[datetime.date]
+
+      .. autodoc2-docstring:: gfwapiclient.resources.events.base.models.response.EventResult.start_dates
+
+   .. py:property:: end_dates
+      :canonical: gfwapiclient.resources.events.base.models.response.EventResult.end_dates
+      :type: typing.List[datetime.date]
+
+      .. autodoc2-docstring:: gfwapiclient.resources.events.base.models.response.EventResult.end_dates

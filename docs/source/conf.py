@@ -20,7 +20,7 @@ SRC_DIR = "../../src/gfwapiclient"
 project = "Global Fishing Watch API Client"
 copyright = "2025, Global Fishing Watch"
 author = "Global Fishing Watch"
-release = "1.4.0"
+release = "1.5.0"
 
 
 # -- General configuration ---------------------------------------------------
@@ -100,7 +100,7 @@ myst_heading_anchors = 3
 # -- MyST-NB execution configuration ------------------------------------------
 # https://myst-nb.readthedocs.io/en/latest/configuration.html#config-intro
 
-nb_execution_mode = "force"
+nb_execution_mode = "off"
 nb_execution_timeout = 300
 nb_execution_raise_on_error = True
 

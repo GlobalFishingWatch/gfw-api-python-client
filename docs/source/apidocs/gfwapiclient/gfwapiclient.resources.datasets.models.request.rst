@@ -75,12 +75,12 @@ API
 
    .. py:attribute:: geometry
       :canonical: gfwapiclient.resources.datasets.models.request.SARFixedInfrastructureParams.geometry
-      :type: typing.Optional[geojson_pydantic.geometries.Geometry]
+      :type: typing.Optional[gfwapiclient.base.models.Geometry]
       :value: 'Field(...)'
 
       .. autodoc2-docstring:: gfwapiclient.resources.datasets.models.request.SARFixedInfrastructureParams.geometry
 
-   .. py:method:: from_tile_or_geometry(*, z: typing.Optional[int] = None, x: typing.Optional[int] = None, y: typing.Optional[int] = None, geometry: typing.Optional[geojson_pydantic.geometries.Geometry] = None) -> typing.Self
+   .. py:method:: from_tile_or_geometry(*, z: typing.Optional[int] = None, x: typing.Optional[int] = None, y: typing.Optional[int] = None, geometry: typing.Optional[typing.Union[gfwapiclient.base.models.GeoJson, str, pathlib.Path, typing.Dict[str, typing.Any], gfwapiclient.base.models.SupportsGeoJsonInterface]] = None) -> typing.Self
       :canonical: gfwapiclient.resources.datasets.models.request.SARFixedInfrastructureParams.from_tile_or_geometry
       :classmethod:
 
