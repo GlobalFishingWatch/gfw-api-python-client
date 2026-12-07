@@ -1,11 +1,11 @@
 """Global Fishing Watch (GFW) API Python Client - 4Wings Report API Request Models."""
 
 from enum import Enum
-from typing import Any, ClassVar, Final, List, Optional
+from typing import ClassVar, Final, List, Optional
 
 from pydantic import Field
 
-from gfwapiclient.base.models import BaseModel
+from gfwapiclient.base.models import GeoJson, Region, RegionDataset
 from gfwapiclient.http.models import RequestBody, RequestParams
 
 
@@ -31,7 +31,7 @@ class FourWingsReportFormat(str, Enum):
     For more details on the 4Wings API supported report result formats, please refer to
     the official Global Fishing Watch API documentation:
 
-    See: https://globalfishingwatch.org/our-apis/documentation#report-url-parameters-for-both-post-and-get-requests
+    See: https://globalfishingwatch.org/our-apis/documentation/docs/v3/4wings/report#parameters-query
 
     Attributes:
         JSON (str):
@@ -47,7 +47,7 @@ class FourWingsReportSpatialResolution(str, Enum):
     For more details on the 4Wings API supported report spatial resolutions, please
     refer to the official Global Fishing Watch API documentation:
 
-    See: https://globalfishingwatch.org/our-apis/documentation#report-url-parameters-for-both-post-and-get-requests
+    See: https://globalfishingwatch.org/our-apis/documentation/docs/v3/4wings/report#parameters-query
 
     Attributes:
         LOW (str):
@@ -67,7 +67,7 @@ class FourWingsReportGroupBy(str, Enum):
     For more details on the 4Wings API supported report grouped by criteria, please
     refer to the official Global Fishing Watch API documentation:
 
-    See: https://globalfishingwatch.org/our-apis/documentation#report-url-parameters-for-both-post-and-get-requests
+    See: https://globalfishingwatch.org/our-apis/documentation/docs/v3/4wings/report#parameters-query
 
     Attributes:
         VESSEL_ID (str):
@@ -99,7 +99,7 @@ class FourWingsReportTemporalResolution(str, Enum):
     For more details on the 4Wings API supported report temporal resolutions, please
     refer to the official Global Fishing Watch API documentation:
 
-    See: https://globalfishingwatch.org/our-apis/documentation#report-url-parameters-for-both-post-and-get-requests
+    See: https://globalfishingwatch.org/our-apis/documentation/docs/v3/4wings/report#parameters-query
 
     Attributes:
         HOURLY (str):
@@ -131,7 +131,7 @@ class FourWingsReportBufferOperation(str, Enum):
     For more details on the 4Wings API supported report buffer operations, please
     refer to the official Global Fishing Watch API documentation:
 
-    See: https://globalfishingwatch.org/our-apis/documentation#report-body-only-for-post-request
+    See: https://globalfishingwatch.org/our-apis/documentation/docs/v3/4wings/report#request-body
 
     Attributes:
         DIFFERENCE (str):
@@ -151,7 +151,7 @@ class FourWingsReportBufferUnit(str, Enum):
     For more details on the 4Wings API supported report buffer value units, please
     refer to the official Global Fishing Watch API documentation:
 
-    See: https://globalfishingwatch.org/our-apis/documentation#report-body-only-for-post-request
+    See: https://globalfishingwatch.org/our-apis/documentation/docs/v3/4wings/report#request-body
 
     Attributes:
         MILES (str):
@@ -180,33 +180,95 @@ class FourWingsReportBufferUnit(str, Enum):
 class FourWingsReportDataset(str, Enum):
     """4Wings report dataset.
 
-    For more details on the 4Wings API supported datasets, please refer to
-    the official Global Fishing Watch API documentation:
+    For more details about the 4Wings API supported datasets, dataset versioning,
+    and data caveats, refer to the official Global Fishing Watch API documentation:
 
-    See: https://globalfishingwatch.org/our-apis/documentation#supported-datasets
+    See: https://globalfishingwatch.org/our-apis/documentation/docs/v3/4wings#supported-datasets
 
-    See: https://globalfishingwatch.org/our-apis/documentation#api-dataset
+    See: https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/key-concepts#api-dataset
+
+    See: https://globalfishingwatch.org/our-apis/documentation/docs/v3/4wings
+
+    See: https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/data-caveats
+
+    **Important:**
+
+    We recommend using the `latest` dataset alias to ensure access
+    to the latest data improvements. When requesting a dataset using
+    the `latest` alias, the API returns the resolved, specific dataset
+    version in the `x-datasets` response header. This allows callers
+    to identify the exact dataset version used to generate the response.
+
+    For reproducibility, callers may alternatively request a specific
+    dataset version using its corresponding version tag.
 
     Attributes:
         FISHING_EFFORT_LATEST (str):
-            Latest global fishing effort dataset.
-            See data caveats: https://globalfishingwatch.org/our-apis/documentation#apparent-fishing-effort
+            The latest version of the public global fishing activity dataset.
+            See data caveats: https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/data-caveats#apparent-fishing-activity
 
-        SAR_PRESENCE_LATEST (str):
-            Latest global SAR presence dataset.
-            See data caveats: https://globalfishingwatch.org/our-apis/documentation#sar-vessel-detections-data-caveats
+        FISHING_EFFORT_V5_0 (str):
+            Version 5.0 of the public global fishing activity dataset.
+            See data caveats: https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/data-caveats#apparent-fishing-activity
+
+        FISHING_EFFORT_V4_0 (str):
+            Version 4.0 of the public global fishing activity dataset.
+            See data caveats: https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/data-caveats#apparent-fishing-activity
+
+        FISHING_EFFORT_V3_0 (str):
+            Version 3.0 of the public global fishing activity dataset.
+            See data caveats: https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/data-caveats#apparent-fishing-activity
 
         PRESENCE_LATEST (str):
-            Latest global vessel presence dataset.
-            See data caveats: https://globalfishingwatch.org/our-apis/documentation#ais-vessel-presence-caveats
+            The latest version of the public global vessel presence dataset.
+            See data caveats: https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/data-caveats#ais-vessel-presence-caveats
+
+        PRESENCE_V5_0 (str):
+            Version 5.0 of the public global vessel presence dataset.
+            See data caveats: https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/data-caveats#ais-vessel-presence-caveats
+
+        PRESENCE_V4_0 (str):
+            Version 4.0 of the public global vessel presence dataset.
+            See data caveats: https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/data-caveats#ais-vessel-presence-caveats
+
+        PRESENCE_V3_0 (str):
+            Version 3.0 of the public global vessel presence dataset.
+            See data caveats: https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/data-caveats#ais-vessel-presence-caveats
+
+        SAR_PRESENCE_LATEST (str):
+            The latest version of the public global SAR presence dataset.
+            See data caveats: https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/data-caveats#sar-vessel-detections-data-caveats
+
+        SAR_PRESENCE_V5_0 (str):
+            Version 5.0 of the public global SAR presence dataset.
+            See data caveats: https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/data-caveats#sar-vessel-detections-data-caveats
+
+        SAR_PRESENCE_V4_0 (str):
+            Version 4.0 of the public global SAR presence dataset.
+            See data caveats: https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/data-caveats#sar-vessel-detections-data-caveats
+
+        SAR_PRESENCE_V3_0 (str):
+            Version 3.0 of the public global SAR presence dataset.
+            See data caveats: https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/data-caveats#sar-vessel-detections-data-caveats
     """
 
     FISHING_EFFORT_LATEST = "public-global-fishing-effort:latest"
-    SAR_PRESENCE_LATEST = "public-global-sar-presence:latest"
+    FISHING_EFFORT_V5_0 = "public-global-fishing-effort:v5.0"
+    FISHING_EFFORT_V4_0 = "public-global-fishing-effort:v4.0"
+    FISHING_EFFORT_V3_0 = "public-global-fishing-effort:v3.0"
+
     PRESENCE_LATEST = "public-global-presence:latest"
+    PRESENCE_V5_0 = "public-global-presence:v5.0"
+    PRESENCE_V4_0 = "public-global-presence:v4.0"
+    PRESENCE_V3_0 = "public-global-presence:v3.0"
+
+    SAR_PRESENCE_LATEST = "public-global-sar-presence:latest"
+    SAR_PRESENCE_V5_0 = "public-global-sar-presence:v5.0"
+    SAR_PRESENCE_V4_0 = "public-global-sar-presence:v4.0"
+    SAR_PRESENCE_V3_0 = "public-global-sar-presence:v3.0"
 
 
-class FourWingsGeometry(BaseModel):
+class FourWingsGeometry(GeoJson):
     """4Wings report GeoJSON-like geometry input.
 
     Represents a GeoJSON-compatible area of interest used for filtering report data.
@@ -214,32 +276,28 @@ class FourWingsGeometry(BaseModel):
     For more details on the 4Wings API supported report geojson/geometries, please
     refer to the official Global Fishing Watch API documentation:
 
-    See: https://globalfishingwatch.org/our-apis/documentation#report-body-only-for-post-request
-
-    Attributes:
-        type (str):
-            The type of geometry (e.g., "Polygon").
-
-        coordinates (Any):
-            Geometry coordinates as a list or nested lists.
+    See: https://globalfishingwatch.org/our-apis/documentation/docs/v3/4wings/report#request-body
     """
 
-    type: str = Field(...)
-    coordinates: Any = Field(...)
+    pass
 
 
-class FourWingsReportRegion(BaseModel):
+class FourWingsReportRegion(Region):
     """4Wings report region of interest.
 
-    Represents a predefined region of interest used for filtering report data.
+    Represents a predefined region of interest used for filtering 4Wings report data.
 
     For more details on the 4Wings API supported report regions, please
     refer to the official Global Fishing Watch API documentation:
 
-    See: https://globalfishingwatch.org/our-apis/documentation#report-body-only-for-post-request
+    See: https://globalfishingwatch.org/our-apis/documentation/docs/v3/4wings/report#request-body
+
+    See: https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/reference-data#regions
+
+    See: https://globalfishingwatch.org/our-apis/documentation/docs/v3/datasets/regions
 
     Attributes:
-        dataset (Optional[str]):
+        dataset (Optional[RegionDataset]):
             Dataset containing the region.
 
         id (Optional[str]):
@@ -255,8 +313,7 @@ class FourWingsReportRegion(BaseModel):
             Value for the buffer distance.
     """
 
-    dataset: Optional[str] = Field(None, alias="dataset")
-    id: Optional[str] = Field(None, alias="id")
+    dataset: Optional[RegionDataset] = Field(None, alias="dataset")
     buffer_operation: Optional[FourWingsReportBufferOperation] = Field(
         None, alias="bufferOperation"
     )
@@ -272,7 +329,7 @@ class FourWingsReportParams(RequestParams):
     For more details on the 4Wings API supported report request parameters, please
     refer to the official Global Fishing Watch API documentation:
 
-    See: https://globalfishingwatch.org/our-apis/documentation#report-url-parameters-for-both-post-and-get-requests
+    See: https://globalfishingwatch.org/our-apis/documentation/docs/v3/4wings/report#parameters-query
 
     Attributes:
         spatial_resolution (Optional[FourWingsReportSpatialResolution]):
@@ -303,7 +360,7 @@ class FourWingsReportParams(RequestParams):
         distance_from_port_km (Optional[int]):
             Minimum distance from ports and anchorages.
             ENUM values: 0, 1, 2, 3, 4, 5 (kilometers).
-            Applies only to fishing effort dataset.
+            Applies only to fishing activity dataset.
             Defaults to `3` kilometers to reduce overestimation near ports.
     """
 
@@ -338,15 +395,15 @@ class FourWingsReportBody(RequestBody):
     For more details on the 4Wings API supported report request body, please
     refer to the official Global Fishing Watch API documentation:
 
-    See: https://globalfishingwatch.org/our-apis/documentation#report-body-only-for-post-request
+    See: https://globalfishingwatch.org/our-apis/documentation/docs/v3/4wings/report#request-body
 
     Attributes:
-        geojson (Optional[FourWingsGeometry]):
+        geojson (Optional[GeoJson]):
             Custom GeoJSON geometry to filter the report.
 
         region (Optional[FourWingsReportRegion]):
             Predefined region information to filter the report.
     """
 
-    geojson: Optional[FourWingsGeometry] = Field(None, alias="geojson")
+    geojson: Optional[GeoJson] = Field(None, alias="geojson")
     region: Optional[FourWingsReportRegion] = Field(None, alias="region")

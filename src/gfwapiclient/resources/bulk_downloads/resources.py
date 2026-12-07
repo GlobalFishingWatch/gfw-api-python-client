@@ -1,9 +1,11 @@
 """Global Fishing Watch (GFW) API Python Client - Bulk Download API Resource."""
 
+from pathlib import Path
 from typing import Any, Dict, List, Optional, Union
 
 import pydantic
 
+from gfwapiclient.base.models import GeoJson, Geometry, Region, SupportsGeoJsonInterface
 from gfwapiclient.exceptions import (
     RequestBodyValidationError,
     RequestParamsValidationError,
@@ -13,7 +15,6 @@ from gfwapiclient.resources.bulk_downloads.base.models.request import (
     BulkReportDataset,
     BulkReportFileType,
     BulkReportFormat,
-    BulkReportGeometry,
     BulkReportRegion,
 )
 from gfwapiclient.resources.bulk_downloads.base.models.response import BulkReportStatus
@@ -79,12 +80,12 @@ class BulkDownloadResource(BaseResource):
     For detailed information about the Bulk Download API, please refer to the official
     Global Fishing Watch API documentation:
 
-    See: https://globalfishingwatch.org/our-apis/documentation#bulk-download-api
+    See: https://globalfishingwatch.org/our-apis/documentation/docs/v3/bulk-download
 
     For more details on the Bulk Download API data caveats, please refer to the
     official Global Fishing Watch API documentation:
 
-    See: https://globalfishingwatch.org/our-apis/documentation#sar-fixed-infrastructure-data-caveats
+    See: https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/data-caveats#sar-fixed-infrastructure-data-caveats
     """
 
     async def create_bulk_report(
@@ -92,23 +93,25 @@ class BulkDownloadResource(BaseResource):
         *,
         name: str,
         dataset: Optional[Union[BulkReportDataset, str]] = None,
-        geojson: Optional[Union[BulkReportGeometry, Dict[str, Any]]] = None,
+        geojson: Optional[
+            Union[GeoJson, str, Path, Dict[str, Any], SupportsGeoJsonInterface]
+        ] = None,
         format: Optional[Union[BulkReportFormat, str]] = None,
-        region: Optional[Union[BulkReportRegion, Dict[str, Any]]] = None,
+        region: Optional[Union[BulkReportRegion, Region, Dict[str, Any]]] = None,
         filters: Optional[List[str]] = None,
-        **kwargs: Dict[str, Any],
+        **kwargs: Any,
     ) -> BulkReportCreateResult:
         """Create a bulk report based on specified filters and spatial parameters.
 
         For detailed information about the Create a Bulk Report API endpoint, please
         refer to the official Global Fishing Watch API documentation:
 
-        See: https://globalfishingwatch.org/our-apis/documentation#create-a-bulk-report
+        See: https://globalfishingwatch.org/our-apis/documentation/docs/v3/bulk-download/create-bulk-report
 
         For more details on the Create a Bulk Report data caveats, please refer to the
         official Global Fishing Watch API documentation:
 
-        See: https://globalfishingwatch.org/our-apis/documentation#sar-fixed-infrastructure-data-caveats
+        See: https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/data-caveats#sar-fixed-infrastructure-data-caveats
 
         **Disclaimer:**
 
@@ -116,7 +119,7 @@ class BulkDownloadResource(BaseResource):
         long date range etc), generating the bulk report can take several minutes to
         several hours.
 
-        Attributes:
+        Args:
             name (str):
                 Human-readable name of the bulk report.
                 Example: `"sar-fixed-infrastructure-data-20240903"`.
@@ -124,19 +127,30 @@ class BulkDownloadResource(BaseResource):
             dataset (Optional[Union[BulkReportDataset, str]], default="public-fixed-infrastructure-data:latest"):
                 Dataset that will be used to create the bulk report.
                 Defaults to `"public-fixed-infrastructure-data:latest"`.
-                Allowed values: `"public-fixed-infrastructure-data:latest"`.
+                Allowed values: `"public-fixed-infrastructure-data:latest"`, `"public-fixed-infrastructure-data:v1.1"`.
                 Example: `"public-fixed-infrastructure-data:latest"`.
 
-            geojson (Optional[Union[BulkReportGeometry, Dict[str, Any]]], default=None):
-                Custom GeoJSON geometry to filter the bulk report. Defaults to `None`.
-                Example: `{"type": "Polygon", "coordinates": [...]}`.
+                **Important:** We recommend using the `latest` dataset alias to ensure access
+                to the latest data improvements.
+
+            geojson (Optional[Union[GeoJson, str, Path, Dict[str, Any], SupportsGeoJsonInterface]], default=None):
+                Custom valid GeoJSON geometry to filter the bulk report. Either a path to a
+                spatial file (e.g., GeoJSON, Shapefile, etc.), GeoJSON-like object
+                (e.g., JSON string, dictionary, `geopandas.GeoDataFrame`, `shapely`,
+                an object implementing `__geo_interface__` etc.) or `GeoJson` model instance.
+                Spatial files are loaded using
+                [geopandas.read_file](https://geopandas.org/en/stable/docs/reference/api/geopandas.read_file.html)
+                and supported formats depend on a properly configured
+                [geopandas/GDAL installation](https://geopandas.org/en/stable/getting_started/install.html#installing-with-pip).
+                Defaults to `None`.
+                Example: `{"type": "Polygon", "coordinates": [...]}`, or `/path/to/your/custom/region.shp`.
 
             format (Optional[Union[BulkReportFormat, str]], default="JSON"):
                 Bulk report result format. Defaults to `"JSON"`.
                 Allowed values: `"JSON"`, `"CSV"`.
                 Example: `"JSON"`.
 
-            region (Optional[Union[BulkReportRegion, Dict[str, Any]]], default=None):
+            region (Optional[Union[BulkReportRegion, Region, Dict[str, Any]]], default=None):
                 Predefined region information to filter the bulk report.
                 Defaults to `None`.
                 Example: `{"dataset": "public-eez-areas", "id": 8466}`.
@@ -182,9 +196,7 @@ class BulkDownloadResource(BaseResource):
         self,
         *,
         id: str,
-        **kwargs: Dict[
-            str, Any
-        ],  # TODO: polling logics (throttled retry based on status)
+        **kwargs: Any,  # TODO: polling logics (throttled retry based on status)
     ) -> BulkReportDetailResult:
         """Get a bulk report by ID.
 
@@ -194,12 +206,12 @@ class BulkDownloadResource(BaseResource):
         For more details on the Get Bulk Report by ID API endpoint, please refer to the
         official Global Fishing Watch API documentation:
 
-        See: https://globalfishingwatch.org/our-apis/documentation#get-bulk-report-by-id
+        See: https://globalfishingwatch.org/our-apis/documentation/docs/v3/bulk-download/get-bulk-report-id
 
         For more details on the Get Bulk Report by ID data caveats, please refer
         to the official Global Fishing Watch API documentation:
 
-        See: https://globalfishingwatch.org/our-apis/documentation#sar-fixed-infrastructure-data-caveats
+        See: https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/data-caveats#sar-fixed-infrastructure-data-caveats
 
         **Important:**
 
@@ -237,7 +249,8 @@ class BulkDownloadResource(BaseResource):
         offset: Optional[int] = None,
         sort: Optional[str] = None,
         status: Optional[Union[BulkReportStatus, str]] = None,
-        **kwargs: Dict[str, Any],
+        dataset: Optional[Union[BulkReportDataset, str]] = None,
+        **kwargs: Any,
     ) -> BulkReportListResult:
         """Get all bulk reports created by user or application.
 
@@ -247,12 +260,12 @@ class BulkDownloadResource(BaseResource):
         For detailed information about the Get All Bulk Reports API endpoint, please
         refer to the official Global Fishing Watch API documentation:
 
-        See: https://globalfishingwatch.org/our-apis/documentation#get-all-bulk-reports-by-user
+        See: https://globalfishingwatch.org/our-apis/documentation/docs/v3/bulk-download/get-bulk-report-users
 
         For more details on the Get All Bulk Reports data caveats, please refer to the
         official Global Fishing Watch API documentation:
 
-        See: https://globalfishingwatch.org/our-apis/documentation#sar-fixed-infrastructure-data-caveats
+        See: https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/data-caveats#sar-fixed-infrastructure-data-caveats
 
         Args:
             limit (Optional[int], default=99999):
@@ -274,6 +287,15 @@ class BulkDownloadResource(BaseResource):
                 Allowed values: `"pending"`, `"processing"`, `"done"`, `"failed"`.
                 Example: `"done"`.
 
+            dataset (Optional[Union[BulkReportDataset, str]], default=None):
+                Dataset used to create the bulk report.
+                Defaults to `None`.
+                Allowed values: `"public-fixed-infrastructure-data:latest"`, `"public-fixed-infrastructure-data:v1.1"`.
+                Example: `"public-fixed-infrastructure-data:latest"`.
+
+                **Important:** We recommend using the `latest` dataset alias to ensure access
+                to the latest data improvements.
+
             **kwargs (Dict[str, Any]):
                 Additional keyword arguments.
 
@@ -294,6 +316,7 @@ class BulkDownloadResource(BaseResource):
             offset=offset,
             sort=sort,
             status=status,
+            dataset=dataset,
         )
 
         endpoint: BulkReportListEndPoint = BulkReportListEndPoint(
@@ -309,7 +332,7 @@ class BulkDownloadResource(BaseResource):
         *,
         id: str,
         file: Optional[Union[BulkReportFileType, str]] = None,
-        **kwargs: Dict[str, Any],
+        **kwargs: Any,
     ) -> BulkReportFileResult:
         """Get signed URL to download file of the previously created bulk report.
 
@@ -320,12 +343,12 @@ class BulkDownloadResource(BaseResource):
         For more details on the Download bulk Report (URL File) API endpoint, please
         refer to the official Global Fishing Watch API documentation:
 
-        See: https://globalfishingwatch.org/our-apis/documentation#download-bulk-report-url-file
+        See: https://globalfishingwatch.org/our-apis/documentation/docs/v3/bulk-download/download-file
 
         For more details on the Download bulk Report (URL File) data caveats, please
         refer to the official Global Fishing Watch API documentation:
 
-        See: https://globalfishingwatch.org/our-apis/documentation#sar-fixed-infrastructure-data-caveats
+        See: https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/data-caveats#sar-fixed-infrastructure-data-caveats
 
         Args:
             id (str):
@@ -372,7 +395,7 @@ class BulkDownloadResource(BaseResource):
         offset: Optional[int] = None,
         sort: Optional[str] = None,
         includes: Optional[List[str]] = None,
-        **kwargs: Dict[str, Any],
+        **kwargs: Any,
     ) -> BulkFixedInfrastructureDataQueryResult:
         """Get bulk fixed infrastructure data report in JSON Format.
 
@@ -383,12 +406,12 @@ class BulkDownloadResource(BaseResource):
         For detailed information about the Query Bulk Report API endpoint, please
         refer to the official Global Fishing Watch API documentation:
 
-        See: https://globalfishingwatch.org/our-apis/documentation#get-data-in-json-format
+        See: https://globalfishingwatch.org/our-apis/documentation/docs/v3/bulk-download/query-bulk-report
 
         For more details on the Query Bulk Report data caveats, please refer to the
         official Global Fishing Watch API documentation:
 
-        See: https://globalfishingwatch.org/our-apis/documentation#sar-fixed-infrastructure-data-caveats
+        See: https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/data-caveats#sar-fixed-infrastructure-data-caveats
 
         Args:
             id (str):
@@ -456,9 +479,11 @@ class BulkDownloadResource(BaseResource):
         *,
         name: str,
         dataset: Optional[Union[BulkReportDataset, str]] = None,
-        geojson: Optional[Union[BulkReportGeometry, Dict[str, Any]]] = None,
+        geojson: Optional[
+            Union[GeoJson, str, Path, Dict[str, Any], SupportsGeoJsonInterface]
+        ] = None,
         format: Optional[Union[BulkReportFormat, str]] = None,
-        region: Optional[Union[BulkReportRegion, Dict[str, Any]]] = None,
+        region: Optional[Union[BulkReportRegion, Region, Dict[str, Any]]] = None,
         filters: Optional[List[str]] = None,
     ) -> BulkReportCreateBody:
         """Prepare and return create a bulk report request body."""
@@ -466,12 +491,15 @@ class BulkDownloadResource(BaseResource):
             _dataset: Union[BulkReportDataset, str] = (
                 dataset or BulkReportDataset.FIXED_INFRASTRUCTURE_DATA_LATEST
             )
+            _geojson: Optional[Geometry] = (
+                self._prepare_create_bulk_report_request_body_geojson(geojson=geojson)
+            )
             _request_body: Dict[str, Any] = {
                 "name": name,  # TODO: generate based on dataset name and timestamp (YYYMMDDHHmmss) / uuidv4
                 "dataset": _dataset,
-                "geojson": geojson or None,
+                "geojson": _geojson,
                 "format": format or BulkReportFormat.JSON,
-                "region": region or None,
+                "region": region.model_dump() if isinstance(region, Region) else region,
                 "filters": filters or None,
             }
             request_body: BulkReportCreateBody = BulkReportCreateBody(**_request_body)
@@ -490,6 +518,7 @@ class BulkDownloadResource(BaseResource):
         offset: Optional[int] = None,
         sort: Optional[str] = None,
         status: Optional[Union[BulkReportStatus, str]] = None,
+        dataset: Optional[Union[BulkReportDataset, str]] = None,
     ) -> BulkReportListParams:
         """Prepare and return get all bulk report request parameters."""
         try:
@@ -498,6 +527,7 @@ class BulkDownloadResource(BaseResource):
                 "offset": offset or 0,
                 "sort": sort or "-createdAt",
                 "status": status or None,
+                "dataset": dataset or None,
             }
             request_params: BulkReportListParams = BulkReportListParams(
                 **_request_params
@@ -555,3 +585,17 @@ class BulkDownloadResource(BaseResource):
             ) from exc
 
         return request_params
+
+    def _prepare_create_bulk_report_request_body_geojson(
+        self,
+        *,
+        geojson: Optional[
+            Union[GeoJson, str, Path, Dict[str, Any], SupportsGeoJsonInterface]
+        ] = None,
+    ) -> Optional[Geometry]:
+        """Prepare and return create a bulk report request body geojson."""
+        if geojson is not None:
+            _geojson: GeoJson = GeoJson.from_file_or_geojson(source=geojson)
+            return _geojson.to_geometry()
+
+        return None

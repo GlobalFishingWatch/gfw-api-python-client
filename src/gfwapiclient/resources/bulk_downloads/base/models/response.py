@@ -25,9 +25,9 @@ class BulkReportStatus(str, Enum):
     For more details on the Bulk Download API supported report statuses, please refer
     to the official Global Fishing Watch API documentation:
 
-    See: https://globalfishingwatch.org/our-apis/documentation#bulk-report-response
+    See: https://globalfishingwatch.org/our-apis/documentation/docs/v3/bulk-download/create-bulk-report#bulk-report---response-fields
 
-    See: https://globalfishingwatch.org/our-apis/documentation#bulk-reports-get-http-response
+    See: https://globalfishingwatch.org/our-apis/documentation/docs/v3/bulk-download/get-bulk-report-users#bulk-reports-get---response-fields
 
     Attributes:
         PENDING (str):
@@ -55,9 +55,9 @@ class BulkReportGeography(BaseModel):
     For more details on the Bulk Download API supported geographies, please refer to
     the official Global Fishing Watch API documentation:
 
-    See: https://globalfishingwatch.org/our-apis/documentation#bulk-report-response
+    See: https://globalfishingwatch.org/our-apis/documentation/docs/v3/bulk-download/create-bulk-report#bulk-report---response-fields
 
-    See: https://globalfishingwatch.org/our-apis/documentation#bulk-reports-get-http-response
+    See: https://globalfishingwatch.org/our-apis/documentation/docs/v3/bulk-download/get-bulk-report-users#bulk-reports-get---response-fields
 
     Attributes:
         type (Optional[str]):
@@ -86,14 +86,18 @@ class BulkReportItem(ResultItem):
     For more details on the Bulk Download API supported response bodies, please refer
     to the official Global Fishing Watch API documentation:
 
-    See: https://globalfishingwatch.org/our-apis/documentation#bulk-report-response
+    See: https://globalfishingwatch.org/our-apis/documentation/docs/v3/bulk-download/create-bulk-report#bulk-report---response-fields
 
-    See: https://globalfishingwatch.org/our-apis/documentation#bulk-reports-get-http-response
+    See: https://globalfishingwatch.org/our-apis/documentation/docs/v3/bulk-download/get-bulk-report-users#bulk-reports-get---response-fields
 
     Attributes:
         id (Optional[str]):
             Unique identifier (ID) of the bulk report (e.g.,
             `"adbb9b62-5c08-4142-82e0-b2b575f3e058"`).
+
+        dataset (Optional[str]):
+            The dataset used to generate the bulk report (e.g.,
+            `"public-fixed-infrastructure-data:v1.1"`.).
 
         name (Optional[str]):
             Human-readable name of the bulk report (e.g.,
@@ -137,6 +141,7 @@ class BulkReportItem(ResultItem):
     """
 
     id: Optional[str] = Field(None, alias="id")
+    dataset: Optional[str] = Field(None, alias="dataset")
     name: Optional[str] = Field(None, alias="name")
     file_path: Optional[str] = Field(None, alias="filepath")
     format: Optional[BulkReportFormat] = Field(None, alias="format")

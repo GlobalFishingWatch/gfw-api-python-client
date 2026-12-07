@@ -24,6 +24,10 @@ from ...conftest import geometry, region_dataset, region_id
             BulkReportDataset.FIXED_INFRASTRUCTURE_DATA_LATEST,
             "public-fixed-infrastructure-data:latest",
         ),
+        (
+            BulkReportDataset.FIXED_INFRASTRUCTURE_DATA_V1_1,
+            "public-fixed-infrastructure-data:v1.1",
+        ),
     ],
 )
 def test_bulk_report_dataset_enum_correct_values(
@@ -36,7 +40,10 @@ def test_bulk_report_dataset_enum_correct_values(
 
 @pytest.mark.parametrize(
     "invalid_value",
-    ["INVALID_DATASET", ""],
+    [
+        "INVALID_DATASET",
+        "",
+    ],
 )
 def test_bulk_report_dataset_enum_invalid_value_raises_value_error(
     invalid_value: str,
@@ -104,8 +111,14 @@ def test_bulk_report_file_type_enum_invalid_value_raises_value_error(
 def test_bulk_report_geometry_serializes_all_fields() -> None:
     """Test that `BulkReportGeometry` serializes all required fields correctly."""
     geom: BulkReportGeometry = BulkReportGeometry(**geometry)
-    assert geom.type == "Polygon"
-    assert geom.coordinates == geometry.get("coordinates")
+
+    assert geom.type == "FeatureCollection"
+    assert geom.features is not None
+    assert len(geom.features) == 1
+
+    geom_model_dump: Dict[str, Any] = geom.features[0].model_dump(mode="json")
+    assert geom_model_dump["geometry"]["type"] == geometry["type"]
+    assert geom_model_dump["geometry"]["coordinates"] == geometry["coordinates"]
 
 
 @pytest.mark.parametrize(
@@ -126,9 +139,9 @@ def test_bulk_report_geometry_invalid_inputs_raise_validation_erro(
 
 def test_bulk_report_region_serializes_all_fields() -> None:
     """Test that `BulkReportRegion` serializes all required fields correctly."""
-    region: BulkReportRegion = BulkReportRegion(dataset=region_dataset, id=region_id)
-    assert region.dataset == region_dataset
-    assert region.id == region_id
+    region: BulkReportRegion = BulkReportRegion(dataset=region_dataset, id=region_id)  # type: ignore[arg-type]
+    assert str(region.dataset) == region_dataset
+    assert region.id == str(region_id)
 
 
 def test_bulk_report_region_optional_fields_default_to_none() -> None:

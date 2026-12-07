@@ -9,8 +9,13 @@ The Vessels Search API allows users to search for vessels using keywords,
 filters, and other parameters. This module provides the necessary tools
 for interacting with the API's endpoint.
 
-For detailed information about the Vessels Search API, please refer to the
-official `Global Fishing Watch Vessels API Documentation
-<https://globalfishingwatch.org/our-apis/documentation#search>`_.
+For detailed information about the Vessels Search API endpoint, please refer to
+the official Global Fishing Watch API documentation:
 
+See: https://globalfishingwatch.org/our-apis/documentation/docs/v3/vessels/search
+
+For more details on the Vessels Search data caveats, please refer to the
+official Global Fishing Watch API documentation:
+
+See: https://globalfishingwatch.org/our-apis/documentation/docs/v3/general-api-doc/data-caveats#vessel-api---vessel-identity-information
 """
