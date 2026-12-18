@@ -77,6 +77,35 @@ gfw_client = gfw.Client(
 
 > **Tip:** Use [IPython](https://ipython.readthedocs.io/en/stable/) or Python 3.11+ with `python -m asyncio` to run `gfw-api-python-client` code interactively, as these environments support executing `async` / `await` expressions directly in the console.
 
+### Running in a plain Python script
+
+The examples in this guide are written to be read in sequence and run where `await` works directly, such as Jupyter or Google Colab. To run them from a `.py` file, put the calls inside an `async` function and start it with `asyncio.run`:
+
+```python
+import asyncio
+import os
+
+import gfwapiclient as gfw
+
+
+async def main() -> None:
+    gfw_client = gfw.Client(
+        access_token=os.environ["GFW_API_ACCESS_TOKEN"],
+    )
+
+    vessel_search_result = await gfw_client.vessels.search_vessels(
+        query="412331038",
+    )
+
+    print(vessel_search_result.vessel_ids)
+
+
+if __name__ == "__main__":
+    asyncio.run(main())
+```
+
+Save it as `example.py`, set `GFW_API_ACCESS_TOKEN` in your environment, then run `python example.py`. Every other example in this guide works the same way once the calls sit inside `main()`.
+
 ## Making API Requests
 
 ### Searching for a Vessel by MMSI
